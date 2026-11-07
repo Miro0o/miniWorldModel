@@ -333,5 +333,4 @@ $H(P,Q)=H(P)+D_{KL}(P\parallel Q)$
 [Winata et al. (2024), *Preference Tuning with Human Feedback on Language, Speech, and Vision Tasks: A Survey*]: https://arxiv.org/abs/2409.11564
 
 
-
 ![](../../../../../../../../../../Assets/Pics/Screenshot%202023-05-14%20at%205.14.21%20PM.png)

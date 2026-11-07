@@ -397,8 +397,8 @@ Key idea: Learn representations and decision functions jointly using deep networ
 > by [Kevin Patrick Murphy](https://www.cs.ubc.ca/~murphyk/).  
 > MIT Press, March 2022.
 
-↗ [Semi-supervised Learning](Supervised%20Learning/🥝%20Semi-supervised%20Learning/Semi-supervised%20Learning.md)
-↗ [Transfer Learning](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Transfer%20Learning/Transfer%20Learning.md)
+↗ [Semi-Supervised Learning](Supervised%20Learning/Supervised-Based%20Learning/Semi-Supervised%20Learning.md)
+↗ [Transfer Learning](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Transfer%20Learning.md)
 active learning
 meta-learning
 zero-shot /few-shot learning

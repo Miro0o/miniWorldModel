@@ -79,6 +79,13 @@ determine LLM workload
 - kv cache
 - attention
 
+tokenization methods:
+- word-level?
+- character-level?
+- subword level
+	- ↗ [Tokenization Techniques & Tokenizers](Tokenization%20Techniques%20&%20Tokenizers/Tokenization%20Techniques%20&%20Tokenizers.md)
+	- ↗ [BPE (Byte Pair Encoding)](Tokenization%20Techniques%20&%20Tokenizers/BPE%20(Byte%20Pair%20Encoding).md)
+
 ---
 **Embedding**
 from tokens to vectors
