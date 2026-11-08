@@ -246,6 +246,14 @@ From a theoretical viewpoint, [probably approximately correct learning](https:/
 	3. graph /network modeling (e.g. ↗ [GNN (Graph Neural Network)](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/2️⃣%20Neural%20Network%20Models%20🗿/GNN%20(Graph%20Neural%20Network)/GNN%20(Graph%20Neural%20Network).md))
 	4. tabular & structured modeling (e.g. ↗ [XGBoost](../../🏗️%20AI%20(Data)%20Infrastructure%20&%20Techniques%20Stack/🛫%20Foundation%20Models%20&%20Development%20&%20SDKs/ML%20Programming%20&%20Frameworks/Hybrid%20Languages%20&%20Cross%20Platforms/XGBoost/XGBoost.md))
 	5. multimodal modeling
+5. By training objectives /tasks
+	1. classification
+	2. regression
+	3. clustering
+	4. reduction
+	5. contrastive
+	6. next-token prediction
+	7. etc.
 #### Statistical Learning & Machine Learning, Neural Network & Deep Learning, and AI?
 #machine_learning #statistical_learning #neural_networks #deep_learning #AI
 
@@ -294,7 +302,7 @@ From a theoretical viewpoint, [probably approximately correct learning](https:/
 
 
 
-## Machine Learning (ML): Learning From Examples
+## Machine Learning (ML): Learning From Data
 > [!quote]
 > 🤖 GPT-5.0
 > Machine learning can be seen as the problem of building models that optimally compress data while preserving the information needed to make accurate predictions.
@@ -594,7 +602,7 @@ Model Evaluation & Metrics
 
 
 
-## Machine Learning System & Infra
+## Machine /Deep Learning System & Infra
 ↗ [AI (Data) Infrastructure & Machine Learning Systems](../../🏗️%20AI%20(Data)%20Infrastructure%20&%20Machine%20Learning%20Systems/AI%20(Data)%20Infrastructure%20&%20Machine%20Learning%20Systems.md)
 ↗ [LLM Infrastructure (Deployment & Inference)](../../Natural%20Language%20Processing%20(NLP)%20&%20Computational%20Linguistics/🦑%20LLM%20(Large%20Language%20Model)/LLM%20Infrastructure%20(Deployment%20&%20Inference)/LLM%20Infrastructure%20(Deployment%20&%20Inference).md)
 
@@ -719,19 +727,6 @@ The preceding section dealt with the fully observable case. Many real-world prob
 ![](../../../../../Assets/Pics/Screenshot%202026-02-21%20at%2020.38.58.png)
 
 Hidden variables are important, but they do complicate the learning problem. In Figure 21.11(a), for example, it is not obvious how to learn the conditional distribution for HeartDisease, given its parents, because we do not know the value of HeartDisease in each case; the same problem arises in learning the distributions for the symptoms. This section describes an algorithm called **expectation–maximization**, or EM, that solves this problem in a very general way. We will show three examples and then provide a general description. The algorithm seems like magic at first, but once the intuition has been developed, one can find applications for EM in a huge range of learning problems.
-
-
-
-## Dimensionality Reduction
-> [!links]
-> ↗ [Statistical Models & Statistical Inference](../../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/🏒%20Statistical%20Models%20&%20Statistical%20Inference/Statistical%20Models%20&%20Statistical%20Inference.md)
-> ↗ [Dimensionality Reduction (Data Compression)](Unsupervised%20Learning/Dimensionality%20Reduction%20(Data%20Compression)/Dimensionality%20Reduction%20(Data%20Compression).md)
-> ↗ [Principal Component Analysis (PCA)](../../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/🏒%20Statistical%20Models%20&%20Statistical%20Inference/Principal%20Component%20Analysis%20(PCA)/Principal%20Component%20Analysis%20(PCA).md)
-
-> 🔗 https://probml.github.io/pml-book/toc1.pdf
-> Probabilistic Machine Learning: An Introduction | 20. Dimensionality Reduction
-> by [Kevin Patrick Murphy](https://www.cs.ubc.ca/~murphyk/).  
-> MIT Press, March 2022.
 
 
 

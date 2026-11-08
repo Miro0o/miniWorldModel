@@ -536,7 +536,7 @@ For the neural net to actually learn:
 	- **supervised learning**: use input-target pairs, e.g. classification or regression losses.
 	- **unsupervised learning**: use **objectives** such as reconstruction or likelihood; an external ground-truth label $y$ is not generally required.
 	- **reinforcement learning**: typically maximize **expected return**, often using surrogate losses for policy and value learning; it does not generally reduce to comparing every prediction with a fixed ground-truth label.
-- 1️⃣ This is the ↗ [Representation (Feature) Learning](../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Representation%20(Feature)%20Learning.md) problem --  to determine what exactly the learning objective is & what is the good representation of that objective?
+- 1️⃣ This is the ↗ [Training Objective & Representation (Feature) Learning](../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Training%20Objective%20&%20Representation%20(Feature)%20Learning.md) problem --  to determine what exactly the learning objective is & what is the good representation of that objective?
 	- ↗ [Objective & Cost & Loss Functions](3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Tuning%20&%20Hyperparameter%20Optimization%20(HPO)/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
 
 
@@ -557,7 +557,7 @@ To design a good neural net towards that learning objective:
 - 2️⃣ These are <a>neural network architecture design</a> problems. (↗ [Neural Network Models](2️⃣%20Neural%20Network%20Models%20🗿/Neural%20Network%20Models.md))
 	- ⭐️ **How does information flow in the forward computation?**
 	- ⭐️ **How do gradients flow back through that computation during training?**
-	- This is about ↗ [Information Theory](../../../../../🧮%20Mathematics/🥸%20Information%20Theory/Information%20Theory.md) & ↗ [Representation (Feature) Learning](../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Representation%20(Feature)%20Learning.md).
+	- This is about ↗ [Information Theory](../../../../../🧮%20Mathematics/🥸%20Information%20Theory/Information%20Theory.md) & ↗ [Training Objective & Representation (Feature) Learning](../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Training%20Objective%20&%20Representation%20(Feature)%20Learning.md).
 
 
 To effectively train a neural net towards that learning objective:

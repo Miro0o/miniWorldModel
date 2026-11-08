@@ -8,7 +8,7 @@
 ### Related Topics
 ↗ [Knowledge Distillation](../../../../Natural%20Language%20Processing%20(NLP)%20&%20Computational%20Linguistics/🦑%20LLM%20(Large%20Language%20Model)/LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Training/Knowledge%20Distillation/Knowledge%20Distillation.md)
 
-↗ [Representation (Feature) Learning](../../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Representation%20(Feature)%20Learning.md)
+↗ [Training Objective & Representation (Feature) Learning](../../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Training%20Objective%20&%20Representation%20(Feature)%20Learning.md)
 ↗ [Supervised Learning](../../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Supervised%20Learning/Supervised%20Learning.md)
 ↗ [Self-Supervised Learning](../../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Supervised%20Learning/Supervised-Based%20Learning/Self-Supervised%20Learning.md)
 
