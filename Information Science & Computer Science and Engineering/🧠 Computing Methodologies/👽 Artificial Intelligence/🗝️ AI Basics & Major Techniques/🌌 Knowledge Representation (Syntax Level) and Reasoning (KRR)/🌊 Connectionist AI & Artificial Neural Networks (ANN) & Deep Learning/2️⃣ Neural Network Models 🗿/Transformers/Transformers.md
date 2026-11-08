@@ -534,6 +534,7 @@ Deng, Y., Xia, C. S., Yang, C., Zhang, S. D., Yang, S., & Zhang, L. (2024). Larg
 [91 【大模型凭什么能叠上百层？ - 阿栗学长 | 小红书 - 你的生活兴趣社区】 😆 JNlas5d4sBlegU9 😆]: https://www.xiaohongshu.com/discovery/item/6ae52fd3000000001202f2a0?source=webshare&xhsshare=pc_web&xsec_token=ABJS52We8RrksL_J9lF4fdAUNgH8PEKZwyrrPeLHeCMYw=&xsec_source=pc_share
 - residual connection
 - layernorm & rmsnorm
+	- prenorm & postnorm
 
 [73 【大模型的知识藏在 FFN 里，不是注意力 - 阿栗学长 | 小红书 - 你的生活兴趣社区】 😆 qIuXVA0U5PVCgzk 😆]: https://www.xiaohongshu.com/discovery/item/6adf45d7000000001500e1eb?source=webshare&xhsshare=pc_web&xsec_token=ABHvxD3Xo98sa8bpG_eYRgPy5xxSoFZHaT6awkF3VRSNk=&xsec_source=pc_share
 

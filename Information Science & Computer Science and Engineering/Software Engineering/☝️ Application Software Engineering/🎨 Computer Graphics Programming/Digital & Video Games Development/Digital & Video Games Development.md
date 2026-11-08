@@ -349,6 +349,15 @@ Genres may encompass a wide variety of games, leading to even more specific clas
 
 
 
+## 3D Game Rendering & Lights
+↗ [Computer Graphics Programming](../Computer%20Graphics%20Programming.md)
+
+
+
+## Collision Detection and Space Partitioning Structures
+
+
+
 ## Ref
 [🎬【老奇】阴差阳错 撼动世界的游戏引擎]: https://www.bilibili.com/video/BV1Hk4y1q7Rz/?share_source=copy_web
 

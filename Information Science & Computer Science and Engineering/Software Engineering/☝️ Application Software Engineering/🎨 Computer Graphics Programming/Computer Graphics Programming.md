@@ -2261,6 +2261,7 @@ Step 8：经过测试和混合后输出
     - Static Lighting vs Dynamic Lighting
 
 
+
 ## Ref
 [👍 Where Do I Start? A Very Gentle Introduction to Computer Graphics Programming]: https://www.scratchapixel.com/lessons/3d-basic-rendering/get-started/gentle-introduction-to-computer-graphics-programming.html
 

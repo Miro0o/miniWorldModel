@@ -17,7 +17,7 @@ The main goal in supervised learning is to learn a model from **labeled training
 
 ![Screenshot 2023-01-28 at 12.27.24 PM](../../../../../../Assets/Pics/Screenshot%202023-01-28%20at%2012.27.24%20PM.png)
 #### ⭐️ Self-Supervised Learning
-> Differ from ↗ [Semi-supervised Learning](🥝%20Semi-supervised%20Learning/Semi-supervised%20Learning.md)
+> Differ from ↗ [Semi-Supervised Learning](Supervised-Based%20Learning/Semi-Supervised%20Learning.md)
 
 generate labels from data.
 

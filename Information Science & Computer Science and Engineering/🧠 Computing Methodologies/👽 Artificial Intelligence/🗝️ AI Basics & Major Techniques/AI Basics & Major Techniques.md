@@ -7,7 +7,7 @@
 ## Res
 ### Related Topics
 ↗ [Information Theory](../../../🧮%20Mathematics/🥸%20Information%20Theory/Information%20Theory.md)
-↗️ [Possibilities & Statistics](../🔑 CS_Core/🧮 Math for CS/Possibilities & Statistics/Possibilities & Statistics.md)
+↗️ [Possibilities & Statistics](../🔑%20CS_Core/🧮%20Math%20for%20CS/Possibilities%20&%20Statistics/Possibilities%20&%20Statistics.md)
 - ↗ [Probabilistic Models (Distributions) & Stochastic Process](../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20%28&%20Analytical%20Mathematics%29/📐%20Measures%20%28Measure%20Theory%29/📊%20Probability%20Theory%20&%20Statistics/🏌🏻‍♂️%20Probabilistic%20Models%20%28Distributions%29%20&%20Stochastic%20Process/Probabilistic%20Models%20%28Distributions%29%20&%20Stochastic%20Process.md)
 - ↗ [Bayesian Statistics & Statistical Analysis](../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20%28&%20Analytical%20Mathematics%29/📐%20Measures%20%28Measure%20Theory%29/📊%20Probability%20Theory%20&%20Statistics/Bayesian%20Statistics%20&%20Statistical%20Analysis/Bayesian%20Statistics%20&%20Statistical%20Analysis.md)
 	- ↗ [Variational Inference](../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20%28&%20Analytical%20Mathematics%29/📐%20Measures%20%28Measure%20Theory%29/📊%20Probability%20Theory%20&%20Statistics/Bayesian%20Statistics%20&%20Statistical%20Analysis/Inferential%20Statistics%20%28Analysis%29%20&%20Statistical%20Inference/Variational%20Inference/Variational%20Inference.md)
@@ -100,7 +100,7 @@ All of these can be embedded into **any Layer-1 paradigm**.
 - machine learning (learn based) 🔥
 	- ↗ [Statistical (Data-Driven) Learning & Machine Learning (ML)](Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29.md)
 		- ↗ [Supervised Learning](Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Supervised%20Learning/Supervised%20Learning.md)
-			- ↗ [Semi-supervised Learning](Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Supervised%20Learning/🥝%20Semi-supervised%20Learning/Semi-supervised%20Learning.md)
+			- ↗ [Semi-Supervised Learning](Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Supervised%20Learning/Supervised-Based%20Learning/Semi-Supervised%20Learning.md)
 		- ↗ [Unsupervised Learning](Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Unsupervised%20Learning/Unsupervised%20Learning.md)
 		- ↗ [Reinforcement Learning (RL) & Sequential Decision Making](Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Reinforcement%20Learning%20%28RL%29%20&%20Sequential%20Decision%20Making/Reinforcement%20Learning%20%28RL%29%20&%20Sequential%20Decision%20Making.md)
 	- ↗ [Connectionist AI & Artificial Neural Networks (ANN) & Deep Learning](🌌%20Knowledge%20Representation%20%28Syntax%20Level%29%20and%20Reasoning%20%28KRR%29/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20%28ANN%29%20&%20Deep%20Learning/Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20%28ANN%29%20&%20Deep%20Learning.md) 🔥

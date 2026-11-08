@@ -7,7 +7,7 @@
 ## Res
 ### Related Topics
 ↗ [Information Theory](../../../../../../../../🧮%20Mathematics/🥸%20Information%20Theory/Information%20Theory.md)
-↗ [Representation (Feature) Learning](../../../../../Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Representation%20%28Feature%29%20Learning.md)
+↗ [Training Objective & Representation (Feature) Learning](../../../../../Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Training%20Objective%20&%20Representation%20%28Feature%29%20Learning.md)
 
 ↗ [Regularizers & Dropouts](Regularizers%20&%20Dropouts.md)
 
@@ -58,6 +58,9 @@
 
 
 ## Loss Function
+> [!links]
+> ↗ [Training Objective & Representation (Feature) Learning](../../../../../Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Training%20Objective%20&%20Representation%20%28Feature%29%20Learning.md) ⭐
+
 > 🤖 GPT5.6-Sol
 
 A **loss** is the scalar minimized during learning. An **objective** may combine several losses, rewards, constraints, and regularizers. This distinction matters: SimCLR and MoCo use variants of InfoNCE; DDIM is primarily a sampler; RLHF is a pipeline; and PPO/GRPO are policy-optimization objectives rather than standalone supervised losses.
@@ -216,6 +219,14 @@ $H(P,Q)=H(P)+D_{KL}(P\parallel Q)$
 | Redundancy reduction  | **Barlow Twins**                           | 2021 | $\sum_i(1-C_{ii})^2+\lambda\sum_{i\ne j}C_{ij}^2$                                                               | Makes paired dimensions invariant while decorrelating different dimensions.                              | [Zbontar et al. (2021)](https://arxiv.org/abs/2103.03230)      |
 | Redundancy reduction  | **VICReg**                                 | 2022 | $\lambda\mathcal L_{inv}+\mu\mathcal L_{var}+\nu\mathcal L_{cov}$                                               | Explicit invariance, per-dimension variance, and covariance terms prevent collapse.                      | [Bardes et al. (2022)](https://arxiv.org/abs/2105.04906)       |
 | Masked reconstruction | **Masked autoencoder reconstruction**      | 2022 | $\mathcal L=\lVert x_{masked}-\hat x_{masked}\rVert_2^2$                                                        | Reconstructs only masked patches; an influential instance of masked modeling, not a novel base distance. | [He et al. (2022)](https://arxiv.org/abs/2111.06377)           |
+##### InfoNCE
+Probability Distribution, Density Ratio, and Mutual Information
+
+$L_{\text{InfoNCE}} = -\log \frac{ \exp\left( \operatorname{sim}(z,z^+)/\tau \right) }{ \exp\left( \operatorname{sim}(z,z^+)/\tau \right) + \displaystyle\sum_{i=1}^{N} \exp\left( \operatorname{sim}(z,z_i^-)/\tau \right) }$
+$L_{\text{InfoNCE}} = -\log \frac{e^{s_+/\tau}} {e^{s_+/\tau}+\sum_i e^{s_i^-/\tau}}$
+$I(X;Y)\ge\log N-\mathcal L_{\text{InfoNCE}}$
+##### Momentum-queue InfoNCE (MoCo instance)
+
 #### Generative Models
 
 | Subcategory        | Loss or objective                                   |  Year | Canonical form (schematic)                                                                                       | What it contributes / important caveat                                             | Original or milestone literature                                               |
@@ -331,7 +342,6 @@ $H(P,Q)=H(P)+D_{KL}(P\parallel Q)$
 [Le-Khac et al. (2020), *Contrastive Representation Learning: A Framework and Review*]: https://arxiv.org/abs/2010.05113
 [Yang et al. (2022), *Diffusion Models: A Comprehensive Survey of Methods and Applications*]: https://arxiv.org/abs/2209.00796
 [Winata et al. (2024), *Preference Tuning with Human Feedback on Language, Speech, and Vision Tasks: A Survey*]: https://arxiv.org/abs/2409.11564
-
 
 
 ![](../../../../../../../../../Assets/Pics/Screenshot%202023-05-14%20at%205.14.21%20PM.png)
