@@ -111,6 +111,8 @@ Complexity classes are about resources (time/space) and efficiency ($O(n^3)$ tim
 
 
 ## P vs NP Problem ⭐
+> 🎬【【漫士】这可能是人类提出最深刻的数学/计算机问题】 https://www.bilibili.com/video/BV1Ntxr6xE7Y/?share_source=copy_web&vd_source=7740584ebdab35221363fc24d1582d9d
+
 > 🔗 https://en.wikipedia.org/wiki/P_versus_NP_problem#
 
 The **P versus NP problem** is a major [unsolved problem](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science "List of unsolved problems in computer science") in [theoretical computer science](https://en.wikipedia.org/wiki/Theoretical_computer_science "Theoretical computer science"). ==Informally, it asks whether every problem whose solution can be quickly verified can also be quickly solved.==

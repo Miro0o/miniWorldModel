@@ -355,6 +355,319 @@ Genres may encompass a wide variety of games, leading to even more specific clas
 
 
 ## Collision Detection and Space Partitioning Structures
+> 🤖 GPT 6.1 Sol
+> https://chatgpt.com/share/6af143a4-4fc8-83ee-97d8-0b39e52d0833
+
+- Collision Detection
+    - Applications
+        - Ray Tracing: Ray-Surface Intersection, Lighting, Shadows
+        - Physics & Animation: Bouncing, Sliding, Breaking
+        - Rendering Optimization: Frustum Culling, Spatial Partitioning
+        - 2D & 3D Games
+
+- Bounding Volumes
+    - Purpose: Simplified Geometry, Fast Collision / Visibility Testing
+    - Types
+        - AABB (Axis-Aligned Bounding Box)
+            - Axis-Aligned, Fast Computation & Intersection
+        - OBB (Oriented Bounding Box)
+            - Rotated Box, Tighter Fit, Higher Cost
+        - Bounding Circle / Sphere
+            - Center + Radius, Fast Intersection
+        - Capsule
+            - Cylinder + Hemispherical Ends
+            - 2D: Rectangle + Semicircular Ends
+            - Common for Character Collision
+        - Convex Hull
+            - Smallest Convex Polygon (2D) / Polyhedron (3D)
+            - Tight Fit, Higher Computational Cost
+    - Convexity
+        - Any Line Segment Between Two Points Lies Entirely Inside
+        - No Inward Dents
+
+- 2D Convex Hull Construction
+    - Cross Product
+        - $a \times b = a_xb_y - a_yb_x = |a||b|\sin\theta$
+        - $(B-A)\times(C-A)$
+        - Positive: Counterclockwise (Left Turn)
+        - Negative: Clockwise (Right Turn)
+        - Zero: Collinear
+        - Used for Turn Direction, Polar Angle Comparison
+
+    - Graham Scan
+        - Step 1: Pivot = Lowest Y (Lowest X if Tie)
+        - Step 2: Sort by Polar Angle (Ascending)
+            - Same Angle: Keep Farthest Point
+        - Step 3: Stack = [Pivot, First Sorted Point]
+        - Step 4: Process Remaining Points
+            - Left Turn: Push
+            - Right Turn / Collinear: Pop Until Left Turn
+        - Result: Convex Hull Vertices in Order
+        - Complexity: $O(n\log n)$ (Sorting Dominates)
+
+    - Monotone Chain
+        - Step 1: Sort by X, then Y (Ascending)
+        - Step 2: Build Lower Hull (Left to Right)
+            - Left Turn: Keep Point
+            - Otherwise: Remove Last Point
+        - Step 3: Build Upper Hull (Right to Left)
+        - Step 4: Combine Upper + Lower Hull
+        - Complexity: $O(n\log n)$
+        - Simpler Coordinate-Based Sorting
+
+    - QuickHull (2D)
+        - Divide and Conquer, Similar to QuickSort
+        - Step 1: Find Leftmost & Rightmost Points
+        - Step 2: Divide Points into Two Half-Planes
+        - Step 3: Find Farthest Point from Line
+            - Distance via Cross Product
+            - $d = \frac{|(B-A)\times(P-A)|}{|B-A|}$
+        - Step 4: Form Triangle, Discard Interior Points
+        - Step 5: Recursively Process Two Outer Regions
+        - Termination: No Outside Points
+        - Average Complexity: $O(n\log n)$
+        - Worst Complexity: $O(n^2)$
+            - Almost All Points on Hull
+        - Advantages: Divide-and-Conquer Efficiency, Higher-Dimensional Extension
+
+- 3D Convex Hull Construction
+    - QuickHull (3D)
+        - Step 1: Construct Initial Tetrahedron
+            - Two Well-Separated Extreme Points
+            - Third Point Farthest from Line
+            - Fourth Point Farthest from Plane
+            - Four Non-Coplanar Points
+        - Step 2: Partition Remaining Points
+            - Find Points Outside Each Face
+            - Assign to Farthest Face
+        - Step 3: Recursive Expansion
+            - Find Farthest Outside Point (Apex)
+            - Remove Visible Faces
+            - Identify Horizon Edges
+            - Connect Apex to Horizon
+            - Create New Faces
+            - Redistribute Outside Points
+        - Termination: No Outside Points
+
+- Two-Phase Collision Detection
+    - Brute Force Pairwise Testing
+        - Pairs: $n(n-1)/2$
+        - Complexity: $O(n^2)$
+    - Broad Phase
+        - Fast Candidate Pair Filtering
+        - Eliminate Definitely Non-Colliding Pairs
+        - Techniques
+            - Sweep and Prune
+            - Bounding Volume Hierarchy (BVH)
+            - Spatial Partitioning
+    - Narrow Phase
+        - Precise Collision Testing
+        - Separating Axis Theorem (SAT)
+        - Gilbert-Johnson-Keerthi (GJK)
+
+- Broad Phase: Sweep and Prune
+    - Project Bounding Volumes (Usually AABB) onto Axes
+    - Sort Interval Start / End Points
+    - Sweep Sorted Endpoints
+        - Maintain Active Intervals
+        - Detect Overlapping Intervals
+    - Repeat for Other Axes
+        - Overlap on All Axes -> Potential Collision
+    - Temporal Coherence
+        - Small Movement Between Frames
+        - Nearly Sorted Endpoints
+        - Insertion Sort for Efficient Updates
+        - Less Effective for Rapid Movement
+
+- Broad Phase: Bounding Volume Hierarchy (BVH)
+    - Tree-Based Object Grouping
+    - Applications: Collision Detection, Ray Tracing
+    - Each Node: Bounding Volume Enclosing Objects / Primitives
+    - Usually Binary Tree
+    - Traversal
+        - Test Parent Bounding Volume
+        - No Intersection -> Skip Entire Subtree
+        - Intersection -> Visit Children
+        - Reduce Intersection Tests
+
+    - BVH Construction
+        - Step 1: Compute Bounding Volume for All Objects
+        - Step 2: Termination Threshold
+            - Small Object Count -> Leaf Node
+        - Step 3: Partition Objects into Two Subsets
+        - Step 4: Recursive Construction
+
+    - Splitting Heuristics
+        - Spatial Median Split
+            - Split at Spatial Midpoint of Longest Axis
+            - Pros: Spatially Based
+            - Cons: Potentially Unbalanced Tree
+        - Object Median Split
+            - Sort Objects Along Longest Axis
+            - Split at Object Count Median
+            - Pros: Balanced Tree
+            - Cons: May Ignore Spatial Distribution
+        - Surface Area Heuristic (SAH)
+            - Optimize Expected Ray Traversal / Intersection Cost
+            - Larger Bounding Surface -> Higher Hit Probability
+            - $P_L \approx A_L/A_P$
+            - $P_R \approx A_R/A_P$
+            - Expected Cost:
+                - $C = C_t + \frac{A_L}{A_P}N_LC_i + \frac{A_R}{A_P}N_RC_i$
+            - $C_t$: Traversal Cost
+            - $C_i$: Intersection Test Cost
+            - $A_P$: Parent Surface Area
+            - $A_L, A_R$: Child Surface Areas
+            - $N_L, N_R$: Object Counts
+            - Lower Cost -> Better Split
+            - Balanced Tree != Minimum Query Cost
+
+- Spatial Partitioning
+    - Divide Space into Regions (vs. BVH: Group Objects)
+    - Applications: Collision, Rendering, Visibility Queries
+
+    - Uniform Grid
+        - Equal-Sized Cells
+        - Objects Assigned to One / Multiple Cells
+        - Pros: Simple, Fast
+        - Cons
+            - Uneven Object Distribution
+            - Different Object Sizes
+            - Empty / Overloaded Cells
+
+    - Quadtree (2D) / Octree (3D)
+        - Hierarchical Adaptive Subdivision
+        - Quadtree: 4 Quadrants per Node
+        - Octree: 8 Octants per Node
+        - Subdivide When Object Count Exceeds Threshold
+        - Pros: Efficient for Sparse / Clustered Data
+        - Cons: Large Tree Depth for Highly Clustered Objects
+
+    - Binary Space Partitioning (BSP)
+        - Recursive Space Division
+        - 2D: Partitioning Lines
+        - 3D: Partitioning Planes
+        - Produces Convex Regions
+        - Each Node: Partitioning Plane
+        - Construction
+            - Select Partitioning Plane
+            - Front Objects -> Front Subtree
+            - Back Objects -> Back Subtree
+            - Intersecting Objects -> Split Across Partitions
+            - Recursively Subdivide
+        - Pros: Static Geometry, Visibility Determination
+        - Cons: Poor for Dynamic Objects
+
+    - BSP Traversal
+        - Front-to-Back / Back-to-Front Ordering
+        - Painter's Algorithm: Back-to-Front Rendering
+        - Camera in Front of Plane
+            - Back Subtree -> Current Node -> Front Subtree
+        - Camera Behind Plane
+            - Front Subtree -> Current Node -> Back Subtree
+        - Historical Use: Rendering Without Z-Buffer
+        - Visibility Culling
+            - Reduce Draw Calls
+            - Reduce Processed Primitives / Fragments
+            - Reduce GPU Work & Memory Bandwidth
+
+- Narrow Phase: Separating Axis Theorem (SAT)
+    - Convex Shapes
+    - Principle
+        - Separating Axis Exists -> No Collision
+        - No Separating Axis -> Collision
+    - Step 1: Identify Candidate Axes
+        - 2D: Normals of Polygon Edges
+        - 3D: Face Normals + Cross Products of Edges
+        - Edge Normal (2D): $n=(-e_y,e_x)$
+    - Step 2: Project Vertices onto Each Axis
+        - Projection: $p_i = v_i\cdot n$
+        - Interval: $[p_{\min},p_{\max}]$
+    - Step 3: Test Interval Overlap
+        - $A_{\max}<B_{\min}$ or $B_{\max}<A_{\min}$
+        - Non-Overlap -> Separating Axis -> No Collision
+        - Overlap -> Check Next Axis
+    - Step 4: Final Decision
+        - Any Separating Axis -> No Collision
+        - All Candidate Axes Overlap -> Collision
+
+- Narrow Phase: Gilbert-Johnson-Keerthi (GJK)
+    - Convex Shape Intersection
+    - Key Concepts
+        - Shapes as Sets of Points
+        - Minkowski Difference
+            - $A-B=\{a-b\mid a\in A,b\in B\}$
+            - Origin Inside $A-B$ <-> Shapes Intersect
+        - Support Function
+            - Farthest Point in Direction $d$
+            - $\mathrm{Support}(S,d)=\arg\max_{p\in S}(p\cdot d)$
+            - $\mathrm{Support}(A-B,d)=\mathrm{Support}(A,d)-\mathrm{Support}(B,-d)$
+            - Avoid Explicit Minkowski Difference Construction
+        - Simplex
+            - 1 Point: Point
+            - 2 Points: Line Segment
+            - 3 Points: Triangle / Face
+            - 4 Points: Tetrahedron
+
+    - GJK Algorithm
+        - Step 1: Choose Initial Direction $d$
+        - Step 2: Find Support Point $p$ on $A-B$
+            - Add $p$ to Simplex
+        - Step 3: Test Support Point
+            - $p\cdot d < 0$ -> No Collision
+            - Otherwise -> Continue
+        - Step 4: Choose New Direction Toward Origin
+            - Find New Support Point
+        - Step 5: Update Simplex
+            - Add New Point
+            - Remove Unnecessary Points
+            - Keep Simplex Closest to Origin
+            - 2D: At Most 3 Points
+            - 3D: At Most 4 Points
+        - Step 6: Test Origin Containment
+            - Origin Inside Simplex -> Collision
+            - Otherwise -> Repeat
+
+    - Concave Shapes
+        - Convex Decomposition
+        - Convex Hull as Conservative Approximation
+
+- Logical Partitioning: Portals and Zones
+    - Designer-Driven Visibility Culling
+    - Zones
+        - Logical Regions / Rooms
+        - Group Geometry & Objects
+    - Portals
+        - Connections Between Zones
+        - Doors / Windows
+        - Usually Polygons
+    - Rendering Process
+        - Start from Camera's Current Zone
+        - Render Current Zone
+        - Find Visible Portals
+        - Recursively Visit Connected Zones
+        - Portal Clipping -> Restrict View Frustum
+
+- Potentially Visible Set (PVS)
+    - Precomputed Potentially Visible Regions / Geometry
+    - Associated with Zone / Region / BSP Leaf
+    - Conservative Visibility Estimate
+        - May Include Invisible Geometry
+        - Must Not Exclude Potentially Visible Geometry
+    - Runtime
+        - Identify Camera's Current Region
+        - Look Up Corresponding PVS
+        - Further Reduce with Frustum Culling / Portal Clipping
+    - Benefits
+        - Avoid Processing Known Invisible Regions
+        - Reduce CPU Work
+        - Reduce Draw Calls
+        - Reduce Unnecessary Rendering
+    - Relationship
+        - Portals / Zones: Spatial Connectivity
+        - PVS: Conservative Visibility Information
+        - Portals Can Be Used to Compute PVS
+        - Neither Strictly Requires the Other
 
 
 

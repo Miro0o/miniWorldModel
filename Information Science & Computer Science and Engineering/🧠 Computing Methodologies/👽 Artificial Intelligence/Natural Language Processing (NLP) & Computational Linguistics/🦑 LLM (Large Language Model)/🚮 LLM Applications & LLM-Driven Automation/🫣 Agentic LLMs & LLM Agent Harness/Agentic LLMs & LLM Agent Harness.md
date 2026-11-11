@@ -77,8 +77,6 @@ AgentGym: Evolving Large Language Model-based Agents across Diverse Environments
 - [Jiabin Tang](https://arxiv.org/search/cs?searchtype=author&query=Tang,+J), [Lianghao Xia](https://arxiv.org/search/cs?searchtype=author&query=Xia,+L), [Zhonghang Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+Z), [Chao Huang](https://arxiv.org/search/cs?searchtype=author&query=Huang,+C)
 - The powerful reasoning capabilities of Large Language Models (LLMs) in mathematics and coding, combined with their ability to automate complex tasks through agentic frameworks, present unprecedented opportunities for accelerating scientific innovation. In this paper, we introduce AI-Researcher, a fully autonomous research system that transforms how AI-driven scientific discovery is conducted and evaluated. Our framework seamlessly orchestrates the complete research pipeline--from literature review and hypothesis generation to algorithm implementation and publication-ready manuscript preparation--with minimal human intervention. To rigorously assess autonomous research capabilities, we develop Scientist-Bench, a comprehensive benchmark comprising state-of-the-art papers across diverse AI research domains, featuring both guided innovation and open-ended exploration tasks. Through extensive experiments, we demonstrate that AI-Researcher achieves remarkable implementation success rates and produces research papers that approach human-level quality. This work establishes new foundations for autonomous scientific innovation that can complement human researchers by systematically exploring solution spaces beyond cognitive limitations.
 
-https://github.com/OpenCoworkAI/open-cowork
-
 
 ### Agentic (M)LLM Products
 https://labs.google.com/mariner/landing
@@ -507,7 +505,8 @@ site:github.com "Codex" "Claude Code" "Cursor" "SKILL.md"
 
 
 
-## Agent Implementation 🤔
+## Agent & Harness Implementation 🤔
+### LLM Agent Implementation
 > [!Links]
 > ↗ [LLM Utilization & Prompt, Context, and Harness Engineering](../../LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering.md)
 > 
@@ -525,8 +524,7 @@ site:github.com "Codex" "Claude Code" "Cursor" "SKILL.md"
 > ↗ [Hermes Agent](../../../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS/Hermes%20Agent.md)
 > ↗ [nanobot](../../../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS/nanobot.md)
 
-https://github.com/junhoyeo/tokscale
-**Tokscale** helps you monitor and analyze your token consumption from:
+> 🔗 https://github.com/junhoyeo/tokscale
 
 | Client                                                                                                                         | Data Location                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -594,6 +592,19 @@ https://github.com/junhoyeo/tokscale
 | [BB](https://getbb.app/)                                                                                                       | `~/.bb/bb.db`, `$BB_DATA_DIR/bb.db`, `~/.bb-dev/*/bb.db`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
 Get real-time pricing calculations using [🚅 LiteLLM's pricing data](https://github.com/BerriAI/litellm), with support for tiered pricing models and cache token discounts.
+
+
+### LLM Agent Management & Augmentation
+https://github.com/OpenCoworkAI/open-cowork
+
+https://github.com/junhoyeo/tokscale
+**Tokscale** helps you monitor and analyze your token consumption.
+
+https://herdr.dev/
+https://github.com/herdrdev/herdr
+
+https://usemagpie.ai/
+https://github.com/yetone/magpie
 
 
 
