@@ -364,6 +364,9 @@ Estimating AI productivity gains from Claude conversations
 > - [Next token prediction](https://cameronrwolfe.substack.com/i/136638774/understanding-next-token-prediction): this [self-supervised](https://cameronrwolfe.substack.com/i/76273144/self-supervised-learning) training objective underlies nearly all LLM functionality and is used by SFT!
 > - [Language Model Pretraining](https://cameronrwolfe.substack.com/i/136638774/language-model-pretraining): language models are pretrained over a massive, unlabeled textual corpus. 
 > - [Language Model Inference](https://cameronrwolfe.substack.com/i/136638774/autoregressive-inference-process): language models can be used to generate coherent sequences of text via autoregressive next token prediction.
+> 
+> 🤖 GPT Sol 6.1
+> https://chatgpt.com/share/6af5d73f-27b4-83ec-a717-45618786b728
 
 ↗ [Natural Language Processing (NLP) /Intro](../Natural%20Language%20Processing%20(NLP)%20&%20Computational%20Linguistics.md#Intro)
 
@@ -424,10 +427,10 @@ https://stanford-cs324.github.io/winter2022/lectures/scaling-laws/
 		- ↗ [RLFT (Reinforcement Learning Fine Tuning)](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Training/Post-Training%20&%20Fine%20Tuning/Fine%20Tuning%20Methods/RLFT%20(Reinforcement%20Learning%20Fine%20Tuning)/RLFT%20(Reinforcement%20Learning%20Fine%20Tuning).md)
 	- ↗ [Reinforcement Learning (RL) & Sequential Decision Making](../../🗝️%20AI%20Basics%20&%20Major%20Techniques/Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Reinforcement%20Learning%20(RL)%20&%20Sequential%20Decision%20Making/Reinforcement%20Learning%20(RL)%20&%20Sequential%20Decision%20Making.md)
 		- ↗ [LLM and RL](../../🗝️%20AI%20Basics%20&%20Major%20Techniques/Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Reinforcement%20Learning%20(RL)%20&%20Sequential%20Decision%20Making/LLM%20and%20RL.md)
-- ↗ [LLM Utilization & Prompt, Context, and Harness Engineering](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering.md) (In-Context Learning)
-	- ↗ [CoT (Chain-of-Thought)](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/CoT%20(Chain-of-Thought).md)
-	- ↗ [RAG (Retrieval Augmented Generation)](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/RAG%20(Retrieval%20Augmented%20Generation).md)
-	- ↗ [Context Engineering & ICL (In-Context Learning)](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/Context%20Engineering%20&%20ICL%20(In-Context%20Learning).md)
+- ↗ [LLM Utilization & Application & Harness Engineering](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering.md) (In-Context Learning)
+	- ↗ [CoT (Chain-of-Thought)](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/CoT%20(Chain-of-Thought).md)
+	- ↗ [RAG (Retrieval Augmented Generation)](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/RAG%20(Retrieval%20Augmented%20Generation).md)
+	- ↗ [Context Engineering & ICL (In-Context Learning)](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/Context%20Engineering%20&%20ICL%20(In-Context%20Learning).md)
 #### LLM Reasoning & Large Reasoning Models (LRM) 🤔
 > [!links]
 > ↗ [Logic (and Critical Thinking)](../../../../../Other%20Networks%20of%20Knowledge/♂%20Philosophy%20&%20Its%20History/Classical%20Philosophy/Western%20Philosophy%20&%20Its%20History/🎼%20Logic%20(and%20Critical%20Thinking)/Logic%20(and%20Critical%20Thinking).md) "reasoning"
@@ -446,7 +449,7 @@ Unlike traditional language models that generate responses immediately, reasonin
 In operation, reasoning models generate internal chains of intermediate steps, then select and refine a final answer. [OpenAI](https://en.wikipedia.org/wiki/OpenAI "OpenAI") reported that o1's accuracy improves as the model is given more [reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning "Reinforcement learning") during training and more test-time compute at inference. The company initially chose to hide raw chains and instead return a model-written summary, stating that it "decided not to show" the underlying thoughts so researchers could monitor them without exposing unaligned content to end users. Commercial deployments document separate "reasoning tokens" that meter hidden thinking and a control for "reasoning effort" that tunes how much compute the model uses. These features make the models slower than ordinary chat systems while enabling stronger performance on difficult problems.
 
 
-### LLM Infrastructure & Deployment
+### LLM Infrastructure (Inference, Serving, Training, Deployment)
 ↗ [LLM Infrastructure (Deployment & Inference)](LLM%20Infrastructure%20(Deployment%20&%20Inference)/LLM%20Infrastructure%20(Deployment%20&%20Inference).md)
 ↗ [AI (Data) Infrastructure & Machine Learning Systems](../../🏗️%20AI%20(Data)%20Infrastructure%20&%20Machine%20Learning%20Systems/AI%20(Data)%20Infrastructure%20&%20Machine%20Learning%20Systems.md)
 
@@ -455,10 +458,10 @@ In operation, reasoning models generate internal chains of intermediate steps, t
 
 
 ### LLM Applications & LLM-Driven Automation
-↗ [LLM Applications & LLM-Driven Automation](🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/LLM%20Applications%20&%20LLM-Driven%20Automation.md)
+↗ [LLM Utilization & Application & Harness Engineering](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering.md)
 
 Agentic LLM and LLM OS
-- ↗ [Agentic LLMs & LLM Agent Harness](🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
+- ↗ [Agentic LLMs & LLM Agent Harness](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
 - ↗ [AI Agent Assistants (General Purpose) & LLM OS](../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS.md)
 
 Artificial General Intelligence?

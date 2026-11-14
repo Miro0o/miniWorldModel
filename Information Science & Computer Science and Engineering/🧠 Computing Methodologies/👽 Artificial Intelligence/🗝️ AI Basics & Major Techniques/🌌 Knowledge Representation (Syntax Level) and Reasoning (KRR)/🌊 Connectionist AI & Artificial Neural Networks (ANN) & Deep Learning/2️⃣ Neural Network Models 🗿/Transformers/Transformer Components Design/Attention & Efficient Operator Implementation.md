@@ -162,7 +162,7 @@ Computation behind attention:
 ![](../../../../../../../../../Assets/Pics/Pasted%20image%2020260404213907.png)
 
 
-##### Masked Attention & Causal Attention
+##### Masked (Causal) Attention & Bi-directional Attention
 > 🔗 https://en.wikipedia.org/wiki/Attention_(machine_learning)#Masked_attention
 
 
@@ -233,6 +233,14 @@ DeepSeek 的一套 Attention 实现可以同时具有 MLA 的 KV 压缩、DSA �
 下面逐类展开。
 
 
+### Hybrid Attention Arch in LLM
+| 模型（讲义示例）        | Hybrid 组成                  | 比例  | 主要思路                    |
+| --------------- | -------------------------- | --- | ----------------------- |
+| Command A       | SWA + Full                 | 3:1 | 局部计算 + 全局交互             |
+| Minimax M1      | Linear + Full              | 7:1 | 线性状态计算 + Full Attention |
+| Qwen 3.5 / Next | Gated DeltaNet + Attention | 3:1 | 门控状态更新 + Full Attention |
+
+
 
 ## Hardware-Efficient Attention & Operator Optimization
 > [!links]
@@ -299,13 +307,19 @@ FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Servin
 
 
 ## Compact Attention
-### GQA (Group Query Attention)
+> [!links]
+> ↗ [LLM Infrastructure (Deployment & Inference)](../../../../../../Natural%20Language%20Processing%20(NLP)%20&%20Computational%20Linguistics/🦑%20LLM%20(Large%20Language%20Model)/LLM%20Infrastructure%20(Deployment%20&%20Inference)/LLM%20Infrastructure%20(Deployment%20&%20Inference).md) "KV Cache"
 
 
 ### MQA (Multi Query Attention)
 
 
+### GQA (Group Query Attention)
+
+
 ### MLA (Multi-head Latent Attention)
+> [!links]
+> ↗ [Dimensionality Reduction (Data Compression)](../../../../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Unsupervised%20Learning/Dimensionality%20Reduction%20(Data%20Compression)/Dimensionality%20Reduction%20(Data%20Compression).md)
 
 
 
@@ -334,7 +348,6 @@ Dynamic selection
 - Top-K Selection
 - LSH（Locality-Sensitive Hashing）
 - Cluster-based Routing
-
 
 ### StreamingLLM
 
@@ -376,7 +389,7 @@ Kernel Based Linear Attention
 Causal Linear Attention
 
 
-### DeltaNet /Gated DeltaNet
+### DeltaNet /Gated DeltaNet (GDN)
 
 
 ### KDA (Kimi Delta Attention)

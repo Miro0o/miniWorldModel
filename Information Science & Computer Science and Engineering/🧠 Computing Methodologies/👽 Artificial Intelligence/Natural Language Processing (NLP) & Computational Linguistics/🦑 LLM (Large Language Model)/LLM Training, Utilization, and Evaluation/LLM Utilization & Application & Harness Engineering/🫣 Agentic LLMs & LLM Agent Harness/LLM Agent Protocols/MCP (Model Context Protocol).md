@@ -41,7 +41,7 @@ For more information on MCP, see [the official MCP documentation](https://model
 
 Using MCP, AI applications like Claude or ChatGPT can connect to data sources (e.g. local files, databases), tools (e.g. search engines, calculators) and workflows (e.g. specialized prompts)—enabling them to access key information and perform tasks.Think of MCP like a USB-C port for AI applications. Just as USB-C provides a standardized way to connect electronic devices, MCP provides a standardized way to connect AI applications to external systems.
 
-![](../../../../../../../../Assets/Pics/Pasted%20image%2020251101150728.png)
+![](../../../../../../../../../Assets/Pics/Pasted%20image%2020251101150728.png)
 
 The Model Context Protocol includes the following projects:
 - [MCP Specification](https://modelcontextprotocol.io/specification/latest): A specification of MCP that outlines the implementation requirements for clients and servers.
@@ -53,11 +53,11 @@ The Model Context Protocol includes the following projects:
 
 ## Architecture of MCP
 ### Participants
-![MCP.excalidraw | 800](../../../../../../../../Assets/Illustrations/AI%20&%20LLM/MCP.excalidraw.md)
+![MCP.excalidraw | 800](../../../../../../../../../Assets/Illustrations/AI%20&%20LLM/MCP.excalidraw.md)
 #### MCP Hosts (LLM Applications)
-↗ [Claude Code](../../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/AI%20Coding%20Assistant%20&%20Agents/Claude%20Code.md)
-↗ [Cursor](../../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/AI%20IDE/Cursor.md)
-↗ [Github Copilot](../../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/AI%20Coding%20Assistant%20&%20Agents/Github%20Copilot.md)
+↗ [Claude Code](../../../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/AI%20Coding%20Assistant%20&%20Agents/Claude%20Code.md)
+↗ [Cursor](../../../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/AI%20IDE/Cursor.md)
+↗ [Github Copilot](../../../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/AI%20Coding%20Assistant%20&%20Agents/Github%20Copilot.md)
 #### MCP Servers
 > 🔗 https://modelcontextprotocol.io/docs/learn/server-concepts
 

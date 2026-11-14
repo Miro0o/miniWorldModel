@@ -11,6 +11,11 @@
 ↗ [Objective & Cost & Loss Functions](../../../../../../../🗝️%20AI%20Basics%20&%20Major%20Techniques/🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Tuning%20&%20Hyperparameter%20Optimization%20(HPO)/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
 
 
+### Learning Resources
+https://huggingface.co/docs/peft/index
+https://github.com/huggingface/peft
+
+
 ### Other Resources
 https://arxiv.org/abs/2312.12148?dtid=oblgzzz000659
 Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment
@@ -24,11 +29,15 @@ Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critic
 ![](../../../../../../../../../../Assets/Pics/Screenshot%202025-09-15%20at%2013.01.37.png)
 <small>Zhao, W. X., Zhou, K., Li, J., Tang, T., Wang, X., Hou, Y., Min, Y., Zhang, B., Zhang, J., Dong, Z., Du, Y., Yang, C., Chen, Y., Chen, Z., Jiang, J., Ren, R., Li, Y., Tang, X., Liu, Z., … Wen, J.-R. (2025). _A Survey of Large Language Models_ (arXiv:2303.18223). arXiv. <br> <a>https://doi.org/10.48550/arXiv.2303.18223</a></small>
 
+1. Full fine-tuning
+2. Head-only
+3. PEFT
+
 
 
 ## PEFT Catalog
 > 🤖 GPT 6.1 Sol
-> https://chatgpt.com/share/6af45403-1c38-83ee-92b4-7de457adf0c8
+> https://chatgpt.com/share/6af5dccf-eb34-83e8-99f2-eec19b356dac
 > 
 > 范围：2019–2026 年具有代表性的 PEFT 方法。
 > 分类原则：按照参数更新机制分类；量化、多任务组合等作为横向扩展。
@@ -49,7 +58,30 @@ Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critic
 | 9. Hybrid / Multi-Task / MoE PEFT           | 组合多个 Adapter、Prompt 或 LoRA，并学习组合策略        | AdapterFusion、UniPELT、AdaMix、ATTEMPT、LoraHub、X-LoRA、MixLoRA                      |
 
 
+**从数学角度，如何真正理解这些路线之间的关系？**
+最关键的是不要把不同的更新机制误认为完全互斥的算法类别。
+
+假设一个预训练 Linear Layer 是：$y=W_0x+b$
+其中 $W_0$ 冻结。
+
+不同 PEFT 方法，实际上可以通过下面几个问题区分。
+
+| 数学问题             | 对应路线               | 最典型的表达                               |
+| ---------------- | ------------------ | ------------------------------------ |
+| 能否额外学习一个函数？      | Adapter            | $h'=h+A_\phi(h)$                     |
+| 能否通过输入条件影响模型？    | Prompt / Prefix    | $X'=[P;X]$                           |
+| 能否只学习低维权重变化？     | LoRA               | $W=W_0+BA$                           |
+| 能否限制权重的几何变换？     | OFT                | $W=W_0R^\top$                        |
+| 能否只缩放现有 Feature？ | IA³ / SSF          | $h'=\gamma\odot h+\beta$             |
+| 能否只修改部分参数？       | Selective / Sparse | $\theta=\theta_0+M\odot\Delta\theta$ |
+| 能否把学习放在独立网络中？    | Side-Tuning        | $y=f_0(x)+g_\phi(x)$                 |
+| 能否压缩 Base Model？ | QLoRA              | $W_0\rightarrow Q_4(W_0)$            |
+| 能否组合多套适配参数？      | MoE / Fusion       | $\Delta h=\sum_i g_i(x)A_i(h)$       |
+
+
 ### 1. Adapter-based Tuning
+> [!links]
+> ↗ [Adapter Tuning](Adapter%20Tuning.md)
 
 核心机制：在 Pretrained Model 中插入小型神经网络，保持原始 Backbone 的参数冻结。
 
@@ -64,53 +96,85 @@ Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critic
 
 
 ### 2. Soft Prompt / Prefix Tuning
+> [!links]
+> ↗ [Prompt Tuning](Prompt%20Tuning.md)
+> ↗ [Prefix Tuning](Prefix%20Tuning.md)
 
 核心机制：不直接修改模型 Weight Matrix，而是学习可以影响模型处理过程的连续 Prompt 或 Prefix Parameters。
 
-| 方法 | 年份 | 原始论文来源 | 核心公式 | 简短解释 |
-|---|---|---|---|---|
-| Prefix-Tuning | 2021 | [Li & Liang, Prefix-Tuning: Optimizing Continuous Prompts for Generation](https://arxiv.org/abs/2101.00190) | $K'=[P_K;K],\quad V'=[P_V;V]$ | 在 Transformer Attention 中注入可学习的连续 Prefix，使真实 Tokens 能够 Attend to 虚拟 Tokens。 |
-| Prompt Tuning | 2021 | [Lester et al., The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691) | $X'=[P;E(X)]$ | 只在输入 Embedding 层加入可学习的 Soft Prompt，冻结原模型。 |
-| P-Tuning | 2021 | [Liu et al., GPT Understands, Too](https://arxiv.org/abs/2103.10385) | $P=g_{\phi}(Z)$ | 使用 Prompt Encoder（例如 BiLSTM）生成连续 Prompt Embeddings，减轻人工设计 Prompt 的负担；原论文也研究了非冻结模型设置。 |
-| P-Tuning v2 / Deep Prompt Tuning | 2021（ACL 2022） | [Liu et al., P-Tuning v2](https://arxiv.org/abs/2110.07602) | $P=\{P^{(1)},\ldots,P^{(L)}\}$ | 将 Prompt Tuning 扩展到多个 Transformer Layers，而不只在输入层加入 Prompt，提高对 NLU 和序列标注任务的适用性。 |
-| Visual Prompt Tuning (VPT) | 2022 | [Jia et al., Visual Prompt Tuning](https://arxiv.org/abs/2203.12119) | $H_0'=[P;E_{\mathrm{patch}}(X)]$ | 在 Vision Transformer 的 Patch Embeddings 中加入可学习的 Prompt Tokens，包括 Shallow 和 Deep 两种方案。 |
-| LLaMA-Adapter | 2023 | [Zhang et al., LLaMA-Adapter: Efficient Fine-tuning with Zero-init Attention](https://arxiv.org/abs/2303.16199) | $h'=h+g_{\phi}\operatorname{Attn}_{\mathrm{prompt}}(h,P)$ | 在高层 Transformer 中注入可学习 Prompt，并使用零初始化的 Attention Gating 控制适配信号。公式为结构示意。 |
+| 方法                               | 年份             | 原始论文来源                                                                                                          | 核心公式                                                      | 简短解释                                                                                  |
+| -------------------------------- | -------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Prefix-Tuning                    | 2021           | [Li & Liang, Prefix-Tuning: Optimizing Continuous Prompts for Generation](https://arxiv.org/abs/2101.00190)     | $K'=[P_K;K],\quad V'=[P_V;V]$                             | 在 Transformer Attention 中注入可学习的连续 Prefix，使真实 Tokens 能够 Attend to 虚拟 Tokens。           |
+| Prompt Tuning                    | 2021           | [Lester et al., The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691)     | $X'=[P;E(X)]$                                             | 只在输入 Embedding 层加入可学习的 Soft Prompt，冻结原模型。                                             |
+| P-Tuning                         | 2021           | [Liu et al., GPT Understands, Too](https://arxiv.org/abs/2103.10385)                                            | $P=g_{\phi}(Z)$                                           | 使用 Prompt Encoder（例如 BiLSTM）生成连续 Prompt Embeddings，减轻人工设计 Prompt 的负担；原论文也研究了非冻结模型设置。  |
+| P-Tuning v2 / Deep Prompt Tuning | 2021（ACL 2022） | [Liu et al., P-Tuning v2](https://arxiv.org/abs/2110.07602)                                                     | $P=\{P^{(1)},\ldots,P^{(L)}\}$                            | 将 Prompt Tuning 扩展到多个 Transformer Layers，而不只在输入层加入 Prompt，提高对 NLU 和序列标注任务的适用性。        |
+| Visual Prompt Tuning (VPT)       | 2022           | [Jia et al., Visual Prompt Tuning](https://arxiv.org/abs/2203.12119)                                            | $H_0'=[P;E_{\mathrm{patch}}(X)]$                          | 在 Vision Transformer 的 Patch Embeddings 中加入可学习的 Prompt Tokens，包括 Shallow 和 Deep 两种方案。 |
+| LLaMA-Adapter                    | 2023           | [Zhang et al., LLaMA-Adapter: Efficient Fine-tuning with Zero-init Attention](https://arxiv.org/abs/2303.16199) | $h'=h+g_{\phi}\operatorname{Attn}_{\mathrm{prompt}}(h,P)$ | 在高层 Transformer 中注入可学习 Prompt，并使用零初始化的 Attention Gating 控制适配信号。公式为结构示意。               |
+
+### 3. Low-Rank / Structured Reparameterization 🤔
+> [!links]
+> ↗ [Low-Rank (LoRA) & Structured Reparameterization](Low-Rank%20(LoRA)%20&%20Structured%20Reparameterization.md)
+
+核心思想：冻结预训练权重 $W_0$，通过低维参数或结构化参数表示模型的权重更新。
+
+标准 LoRA：
+$W=W_0+\Delta W,\qquad \Delta W=\frac{\alpha}{r}BA$
+
+根据主要创新点，将相关方法分为四条子路线：
+
+| 子路线 | 核心问题 | 代表方法 |
+|---|---|---|
+| 3.1 Parameterization & Expressivity | 如何表示 $\Delta W$？能够表达什么类型的权重更新？ | Intrinsic SAID、LoRA、KronA、VeRA、DoRA、RandLoRA、PVeRA |
+| 3.2 Rank & Budget Allocation | 如何选择 Rank？如何给不同层分配参数预算？ | DyLoRA、AdaLoRA |
+| 3.3 Initialization & Decomposition | 如何初始化可训练参数？如何利用预训练权重的结构？ | PiSSA |
+| 3.4 Optimization & Training Efficiency | 如何改善优化、训练稳定性和内存效率？ | LoRA-FA、rsLoRA、LoRA+ |
+
+> 注：分类依据是方法的主要创新点，并非严格互斥。例如 AdaLoRA 同时涉及 Parameterization 和 Rank Allocation，LoRA-FA 也改变了可训练参数空间。
 
 
-### 3. Low-Rank / Structured Reparameterization
+**3.1 参数化结构与表达能力（Parameterization & Expressivity）**
+研究问题：除了标准 LoRA 的 $\Delta W=BA$，还能使用什么数学结构表示权重更新？这些结构如何影响参数量、更新矩阵的 Rank 和表达能力？
 
-核心机制：冻结原始 Weight Matrix，用少量可训练参数生成一个结构化的权重变化 $\Delta W$。
+| 方法 | 年份 | 原始论文来源 | 核心公式 | 主要创新点 | 简短解释 |
+|---|---|---|---|---|---|
+| Intrinsic SAID | 2020（ACL 2021） | [Aghajanyan et al., Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning](https://arxiv.org/abs/2012.13255) | $\theta=\theta_0+Pz,\quad z\in\mathbb R^d,\ d\ll D$ | Low-Dimensional Subspace | 将高维模型的参数更新限制在低维随机投影子空间中，为低维微调提供理论与实证依据。 |
+| LoRA | 2021（ICLR 2022） | [Hu et al., LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | $W=W_0+\frac{\alpha}{r}BA$ | Low-Rank Factorization | 使用两个可训练的小矩阵生成低秩权重修正，满足 $\operatorname{rank}(BA)\leq r$，减少可训练参数。 |
+| KronA | 2022 | [Edalati et al., KronA: Parameter Efficient Tuning with Kronecker Adapter](https://arxiv.org/abs/2212.10650) | $W=W_0+s(A\otimes B)$ | Kronecker Product | 使用 Kronecker Product 代替普通的低秩矩阵乘积，构造结构化权重更新。 |
+| VeRA | 2023（ICLR 2024） | [Kopiczko et al., VeRA: Vector-based Random Matrix Adaptation](https://arxiv.org/abs/2310.11454) | $\Delta W=\operatorname{diag}(b)B_{\mathrm{rand}}\operatorname{diag}(d)A_{\mathrm{rand}}$ | Frozen Random Matrices + Trainable Vectors | 冻结并共享随机投影矩阵，仅训练缩放向量，进一步减少任务专属参数。 |
+| DoRA | 2024 | [Liu et al., DoRA: Weight-Decomposed Low-Rank Adaptation](https://arxiv.org/abs/2402.09353) | $V=W_0+BA,\quad W=m\odot\frac{V}{\|V\|_{\mathrm{col}}}$ | Magnitude-Direction Decomposition | 将权重的 Magnitude 与 Direction 分离，使用 LoRA 更新 Direction，并单独学习 Magnitude。 |
+| RandLoRA | 2025 | [Albert et al., RandLoRA: Full-rank Parameter-efficient Fine-tuning](https://arxiv.org/abs/2502.00987) | $\Delta W=\sum_i\Delta W_i$ | Full-Rank Update via Random Bases | 组合多个固定随机低秩基与可训练缩放参数，使整体权重更新能够具有 Full Rank，缓解标准 LoRA 的 Rank 限制。 |
+| PVeRA | 2025（WACV 2026） | [Fillioux et al., PVeRA: Probabilistic Vector-Based Random Matrix Adaptation](https://arxiv.org/abs/2512.07703) | $z=\mu+\sigma\odot\epsilon,\quad\epsilon\sim\mathcal N(0,I)$ | Probabilistic Parameterization | 将 VeRA 扩展为概率式适配，通过学习参数分布而非单一确定性参数进行微调；公式展示通用重参数化采样机制。 |
 
-#### 3.1 低秩分解及其扩展
+**3.2 Rank 与参数预算分配（Rank & Budget Allocation）**
+研究问题：标准 LoRA 需要人为指定 Rank $r$。但不同任务、不同 Transformer Layers 对适配容量的需求可能不同。能否动态选择 Rank，或将有限的参数预算分配给更重要的层？
 
-| 方法 | 年份 | 原始论文来源 | 核心公式 | 简短解释 |
-|---|---|---|---|---|
-| Intrinsic SAID | 2020（ACL 2021） | [Aghajanyan et al., Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning](https://arxiv.org/abs/2012.13255) | $\theta=\theta_0+Pz,\quad z\in\mathbb R^d,\ d\ll D$ | 通过随机投影，将高维参数优化限制在低维 Intrinsic Subspace；是低维微调的重要理论与方法探索。 |
-| LoRA | 2021（ICLR 2022） | [Hu et al., LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | $W=W_0+\frac{\alpha}{r}BA$ | 使用两个可训练的小矩阵生成低秩权重修正，满足 $\operatorname{rank}(BA)\leq r$。 |
-| KronA | 2022 | [Edalati et al., KronA: Parameter Efficient Tuning with Kronecker Adapter](https://arxiv.org/abs/2212.10650) | $W=W_0+s(A\otimes B)$ | 用 Kronecker Product 表示权重更新，而不是直接使用 LoRA 的普通低秩矩阵乘积。 |
-| DyLoRA | 2022（EACL 2023） | [Valipour et al., DyLoRA](https://aclanthology.org/2023.eacl-main.239/) | $\Delta W_b=B_{[:,1:b]}A_{[1:b,:]}$ | 在训练时考虑多个不同 Rank，使训练完成后的 Adapter 能按需要选择不同 Rank。 |
-| AdaLoRA | 2023 | [Zhang et al., AdaLoRA: Adaptive Budget Allocation](https://arxiv.org/abs/2303.10512) | $\Delta W=P\Lambda Q$ | 使用类似 SVD 的更新参数化，并基于重要性动态调整不同层的 Rank Budget。 |
-| VeRA | 2023（ICLR 2024） | [Kopiczko et al., VeRA: Vector-based Random Matrix Adaptation](https://arxiv.org/abs/2310.11454) | $\Delta W=\operatorname{diag}(b)B_{\mathrm{rand}}\operatorname{diag}(d)A_{\mathrm{rand}}$ | 跨层共享冻结的随机矩阵，只训练缩放向量，进一步减少任务专属参数。 |
-| DoRA | 2024 | [Liu et al., DoRA: Weight-Decomposed Low-Rank Adaptation](https://arxiv.org/abs/2402.09353) | $V=W_0+BA,\quad W=m\odot\frac{V}{\|V\|_{\mathrm{col}}}$ | 将 Weight Magnitude 与 Direction 分开处理，使用 LoRA 学习方向变化，并训练幅值参数。 |
-| PiSSA | 2024 | [Meng et al., PiSSA: Principal Singular Values and Singular Vectors Adaptation](https://arxiv.org/abs/2404.02948) | $W_0=U_r\Sigma_rV_r^\top+W_{\mathrm{res}}$ | 使用预训练权重的主 Singular Components 初始化可训练部分，并冻结其余 Residual Components。 |
-| RandLoRA | 2025 | [Albert et al., RandLoRA: Full-rank Parameter-efficient Fine-tuning](https://arxiv.org/abs/2502.00987) | $\Delta W=\sum_i\Delta W_i,\quad \Delta W_i=B_i^{\mathrm{fixed}}D_iA_i^{\mathrm{fixed}}$ | 组合固定的随机低秩基与可训练 Scaling Parameters，使整体更新可以具有 Full Rank。公式为结构示意。 |
-| PVeRA | 2025（WACV 2026） | [Fillioux et al., PVeRA: Probabilistic Vector-Based Random Matrix Adaptation](https://arxiv.org/abs/2512.07703) | $z=\mu+\sigma\odot\epsilon,\quad\epsilon\sim\mathcal N(0,I)$ | 将 VeRA 的适配机制扩展为概率式参数化，学习 Adaptation 的分布，而不是单一确定性权重。公式展示其重参数化采样机制。 |
+| 方法 | 年份 | 原始论文来源 | 核心公式 | 主要创新点 | 简短解释 |
+|---|---|---|---|---|---|
+| DyLoRA | 2022（EACL 2023） | [Valipour et al., DyLoRA: Parameter Efficient Tuning of Pre-trained Models Using Dynamic Search-Free Low-Rank Adaptation](https://aclanthology.org/2023.eacl-main.239/) | $\Delta W_b=B_{[:,1:b]}A_{[1:b,:]}$ | Dynamic Rank | 训练时考虑多个截断 Rank，使同一个 LoRA Adapter 能够在训练后使用不同的 Rank，而不必为每个 Rank 单独训练。 |
+| AdaLoRA | 2023 | [Zhang et al., AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2303.10512) | $\Delta W=P\Lambda Q$ | Adaptive Rank Allocation | 使用类似 SVD 的参数化，并根据更新成分的重要性动态调整不同层的 Rank Budget，将参数分配给更重要的部分。 |
 
-#### 3.2 LoRA 的优化、初始化与缩放改进
+**3.3 初始化与预训练权重分解（Initialization & Decomposition）**
+研究问题：标准 LoRA 通常随机初始化 $A$，并将 $B$ 初始化为零。能否利用预训练权重本身的数学结构，选择更有效的初始化方向，从而改善收敛速度和微调效果？
 
-| 方法 | 年份 | 原始论文来源 | 核心公式 | 简短解释 |
-|---|---|---|---|---|
-| LoRA-FA | 2023 | [Zhang et al., LoRA-FA: Memory-efficient Low-rank Adaptation](https://arxiv.org/abs/2308.03303) | $\Delta W=BA,\quad A\text{ fixed},\ B\text{ trainable}$ | 冻结 Down-Projection $A$，只训练 Up-Projection $B$，以减少 Adapter 训练所需的 Activation Memory。 |
-| rsLoRA | 2023 | [Kalajdzievski, A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA](https://arxiv.org/abs/2312.03732) | $\Delta W=\frac{\alpha}{\sqrt r}BA$ | 将 LoRA 原来的 $\alpha/r$ 缩放改为 $\alpha/\sqrt r$，改善高 Rank 情况下的训练尺度。 |
-| LoRA+ | 2024 | [Hayou et al., LoRA+: Efficient Low Rank Adaptation of Large Models](https://proceedings.mlr.press/v235/hayou24a.html) | $\eta_B=\lambda\eta_A,\quad\lambda>1$ | 不改变 LoRA 的矩阵结构，而是对 $A$ 与 $B$ 使用不同的 Learning Rates。 |
+| 方法 | 年份 | 原始论文来源 | 核心公式 | 主要创新点 | 简短解释 |
+|---|---|---|---|---|---|
+| PiSSA | 2024 | [Meng et al., PiSSA: Principal Singular Values and Singular Vectors Adaptation](https://arxiv.org/abs/2404.02948) | $W_0=U_r\Sigma_rV_r^\top+W_{\mathrm{res}}$ | SVD-Based Initialization | 通过 SVD 提取预训练权重的 Principal Singular Components，用它们初始化可训练的低秩部分，并冻结 Residual Components，使微调从预训练权重的重要方向开始。 |
 
-#### 3.3 其他结构化权重表示
+**3.4 优化、缩放与训练效率（Optimization & Training Efficiency）**
+研究问题：在使用低秩参数化后，如何优化训练过程？包括减少 Activation Memory、改善高 Rank 下的训练尺度，以及为不同低秩矩阵设计合适的 Learning Rate。
 
-| 方法 | 年份 | 原始论文来源 | 核心公式 | 简短解释 |
-|---|---|---|---|---|
-| LoHa | 2021 数学来源；2023 用于 LyCORIS | [FedPara](https://arxiv.org/abs/2108.06098) / [LyCORIS](https://arxiv.org/abs/2309.14859) | $\Delta W=(B_1A_1)\odot(B_2A_2)$ | 用两个低秩矩阵乘积的 Hadamard Product 生成更新。该数学形式源于 FedPara，后来用于 LyCORIS 的 LoHa Adapter。 |
-| LoKr | 2023 | [LyCORIS: Navigating Text-To-Image Customization](https://arxiv.org/abs/2309.14859) | $\Delta W=C\otimes D$ | 利用 Kronecker Product 表示权重更新，其中因子矩阵也可进一步低秩分解；是 LyCORIS 中的代表性方法。 |
-| FourierFT | 2024 | [Gao et al., Parameter-Efficient Fine-Tuning with Discrete Fourier Transform](https://proceedings.mlr.press/v235/gao24o.html) | $\Delta W=\mathcal F^{-1}(M\odot C)$ | 不直接训练整个权重修正矩阵，而是训练少量 Fourier Frequency Coefficients，再用逆变换重建更新。 |
+| 方法      | 年份   | 原始论文来源                                                                                                                                | 核心公式                                                    | 主要创新点                       | 简短解释                                                                                    |
+| ------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | --------------------------- | --------------------------------------------------------------------------------------- |
+| LoRA-FA | 2023 | [Zhang et al., LoRA-FA: Memory-efficient Low-rank Adaptation for Large Language Models Fine-tuning](https://arxiv.org/abs/2308.03303) | $\Delta W=BA,\quad A\text{ fixed},\ B\text{ trainable}$ | Activation Memory Reduction | 冻结随机初始化的 Down-Projection $A$，仅训练 Up-Projection $B$，减少与 Adapter 训练相关的 Activation Memory。 |
+| rsLoRA  | 2023 | [Kalajdzievski, A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA](https://arxiv.org/abs/2312.03732)                      | $\Delta W=\frac{\alpha}{\sqrt r}BA$                     | Rank-Stabilized Scaling     | 将标准 LoRA 的 Scaling Factor 从 $\alpha/r$ 调整为 $\alpha/\sqrt r$，改善 Rank 增大时的更新尺度和训练表现。      |
+| LoRA+   | 2024 | [Hayou et al., LoRA+: Efficient Low Rank Adaptation of Large Models](https://proceedings.mlr.press/v235/hayou24a.html)                | $\eta_B=\lambda\eta_A,\quad\lambda>1$                   | Differential Learning Rates | 保持 LoRA 的矩阵结构，但对 $A$ 和 $B$ 使用不同的 Learning Rates，改善优化效率和收敛表现。                            |
+#### Other Structured Reparameterization
+
+| 方法        | 年份                        | 原始论文来源                                                                                                                        | 核心公式                                 | 简短解释                                                                          |
+| --------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | ----------------------------------------------------------------------------- |
+| LoHa      | 2021 数学来源；2023 用于 LyCORIS | [FedPara](https://arxiv.org/abs/2108.06098) / [LyCORIS](https://arxiv.org/abs/2309.14859)                                     | $\Delta W=(B_1A_1)\odot(B_2A_2)$     | 用两个低秩矩阵乘积的 Hadamard Product 生成更新。该数学形式源于 FedPara，后来用于 LyCORIS 的 LoHa Adapter。 |
+| LoKr      | 2023                      | [LyCORIS: Navigating Text-To-Image Customization](https://arxiv.org/abs/2309.14859)                                           | $\Delta W=C\otimes D$                | 利用 Kronecker Product 表示权重更新，其中因子矩阵也可进一步低秩分解；是 LyCORIS 中的代表性方法。                |
+| FourierFT | 2024                      | [Gao et al., Parameter-Efficient Fine-Tuning with Discrete Fourier Transform](https://proceedings.mlr.press/v235/gao24o.html) | $\Delta W=\mathcal F^{-1}(M\odot C)$ | 不直接训练整个权重修正矩阵，而是训练少量 Fourier Frequency Coefficients，再用逆变换重建更新。                |
 
 
 ### 4. Orthogonal / Geometry-Preserving Adaptation
@@ -123,7 +187,6 @@ Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critic
 | COFT | 2023 | [Qiu et al., Controlling Text-to-Image Diffusion by Orthogonal Finetuning](https://arxiv.org/abs/2306.07280) | $W=W_0R^\top,\quad R\in\mathcal C_{\epsilon}$ | 在 OFT 的正交性约束之外，增加限制变换范围的约束，提高微调稳定性；$\mathcal C_{\epsilon}$ 为约束集合的简写。 |
 | BOFT | 2023（ICLR 2024） | [Liu et al., Parameter-Efficient Orthogonal Finetuning via Butterfly Factorization](https://arxiv.org/abs/2311.06243) | $R=\prod_{i=1}^{m}R_i,\quad R_i^\top R_i=I$ | 使用稀疏 Butterfly Factors 构造正交变换，比普通 OFT 的 Block-Diagonal Parameterization 具有不同的跨 Block 信息混合能力。 |
 | HRA | 2024 | [Yuan et al., Householder Reflection Adaptation](https://arxiv.org/abs/2405.17484) | $H(v)=I-\frac{2vv^\top}{v^\top v},\quad R=\prod_iH(v_i)$ | 使用一系列可学习的 Householder Reflections 构造正交矩阵；从数学上建立 Orthogonal Adaptation 与 Low-Rank Adaptation 的联系。 |
-
 
 ### 5. Feature Scaling / Modulation
 

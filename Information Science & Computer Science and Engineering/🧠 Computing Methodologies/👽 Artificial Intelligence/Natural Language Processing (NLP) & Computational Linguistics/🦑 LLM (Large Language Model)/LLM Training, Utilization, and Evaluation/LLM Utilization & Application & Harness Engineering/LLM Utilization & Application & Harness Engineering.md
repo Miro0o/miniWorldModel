@@ -1,4 +1,4 @@
-# LLM Utilization & Prompt, Context, and Harness Engineering
+# LLM Utilization & Application & Harness Engineering
 
 [TOC]
 
@@ -6,20 +6,44 @@
 
 ## Res
 ### Related Topics
-↗ [LLM Applications & LLM-Driven Automation](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/LLM%20Applications%20&%20LLM-Driven%20Automation.md)
-↗ [Agentic LLMs & LLM Agent Harness](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
+↗ [Cybernetics & Control Theory](../../../../../../🧮%20Mathematics/Cybernetics%20&%20Control%20Theory/Cybernetics%20&%20Control%20Theory.md)
 
-↗ [LLM Agentic Reasoning](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/📑%20LLM%20Agentic%20Reasoning/LLM%20Agentic%20Reasoning.md)
+↗ [LLM Agentic Reasoning](🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/📑%20LLM%20Agentic%20Reasoning/LLM%20Agentic%20Reasoning.md)
 ↗ [Uncertain Knowledge & Probabilistic Reasoning (Decision Making)](../../../../🗝️%20AI%20Basics%20&%20Major%20Techniques/🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/Uncertain%20Knowledge%20&%20Probabilistic%20Reasoning%20(Decision%20Making).md)
 ↗ [RLM (Reasoning Language Model) & LRM (Large Reasoning Model)](../RLM%20(Reasoning%20Language%20Model)%20&%20LRM%20(Large%20Reasoning%20Model).md)
 
-↗ [AI4Math](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4Math/AI4Math.md)
-↗ [AI4Code](../../../../../../Software%20Engineering/🤖%20AI4SE/🤔%20AI4Code/AI4Code.md)
+↗ [Awesome AI (Tools)](../../../../../../🔑%20CS%20Core/Generic%20Software%20Tools%20&%20Projects/🕶️%20Awesome%20AI%20(Tools)/Awesome%20AI%20(Tools).md)
+↗ [(CS) Academics Roadmap & Tool Chain](../../../../../../Academics%20🎓%20(In%20CS)/🚸%20(CS)%20Academics%20Roadmap%20&%20Tool%20Chain/(CS)%20Academics%20Roadmap%20&%20Tool%20Chain.md)
+
+↗ [AI4X, AGI (Artificial General Intelligence) & AIGC](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC.md)
+- ↗ [AIGC WorkFlow & Agents](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/🌀%20AIGC%20WorkFlow%20&%20Agents/AIGC%20WorkFlow%20&%20Agents.md)
+- ↗ [AI For Science (AI4S)](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI%20For%20Science%20(AI4S)/AI%20For%20Science%20(AI4S).md)
+- ↗ [AI Embodiment & World Model (WM)](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/🤔%20AI%20Embodiment%20&%20World%20Model%20(WM)/AI%20Embodiment%20&%20World%20Model%20(WM).md)
+- ↗ [AI4EDU](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4EDU.md)
+- ↗ [AI4Math](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4Math/AI4Math.md)
+
+↗ [AI4SE](../../../../../../Software%20Engineering/🤖%20AI4SE/AI4SE.md)
+- ↗ [Agentic AI Workflow Dev](../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/Agentic%20AI%20Workflow%20Dev/Agentic%20AI%20Workflow%20Dev.md)
+- ↗ [AI & Gaming](../../../../../../Software%20Engineering/🤖%20AI4SE/AI%20&%20Gaming/AI%20&%20Gaming.md)
+- ↗ [AI4Code](../../../../../../Software%20Engineering/🤖%20AI4SE/🤔%20AI4Code/AI4Code.md)
 ↗ [Software for LLM Agent Systems Research Dossier 2026](<../../../../../../Academics 🎓 (In CS)/🗒️ My Academic Projects Workspace/📌 LLM & Software Engineering and Security/Dossiers/Software-For-LLM-Agent-Systems-Research-Dossier-2026/Software-For-LLM-Agent-Systems-Research-Dossier-2026.md>)
+↗ [Web Automation, Testing, and WebDriver](../../../../../../Software%20Engineering/☝️%20Application%20Software%20Engineering/Desktop%20&%20Monolithic%20Application%20Development/🤠%20Web%20Browser%20Development/Web%20Automation,%20Testing,%20and%20WebDriver/Web%20Automation,%20Testing,%20and%20WebDriver.md)
+↗ [Web Content Search Services & Wiki Projects & Wikimedia Foundation (WMF)](../../../../../../🔑%20CS%20Core/Generic%20Software%20Tools%20&%20Projects/🔍%20Information%20Acquisition/Web%20Content%20Search%20Services%20&%20Wiki%20Projects%20&%20Wikimedia%20Foundation%20(WMF).md)
 
+↗ [AI4Security](../../../../../../CyberSecurity/🫧%20AI4Security/AI4Security.md)
+↗ [LLM For Security](../../../../../../CyberSecurity/🫧%20AI4Security/LLM%20For%20Security/LLM%20For%20Security.md)
+- ↗ [LLM & Software Engineering and Security](../../../../../../Academics%20🎓%20(In%20CS)/🗒️%20My%20Academic%20Projects%20Workspace/📌%20LLM%20&%20Software%20Engineering%20and%20Security/LLM%20&%20Software%20Engineering%20and%20Security.md)
+- ↗ [LLM & Fuzzing](../../../../../../Academics%20🎓%20(In%20CS)/🗒️%20My%20Academic%20Projects%20Workspace/📌%20LLM%20&%20Software%20Engineering%20and%20Security/LLM%20&%20Fuzzing.md)
+↗ [Trust-worthy AI & LLM Safety and Security](../../../../Trust-worthy%20AI%20&%20LLM%20Safety%20and%20Security/Trust-worthy%20AI%20&%20LLM%20Safety%20and%20Security.md)
+
+↗ [AIoT (AI for IoT) & Edge AI](../../../../../../Computer%20Engineering,%20Embedded%20&%20IoT/🎭%20IoT%20Scenarios%20&%20Embedded%20Systems/AIoT%20(AI%20for%20IoT)%20&%20Edge%20AI/AIoT%20(AI%20for%20IoT)%20&%20Edge%20AI.md)
+
+↗ [APIs & Interfaces in Web Development](../../../../../../Software%20Engineering/☝️%20Application%20Software%20Engineering/🕸️%20The%20Internet%20Development%20(and%20Web%20Development)/👬%20APIs%20&%20Interfaces%20in%20Web%20Development/APIs%20&%20Interfaces%20in%20Web%20Development.md)
+↗ [DBMS (DataBase Management System) Implementations](../../../../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20(DataBase%20Management%20System)%20Implementations.md)
+- ↗ [Vector Database](../../../../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/Vector%20Database/Vector%20Database.md)
+
+↗ [Software for LLM Agent Systems Research Dossier 2026](<../../../../../../Academics 🎓 (In CS)/🗒️ My Academic Projects Workspace/📌 LLM & Software Engineering and Security/Dossiers/Software-For-LLM-Agent-Systems-Research-Dossier-2026/Software-For-LLM-Agent-Systems-Research-Dossier-2026.md>)
 ↗ [LLM Infrastructure (Deployment & Inference)](../../LLM%20Infrastructure%20(Deployment%20&%20Inference)/LLM%20Infrastructure%20(Deployment%20&%20Inference).md)
-
-↗ [Cybernetics & Control Theory](../../../../../../🧮%20Mathematics/Cybernetics%20&%20Control%20Theory/Cybernetics%20&%20Control%20Theory.md)
 
 
 ### Learning Resources
@@ -55,20 +79,115 @@ https://latitude.so/developers
 https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
 System Prompts and Models of AI Tools
 
+https://godview.ai/
+
+https://www.coze.com
+Latest AI app development platform Build your agents without code and release them across multiple platforms with ready WebSDKs and APIs.
+
+https://github.com/web-infra-dev/midscene
+AI-Driven Browser Automation with Chrome Extensions, JavaScript, and YAML Scripts.
+
+https://github.com/guoriyue/AutoMouser
+AutoMouser automatically generates browser automation code from your mouse movements, capturing every click, drag, and hover to streamline your workflow and build robust, repeatable tests.
+
 
 
 ## Intro
-### Model Inference
 
 
-### Model Reasoning
-↗ [LLM Agentic Reasoning](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/📑%20LLM%20Agentic%20Reasoning/LLM%20Agentic%20Reasoning.md)
-↗ [RLM (Reasoning Language Model) & LRM (Large Reasoning Model)](../RLM%20(Reasoning%20Language%20Model)%20&%20LRM%20(Large%20Reasoning%20Model).md)
-↗ [AI4Math](../../../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4Math/AI4Math.md)
-↗ [AI4Code](../../../../../../Software%20Engineering/🤖%20AI4SE/🤔%20AI4Code/AI4Code.md)
+
+## Prompt Engineering
+> 🔗 https://www.promptingguide.ai
+
+Prompt engineering is a relatively new discipline for developing and optimizing prompts to efficiently use language models (LMs) for a wide variety of applications and research topics. Prompt engineering skills help to better understand the capabilities and limitations of large language models (LLMs).
+
+Prompt engineering is not just about designing and developing prompts. It encompasses a wide range of skills and techniques that are useful for interacting and developing with LLMs. It's an important skill to interface, build with, and understand capabilities of LLMs. You can use prompt engineering to improve safety of LLMs and build new capabilities like augmenting LLMs with domain knowledge and external tools.
 
 
-### Best Practice: Using LLMs for Specific Tasks
+### Basic Prompting Techniques
+> 📎 https://deci.ai/blog/fine-tuning-peft-prompt-engineering-and-rag-which-one-is-right-for-you/
+#### Zero-Shot Prompting
+In zero-shot prompting, we prepend a certain instruction to the user’s query without providing the model with _any_ direct examples.
+
+Imagine you’re developing a tech support chatbot using a large language model. To make sure the model focuses on providing tech solutions without having prior examples, you can prepend a specific instruction to all user inputs:
+```text
+Prompt:   
+
+Provide a tech support solution based on the following user concern. User concern: My computer won't turn on.
+
+Solution:
+```
+
+By prepending an instruction to the user query (“My computer won’t turn on,” we give the model context for the kind of answer desired. This is a way of adapting its output for tech support even without explicit examples of tech solutions.
+#### Few-shot Prompting
+In few-shot prompting, we prepend a few examples to the user’s query. These examples are essentially pairs of sample input and expected model output. 
+
+Imagine creating a health app that categorizes dishes into ‘Low Fat’ or ‘High Fat’ using a language model. To orient the model, a couple of examples are prepended to the user query:  
+```
+Classify the following dish based on its fat content: Grilled chicken, lemon, herbs. Response: Low Fat
+
+Classify the following dish based on its fat content: Mac and cheese with heavy cream and butter. Response: High Fat
+
+Classify the following dish based on its fat content: Avocado toast with olive oil
+
+Response:
+```
+  
+Informed by the examples in the prompt, a large enough and well trained LLM will reliably respond: “High Fat.” 
+
+Few-shot prompting is a good way of getting the model to adopt a certain response format. Going back to our tech support app example, if we wanted the model’s response to conform to a certain structure or length restrictions, we could do so through few-shot prompting.
+#### Chain-Of-Thought (COT) Prompting 
+Chain-of-thought prompting allows for detailed problem-solving by guiding the model through intermediate steps. Pairing it with few-shot prompting can enhance performance on tasks that need thoughtful analysis before generating an answer.  
+``` text
+Subtracting the smallest number from the largest in this group results in an even number: 5, 8, 9.
+
+A: Subtracting 5 from 9 gives 4. The answer is True.
+
+Subtracting the smallest number from the largest in this group results in an even number: 10, 15, 20.
+
+A: Subtracting 10 from 20 gives 10. The answer is True.
+
+Subtracting the smallest number from the largest in this group results in an even number: 7, 12, 15.
+
+A:
+```
+  
+In fact, chain of thought prompting can also be paired with zero shot prompting to enhance performance on tasks that require step-by-step analysis. Going back to our tech support app example, if we wanted to improve the model’s performance, we could ask it to break down the solution step by step.
+```text
+Break down the tech support solution step by step based on the following user concern. User concern: My computer won't turn on.
+
+Solution:
+```
+
+For a variety of applications, basic prompt engineering of a very large LLM can deliver ‘good enough’ accuracy. It provides an economical adaptation method because it is fast and doesn’t involve large amounts of computing power. The downside is that it’s simply not accurate or robust enough for use cases additional background knowledge is required.
+
+
+### Agentic Techniques
+> [!links]
+> ↗ [Agentic LLMs & LLM Agent Harness](🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
+> - ↗ [LLM Agentic Reasoning](🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/📑%20LLM%20Agentic%20Reasoning/LLM%20Agentic%20Reasoning.md)
+> - ↗ [MCP (Model Context Protocol)](🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/LLM%20Agent%20Protocols/MCP%20(Model%20Context%20Protocol).md)
+> 
+> ↗ [Agentic AI Workflow Dev](../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/Agentic%20AI%20Workflow%20Dev/Agentic%20AI%20Workflow%20Dev.md)
+> ↗ [AI Agent Assistants (General Purpose) & LLM OS](../../../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS.md)
+
+
+
+## Context Engineering
+> [!Abstract]
+> https://arxiv.org/abs/2507.13334
+> A Survey of Context Engineering for Large Language Models
+> - [Lingrui Mei](https://arxiv.org/search/cs?searchtype=author&query=Mei,+L), [Jiayu Yao](https://arxiv.org/search/cs?searchtype=author&query=Yao,+J), [Yuyao Ge](https://arxiv.org/search/cs?searchtype=author&query=Ge,+Y), [Yiwei Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+Y), [Baolong Bi](https://arxiv.org/search/cs?searchtype=author&query=Bi,+B), [Yujun Cai](https://arxiv.org/search/cs?searchtype=author&query=Cai,+Y), [Jiazhi Liu](https://arxiv.org/search/cs?searchtype=author&query=Liu,+J), [Mingyu Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+M), [Zhong-Zhi Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+Z), [Duzhen Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+D), [Chenlin Zhou](https://arxiv.org/search/cs?searchtype=author&query=Zhou,+C), [Jiayi Mao](https://arxiv.org/search/cs?searchtype=author&query=Mao,+J), [Tianze Xia](https://arxiv.org/search/cs?searchtype=author&query=Xia,+T), [Jiafeng Guo](https://arxiv.org/search/cs?searchtype=author&query=Guo,+J), [Shenghua Liu](https://arxiv.org/search/cs?searchtype=author&query=Liu,+S)
+
+
+
+## (LLM Agent) Harness Engineering
+↗ [Agentic LLMs & LLM Agent Harness](🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
+
+
+
+## Ref
+Best Practice: Using LLMs for Specific Tasks
 > 🤖 gpt 5.5
 
 The best practice is not "prompt harder"; it is to match the task to the lightest reliable LLM pattern, then test it against representative cases.
@@ -149,99 +268,6 @@ Useful eval metrics include:
 - Human preference or rubric grading for writing and judgment tasks.
 - Cost, latency, and tool-call count for production workflows.
 
-
-
-## Prompt Engineering
-> 🔗 https://www.promptingguide.ai
-
-Prompt engineering is a relatively new discipline for developing and optimizing prompts to efficiently use language models (LMs) for a wide variety of applications and research topics. Prompt engineering skills help to better understand the capabilities and limitations of large language models (LLMs).
-
-Prompt engineering is not just about designing and developing prompts. It encompasses a wide range of skills and techniques that are useful for interacting and developing with LLMs. It's an important skill to interface, build with, and understand capabilities of LLMs. You can use prompt engineering to improve safety of LLMs and build new capabilities like augmenting LLMs with domain knowledge and external tools.
-
-
-### Basic Prompting Techniques
-> 📎 https://deci.ai/blog/fine-tuning-peft-prompt-engineering-and-rag-which-one-is-right-for-you/
-#### Zero-Shot Prompting
-In zero-shot prompting, we prepend a certain instruction to the user’s query without providing the model with _any_ direct examples.
-
-Imagine you’re developing a tech support chatbot using a large language model. To make sure the model focuses on providing tech solutions without having prior examples, you can prepend a specific instruction to all user inputs:
-```text
-Prompt:   
-
-Provide a tech support solution based on the following user concern. User concern: My computer won't turn on.
-
-Solution:
-```
-
-By prepending an instruction to the user query (“My computer won’t turn on,” we give the model context for the kind of answer desired. This is a way of adapting its output for tech support even without explicit examples of tech solutions.
-#### Few-shot Prompting
-In few-shot prompting, we prepend a few examples to the user’s query. These examples are essentially pairs of sample input and expected model output. 
-
-Imagine creating a health app that categorizes dishes into ‘Low Fat’ or ‘High Fat’ using a language model. To orient the model, a couple of examples are prepended to the user query:  
-```
-Classify the following dish based on its fat content: Grilled chicken, lemon, herbs. Response: Low Fat
-
-Classify the following dish based on its fat content: Mac and cheese with heavy cream and butter. Response: High Fat
-
-Classify the following dish based on its fat content: Avocado toast with olive oil
-
-Response:
-```
-  
-Informed by the examples in the prompt, a large enough and well trained LLM will reliably respond: “High Fat.” 
-
-Few-shot prompting is a good way of getting the model to adopt a certain response format. Going back to our tech support app example, if we wanted the model’s response to conform to a certain structure or length restrictions, we could do so through few-shot prompting.
-#### Chain-Of-Thought (COT) Prompting 
-Chain-of-thought prompting allows for detailed problem-solving by guiding the model through intermediate steps. Pairing it with few-shot prompting can enhance performance on tasks that need thoughtful analysis before generating an answer.  
-``` text
-Subtracting the smallest number from the largest in this group results in an even number: 5, 8, 9.
-
-A: Subtracting 5 from 9 gives 4. The answer is True.
-
-Subtracting the smallest number from the largest in this group results in an even number: 10, 15, 20.
-
-A: Subtracting 10 from 20 gives 10. The answer is True.
-
-Subtracting the smallest number from the largest in this group results in an even number: 7, 12, 15.
-
-A:
-```
-  
-In fact, chain of thought prompting can also be paired with zero shot prompting to enhance performance on tasks that require step-by-step analysis. Going back to our tech support app example, if we wanted to improve the model’s performance, we could ask it to break down the solution step by step.
-```text
-Break down the tech support solution step by step based on the following user concern. User concern: My computer won't turn on.
-
-Solution:
-```
-
-For a variety of applications, basic prompt engineering of a very large LLM can deliver ‘good enough’ accuracy. It provides an economical adaptation method because it is fast and doesn’t involve large amounts of computing power. The downside is that it’s simply not accurate or robust enough for use cases additional background knowledge is required.
-
-
-### Agentic Techniques
-> [!links]
-> ↗ [Agentic LLMs & LLM Agent Harness](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
-> - ↗ [LLM Agentic Reasoning](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/📑%20LLM%20Agentic%20Reasoning/LLM%20Agentic%20Reasoning.md)
-> - ↗ [MCP (Model Context Protocol)](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/LLM%20Agent%20Protocols/MCP%20(Model%20Context%20Protocol).md)
-> 
-> ↗ [Agentic AI Workflow Dev](../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/Agentic%20AI%20Workflow%20Dev/Agentic%20AI%20Workflow%20Dev.md)
-> ↗ [AI Agent Assistants (General Purpose) & LLM OS](../../../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS.md)
-
-
-
-## Context Engineering
-> [!Abstract]
-> https://arxiv.org/abs/2507.13334
-> A Survey of Context Engineering for Large Language Models
-> - [Lingrui Mei](https://arxiv.org/search/cs?searchtype=author&query=Mei,+L), [Jiayu Yao](https://arxiv.org/search/cs?searchtype=author&query=Yao,+J), [Yuyao Ge](https://arxiv.org/search/cs?searchtype=author&query=Ge,+Y), [Yiwei Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+Y), [Baolong Bi](https://arxiv.org/search/cs?searchtype=author&query=Bi,+B), [Yujun Cai](https://arxiv.org/search/cs?searchtype=author&query=Cai,+Y), [Jiazhi Liu](https://arxiv.org/search/cs?searchtype=author&query=Liu,+J), [Mingyu Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+M), [Zhong-Zhi Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+Z), [Duzhen Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+D), [Chenlin Zhou](https://arxiv.org/search/cs?searchtype=author&query=Zhou,+C), [Jiayi Mao](https://arxiv.org/search/cs?searchtype=author&query=Mao,+J), [Tianze Xia](https://arxiv.org/search/cs?searchtype=author&query=Xia,+T), [Jiafeng Guo](https://arxiv.org/search/cs?searchtype=author&query=Guo,+J), [Shenghua Liu](https://arxiv.org/search/cs?searchtype=author&query=Liu,+S)
-
-
-
-## (LLM Agent) Harness Engineering
-↗ [Agentic LLMs & LLM Agent Harness](../../🚮%20LLM%20Applications%20&%20LLM-Driven%20Automation/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
-
-
-
-## Ref
 [👍 Fine-Tuning, PEFT, Prompt Engineering, and RAG]: https://deci.ai/blog/fine-tuning-peft-prompt-engineering-and-rag-which-one-is-right-for-you/
 
 [👍 Prompt场景示例和高阶Prompt - thirsd的文章 - 知乎]: https://zhuanlan.zhihu.com/p/688732784
