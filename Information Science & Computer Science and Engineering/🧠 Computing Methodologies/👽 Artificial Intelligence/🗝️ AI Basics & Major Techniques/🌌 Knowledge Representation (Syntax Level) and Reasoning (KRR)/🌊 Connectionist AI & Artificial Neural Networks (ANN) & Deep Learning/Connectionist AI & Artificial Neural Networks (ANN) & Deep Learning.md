@@ -301,12 +301,17 @@ Zhao, W. X., Zhou, K., Li, J., Tang, T., Wang, X., Hou, Y., Min, Y., Zhang, B., 
 
 ![](../../../../../../Assets/Pics/Pasted%20image%2020260317221514.png)
 <small><a>https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc/</a></small>
-##### Linear Function
-↗ [Linear Algebra & Module-Like Algebraic Structure (模)](../../../../../🧮%20Mathematics/🧊%20Algebra/🎃%20Algebraic%20Structure%20&%20Abstract%20Algebra%20&%20Modern%20Algebra/Linear%20Algebra%20&%20Module-Like%20Algebraic%20Structure%20%28模%29/Linear%20Algebra%20&%20Module-Like%20Algebraic%20Structure%20%28模%29.md)
-↗ [Linear Map](../../../../../🧮%20Mathematics/🧊%20Algebra/🎃%20Algebraic%20Structure%20&%20Abstract%20Algebra%20&%20Modern%20Algebra/Linear%20Algebra%20&%20Module-Like%20Algebraic%20Structure%20%28模%29/Vector%20&%20Vector%20Space%20%28Linear%20Space%29/Linear%20Map.md)
-##### Activation Function
-↗ [Activation Functions (Transfer Functions)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Activation%20Functions%20%28Transfer%20Functions%29.md)
 
+Linear Function
+- ↗ [Linear Algebra & Module-Like Algebraic Structure (模)](../../../../../🧮%20Mathematics/🧊%20Algebra/🎃%20Algebraic%20Structure%20&%20Abstract%20Algebra%20&%20Modern%20Algebra/Linear%20Algebra%20&%20Module-Like%20Algebraic%20Structure%20%28模%29/Linear%20Algebra%20&%20Module-Like%20Algebraic%20Structure%20%28模%29.md)
+- ↗ [Linear Map](../../../../../🧮%20Mathematics/🧊%20Algebra/🎃%20Algebraic%20Structure%20&%20Abstract%20Algebra%20&%20Modern%20Algebra/Linear%20Algebra%20&%20Module-Like%20Algebraic%20Structure%20%28模%29/Vector%20&%20Vector%20Space%20%28Linear%20Space%29/Linear%20Map.md)
+
+Activation Function
+- ↗ [Activation Functions (Transfer Functions)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Activation%20Functions%20%28Transfer%20Functions%29.md)
+
+↗ [Mathematical Analysis (& Analytical Mathematics)](../../../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20%28&%20Analytical%20Mathematics%29/Mathematical%20Analysis%20%28&%20Analytical%20Mathematics%29.md)
+↗ [Functional Analysis (泛函分析)](../../../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20%28&%20Analytical%20Mathematics%29/🤯%20Advanced%20Analysis/Functional%20Analysis%20%28泛函分析%29/Functional%20Analysis%20%28泛函分析%29.md)
+↗ [Function Approximation Theory](../../../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20%28&%20Analytical%20Mathematics%29/🤯%20Advanced%20Analysis/Function%20Approximation%20Theory/Function%20Approximation%20Theory.md) "Universal Approximation Theorem"
 #### Perceptron
 > 🔗 https://medium.com/@abhishekjainindore24/perceptron-vs-neuron-single-layer-perceptron-and-multi-layer-perceptron-68ce4e8db5ea
 
@@ -321,6 +326,9 @@ A **perceptron** is the earliest form of a neural network unit, introduced by�
 ![](../../../../../../Assets/Pics/Pasted%20image%2020260318161516.png)
 <small><a>https://medium.com/@abhishekjainindore24/perceptron-vs-neuron-single-layer-perceptron-and-multi-layer-perceptron-68ce4e8db5ea</a></small>
 #### Feed-Forward Neural Networks (FFNN)
+> [!links]
+> ↗ [Activation Functions (Transfer Functions)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Activation%20Functions%20%28Transfer%20Functions%29.md)
+
 > 📖 Artificial Intelligence: A Modern Approach, 4th ed.
 > RUSSELL & NORVIG
 > Chapter 22.1
@@ -337,6 +345,11 @@ Boolean circuits, which implement Boolean functions, are an example of feedforwa
 > ↗ [Model Training (Classical ML & NN)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Training%20%28Classical%20ML%20&%20NN%29.md)
 > ↗ [Model Tuning & Hyperparameter Optimization (HPO)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29.md)
 > ↗ [Model Validation & Metrics](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Validation%20&%20Metrics/Model%20Validation%20&%20Metrics.md)
+#### Initialization
+Gaussian initialization
+kaiming-uniform initialization
+
+Identity Initialization /Zero-Update Initialization
 #### Loss Function & Objective Function
 > [!links]
 > ↗ [Objective & Cost & Loss Functions](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
@@ -935,6 +948,10 @@ More generally, write $\theta_{t+1} = \theta_t + \eta_t d_t$, where $d_t$ is the
 > [!links]
 > ↗ [Normalization](../../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/Proof%20Theory/Metatheory/Normalization.md)
 
+post-norm -> pre-norm
+layernorm -> rmsnorm
+dropping bias
+
 > 🤖 GPT 6.0
 
 Normalization changes the **scale /distribution of values** so that the training becomes more stable and faster to converge. 
@@ -1002,6 +1019,8 @@ RAW DATA
 | **Box-Cox Transformation**  | 1964                 | $x' = \frac{x^\lambda-1}{\lambda}$ for $\lambda\neq0$; $x'=\log x$ for $\lambda=0$ | Uses a learned power transformation to reduce skewness and stabilize variance       | Flexible transformation for positive continuous variables               | Requires $x>0$; $\lambda$ must be estimated                                        | Regression preprocessing, skewed continuous variables                 |
 | **Quantile Transformation** | Modern preprocessing | $x' = F_X(x)$ or $x'=\Phi^{-1}(F_X(x))$                                            | Uses the empirical CDF $F_X$ to map data to a uniform or Gaussian-like distribution | Handles unusual distributions and outliers effectively                  | Nonlinear; can distort distances and relationships between observations            | Highly skewed or non-Gaussian features                                |
 ##### Activation /Representation Normalization
+> [!links]
+> ↗ [Activation Functions (Transfer Functions)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Activation%20Functions%20%28Transfer%20Functions%29.md)
 
 | Method                                    | Year | Mathematical Expression                                                                                                 | Normalization Scope                                               | Main Idea                                                                                    | Advantages                                                                | Limitations                                                                                                 | Representative Uses                                     |
 | ----------------------------------------- | ---: | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
@@ -1010,6 +1029,10 @@ RAW DATA
 | **Instance Normalization (InstanceNorm)** | 2016 | $y_{n,c,h,w}=\gamma_c\frac{x_{n,c,h,w}-\mu_{n,c}}{\sqrt{\sigma_{n,c}^2+\epsilon}}+\beta_c$                              | Spatial dimensions of each channel for each individual sample     | Normalizes every channel of every sample independently                                       | Removes instance-specific contrast information; independent of batch size | Can remove information useful for discriminative tasks                                                      | Neural style transfer, image generation                 |
 | **Group Normalization (GroupNorm)**       | 2018 | $y_i=\gamma_i\frac{x_i-\mu_G}{\sqrt{\sigma_G^2+\epsilon}}+\beta_i$                                                      | Groups of channels within each sample                             | Divides channels into groups and computes statistics within each group                       | Stable with small batch sizes; independent of batch statistics            | Number of groups becomes a hyperparameter; may not outperform BatchNorm with large batches                  | Object detection, segmentation, CNNs with small batches |
 | **RMS Normalization (RMSNorm)**           | 2019 | $\operatorname{RMS}(x)=\sqrt{\frac{1}{d}\sum_{j=1}^{d}x_j^2+\epsilon}$; $y_i=\gamma_i\frac{x_i}{\operatorname{RMS}(x)}$ | Features within one sample/token                                  | Simplifies LayerNorm by performing rescaling without subtracting the mean                    | Computationally simpler than LayerNorm; independent of batch size         | Does not explicitly re-center activations                                                                   | Transformers, large language models                     |
+###### BatchNorm
+
+###### LayerNorm
+
 ###### RMSNorm (Root Mean Square Normalization)
 $$\operatorname{RMS}(x)=\sqrt{\frac{1}{d}\sum_{j=1}^{d}x_j^2+\epsilon}$$
 $$y_i=\gamma_i\frac{x_i}{\operatorname{RMS}(x)}$$
@@ -1033,6 +1056,7 @@ $$p_i=\frac{e^{z_i}}{\sum_j e^{z_j}}$$
 | **Weight Normalization (WeightNorm)**     | 2016 | $w=g\frac{v}{\lVert v\rVert_2}$                            | Individual weight vectors               | Reparameterizes a weight vector into a magnitude $g$ and direction $v/\lVert v\rVert_2$ | Decouples weight magnitude from direction; does not depend on batch statistics                          | Not always as effective as activation normalization; adds reparameterization complexity             | Neural networks, recurrent models, generative models      |
 | **Spectral Normalization (SpectralNorm)** | 2018 | $\bar{W}=\frac{W}{\sigma_{\max}(W)}$                       | Weight matrices                         | Divides a weight matrix by its largest singular value                                   | Controls operator norm and helps constrain Lipschitz behavior; effective for stabilizing discriminators | Estimating the largest singular value adds computation; commonly approximated using power iteration | GAN discriminators, stability-sensitive neural networks   |
 | **Weight Standardization (WS)**           | 2019 | $\hat{W}_{i}=\frac{W_i-\mu_W}{\sqrt{\sigma_W^2+\epsilon}}$ | Weights, commonly convolutional filters | Standardizes weights to approximately zero mean and unit variance before convolution    | Can improve optimization; works well with GroupNorm in small-batch settings                             | Additional computation; benefits depend on architecture and accompanying normalization              | CNNs, micro-batch training, GroupNorm-based architectures |
+###### WeightNorm
 
 #### Regularization & Dropouts
 ↗ [Regularizers & Dropouts](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Regularizers%20&%20Dropouts.md)
@@ -1049,7 +1073,7 @@ Regularization tries to stop a model from fitting the training data **too closel
 ↗ [Dataset Preparation](1️⃣%20Datasets%20Preparation/Dataset%20Preparation.md)
 ↗ [LLM Training Datasets](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Training/LLM%20Training%20Datasets.md)
 
-↗ [Neural Network Models](2️⃣%20Neural%20Network%20Models%20🗿/Neural%20Network%20Models.md)
+↗ [Neural Network Models](2️⃣%20Neural%20Network%20Models%20🗿/Neural%20Network%20Models.md) ⭐
 - ↗ [CNN (Convolutional Neural Network)](2️⃣%20Neural%20Network%20Models%20🗿/CNN%20%28Convolutional%20Neural%20Network%29/CNN%20%28Convolutional%20Neural%20Network%29.md)
 	- ↗ [VGGNet](2️⃣%20Neural%20Network%20Models%20🗿/CNN%20%28Convolutional%20Neural%20Network%29/CNN%20Architecture%20Design/VGGNet.md)
 	- ↗ [ResNet (Residual Networks)](2️⃣%20Neural%20Network%20Models%20🗿/CNN%20%28Convolutional%20Neural%20Network%29/CNN%20Architecture%20Design/ResNet%20%28Residual%20Networks%29.md)
@@ -1061,11 +1085,10 @@ Regularization tries to stop a model from fitting the training data **too closel
 - ↗ [Transformers](2️⃣%20Neural%20Network%20Models%20🗿/Transformers/Transformers.md) 🤔
 	- ↗ [LLM (Large Language Model)](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/LLM%20%28Large%20Language%20Model%29.md)
 		- ↗ [OpenAI GPT](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/OpenAI%20GPT.md)
-		- ↗ [Google Gemini](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/Google%20Gemini.md)
-		- ↗ [Anthropic Claude](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/Anthropic%20Claude.md)
 		- ↗ [Meta LLama](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/Meta%20LLama.md)
 		- ↗ [DeepSeek](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/DeepSeek.md)
-		- ↗ [xAI Grok](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/xAI%20Grok.md)
+		- ↗ [Moonshot Kimi](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/Moonshot%20Kimi.md)
+		- ↗ [Zhipu GLM](../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/Zhipu%20GLM.md)
 - ↗ [GNN (Graph Neural Network)](2️⃣%20Neural%20Network%20Models%20🗿/GNN%20%28Graph%20Neural%20Network%29/GNN%20%28Graph%20Neural%20Network%29.md)
 ↗ [(Deep) Generative Models](../../Statistical%20%28Data-Driven%29%20Learning%20&%20Machine%20Learning%20%28ML%29/Probabilistic%20Modeling%20Distinction/🪽%20%28Deep%29%20Generative%20Models/%28Deep%29%20Generative%20Models.md)
 

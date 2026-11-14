@@ -175,9 +175,13 @@ contextual embedding:
 
 positional embedding 
 - to mark the sequence number of the token to its embedding matrix
-sinusoidal positional encoding
-RoPE (rotary position embedding)
-- to encode the positional information in QKV, not adding additional vector
+- methodologies
+	- Absolute positional embedding
+		- Sinusoidal positional encoding
+	- Learned Absolute Embedding
+	- Relative Position Embedding
+		- RoPE (rotary position embedding)
+			- to encode the positional information in QKV, not adding additional vector
 
 one-hot & embedding look up
 
@@ -439,16 +443,117 @@ https://sebastianraschka.com/llm-architecture-gallery/
 ##### Qwen3.8-Flash-Next (125B-A6B)
 ![](../../../../../../../../Assets/Pics/Pasted%20image%2020261007131433.png)
 
-#### Arch Design Paradigm
-Dense Decoder vs Sparse Decoder & MoE (Mixture of Experts)
+#### Arch Design Paradigm & Hyperparameters
+
+> [!TIP] 🤖 GPT 6.1 Sol
+> https://chatgpt.com/share/6af5d78b-2f18-83e8-9a86-3ef6e6480ce4
+> 
+> |主题|对应页码|核心问题|
+> |---|---|---|
+> |Transformer 的现代化|4–7|Original 和 Modern Transformer 有什么区别？|
+> |Normalization|8–15|为什么采用 Pre-Norm、RMSNorm、移除 Bias？|
+> |Activation & FFN|16–20|为什么从 ReLU 发展到 SwiGLU？|
+> |Attention Variants|21–36|MHA、MQA、GQA、MLA 如何兼顾能力和效率？|
+> |Position Embeddings|37–41|RoPE 为什么能表示相对位置？|
+> |Architecture Hyperparameters|42–49|模型应该多宽、多深、多少 Attention Heads？|
+> 
+> https://chatgpt.com/share/6af5d869-1ea4-83ec-bff5-b3c5323e3806
+> 这节课延续了前面 Foundation Models 和 Transformer 的内容，讨论的是：现代大语言模型（LLM）在基本 Transformer 架构之上，究竟做了哪些改进，以及为什么要做这些改进？围绕几个实际问题展开：
+> 1. 模型越来越大，如何确保训练稳定？
+> 2. Context Window 越来越长，如何降低 Attention 的计算成本？
+> 3. 如何兼顾局部信息与全局信息？
+> 4. 如何让模型有更多参数，却不需要同比例增加计算量？
+> 5. 能不能将知识记忆与神经网络计算部分分离？
+
+
+**Dense Decoder vs Sparse Decoder & MoE (Mixture of Experts) ?**
 ↗ [MoE (Mixture of Experts) Architecture](Transformer%20Architecture%20Design/MoE%20%28Mixture%20of%20Experts%29%20Architecture.md)
 ↗ [Retrieve-Based Architecture](Transformer%20Architecture%20Design/Retrieve-Based%20Architecture.md)
-#### Residual Connections
-↗ [Residual Connections](Transformer%20Components%20Design/Residual%20Connections.md)
-#### Normalizations
-↗ [Connectionist AI & Artificial Neural Networks (ANN) & Deep Learning](../../Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20%28ANN%29%20&%20Deep%20Learning.md) "Normalization, Scaling, & Standardization"
-#### Attention Redesign
+
+
+---
+**Model dimension ($d_{\text{model}}$) & FFN dimension ($d_{\text{ff}}$) ?**
+
+| Model       | $d_{\text{model}}$ | $d_{\text{ff}}$ | Ratio         |
+| ----------- | ------------------ | --------------- | ------------- |
+| BERT-base   | 768                | 3,072           | 4             |
+| GPT-2 small | 768                | 3,072           | 4             |
+| LLaMA-2 7B  | 4,096              | 11,008          | 2.69 (swiglu) |
+| LLaMA-2 13B | 5,120              | 13,824          | 2.70 (swiglu) |
+
+
+---
+**Attention Head Dimension = $d_{\text{model}}/h$?**
+
+
+---
+**Aspect Ratio: deep model or wide model?**
+- 增加 Depth，通常增加串行依赖。
+- 增加 Width，单层矩阵运算变大，参数量增长很快。
+- 在固定参数预算下，需要寻找合适的组合。
+- 存在一个比较宽的 Architecture 区间，使得不同的 Width–Depth 配置都能获得相似表现。
+
+| Model                                 | $d_{\text{model}}/L$ |
+| ------------------------------------- | -------------------- |
+| BLOOM                                 | 205                  |
+| T5 v1.1                               | 171                  |
+| PaLM 540B                             | 156                  |
+| GPT-3 / OPT / Mistral / Qwen / OLMo 3 | 约 128                |
+| LLaMA / LLaMA 2                       | 102                  |
+| Gemma 3                               | 87                   |
+| Gemma 4                               | 61                   |
+
+---
+**Vocabulary Size?**
+
+较大的词表可能带来：
+- Embedding 参数量增加。
+- Output Vocabulary Dimension 增加。
+- 对某些文本而言，Token 数量减少。
+- 更好的多语言 Token Coverage。
+而较小 Vocabulary 在模型参数和词表管理方面更简洁，但可能使部分语言的序列变长。
+
+| Model                | Vocabulary Size |
+| -------------------- | --------------- |
+| Original Transformer | 37,000          |
+| GPT-2 / GPT-3        | 50,257          |
+| T5 / T5 v1.1         | 32,128          |
+| LLaMA                | 32,000          |
+| GPT-4（讲义所列）          | 100,276         |
+| DeepSeek（讲义所列）       | 100,000         |
+| mT5                  | 250,000         |
+| PaLM                 | 256,000         |
+| Gemma 4              | 262,144         |
+
+单语言模型常见的 Vocabulary Size 大约在 30k–50k，而多语言及生产系统往往采用 100k–250k 级别的 Vocabulary。
+##### Attention /FFN Redesign
 ↗ [Attention & Efficient Operator Implementation](Transformer%20Components%20Design/Attention%20&%20Efficient%20Operator%20Implementation.md)
+↗ [MoE (Mixture of Experts) Architecture](Transformer%20Architecture%20Design/MoE%20%28Mixture%20of%20Experts%29%20Architecture.md)
+##### Residual Connections
+↗ [Residual Connections](Transformer%20Components%20Design/Residual%20Connections.md)
+##### Normalizations
+↗ [Connectionist AI & Artificial Neural Networks (ANN) & Deep Learning](../../Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20%28ANN%29%20&%20Deep%20Learning.md) "Normalization, Scaling, & Standardization"
+##### Memory
+> [!TIP]
+> This is different with prompt-based mechanism. e.g. ↗ [RAG (Retrieval Augmented Generation)](../../../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/RAG%20%28Retrieval%20Augmented%20Generation%29.md)
+
+DeepSeek Engram (↗ [DeepSeek](../../../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/Main%20Stream%20General%20Models/DeepSeek.md))
+- 2-Gram Embedding
+- 3-Gram Embedding
+- Hash
+- Concat
+- Linear
+- Scaled Dot Product
+- Conv
+#### Training Stability
+Softmax -> Numerical Instability？
+- attention softmax
+	- QK Norm
+- output softmax
+	- Z-loss ($\log Z$)
+		- cross-entropy
+		- regularization term
+- Logit Soft-capping (tanh)
 
 
 ### 3️⃣ Encoder-Only Transformer

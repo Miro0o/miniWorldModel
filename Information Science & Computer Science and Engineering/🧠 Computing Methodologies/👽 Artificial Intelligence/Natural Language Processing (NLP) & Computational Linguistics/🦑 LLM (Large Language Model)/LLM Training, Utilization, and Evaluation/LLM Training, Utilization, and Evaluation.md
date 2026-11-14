@@ -164,10 +164,10 @@ Such alignment, which is accomplished via the three-step framework with SFT and 
 
 
 ## 3️⃣ Utilization & Prompt Engineering
-↗ [LLM Utilization & Prompt, Context, and Harness Engineering](LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering.md)
-- ↗ [Context Engineering & ICL (In-Context Learning)](LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/Context%20Engineering%20&%20ICL%20%28In-Context%20Learning%29.md)
-- ↗ [CoT (Chain-of-Thought)](LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/CoT%20%28Chain-of-Thought%29.md)
-- ↗ [RAG (Retrieval Augmented Generation)](LLM%20Utilization%20&%20Prompt,%20Context,%20and%20Harness%20Engineering/RAG%20%28Retrieval%20Augmented%20Generation%29.md)
+↗ [LLM Utilization & Application & Harness Engineering](LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering.md)
+- ↗ [Context Engineering & ICL (In-Context Learning)](LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/Context%20Engineering%20&%20ICL%20%28In-Context%20Learning%29.md)
+- ↗ [CoT (Chain-of-Thought)](LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/CoT%20%28Chain-of-Thought%29.md)
+- ↗ [RAG (Retrieval Augmented Generation)](LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/RAG%20%28Retrieval%20Augmented%20Generation%29.md)
 
 
 
