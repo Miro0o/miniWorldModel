@@ -84,6 +84,19 @@ This section of the website contains teaching material covering much of the unde
     a 3-part tutorial, with a particular focus on probabilistic hybrid systems.
 Citations included in these slides (and other talks on this site) refer to keys in [this list of references](https://www.prismmodelchecker.org/lectures/references.pdf).
 
+https://dl.acm.org/doi/pdf/10.1145/1592434.1592438
+Software Model Checking
+RANJIT JHALA, University of California, San Diego
+RUPAK MAJUMDAR, University of California, Los Angeles
+
+Principles of Model Checking, Christel Baier and Joost-Pieter Katoen
+
+https://youtu.be/VHWEldcSx14?si=dj9hdtmGVH3jbsmo
+Lecture 1 - Introduction (Model Checking) | Prof.Katoen RWTH Aachen University
+
+https://web.stanford.edu/class/cs357/lecture12.pdf#page=1.00
+Model Checking - An Overview
+
 
 ### Research Papers
 https://dl.acm.org/doi/pdf/10.1145/5397.5399
@@ -102,13 +115,6 @@ https://doi.org/10.1016/j.scico.2015.08.009.
 
 
 ### Other Resources
-Principles of Model Checking, Christel Baier and Joost-Pieter Katoen
-
-https://youtu.be/VHWEldcSx14?si=dj9hdtmGVH3jbsmo
-Lecture 1 - Introduction (Model Checking) | Prof.Katoen RWTH Aachen University
-
-https://web.stanford.edu/class/cs357/lecture12.pdf#page=1.00
-Model Checking - An Overview
 
 
 

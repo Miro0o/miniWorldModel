@@ -64,19 +64,22 @@ Contributing
 
 
 ### Related Topics
-↗ [Calculus of Inductive Constructions (CIC)](../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🪸%20Type%20Theory%20%28类型论%29/Calculus%20of%20Inductive%20Constructions%20%28CIC%29/Calculus%20of%20Inductive%20Constructions%20%28CIC%29.md)
+↗ [Calculus of Constructions (CoC)](../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🪸%20Type%20Theory%20%28类型论%29/Calculus%20of%20Constructions%20%28CoC%29/Calculus%20of%20Constructions%20%28CoC%29.md)
+↗ [Calculus of Inductive Constructions (CIC)](../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🪸%20Type%20Theory%20%28类型论%29/Calculus%20of%20Constructions%20%28CoC%29/Calculus%20of%20Inductive%20Constructions%20%28CIC%29.md)
 
 ↗ [Theorem Provers & Proof Assistants](../../../../CyberSecurity/☠️%20Kill%20Chain%20&%20Security%20Tool%20Box/♊️%20Formal%20Verifiers%20&%20Constraint%20Solvers%20&%20Checkers/Theorem%20Provers%20&%20Constraint%20Solvers/Theorem%20Provers%20&%20Proof%20Assistants/Theorem%20Provers%20&%20Proof%20Assistants.md)
 ↗ [Zulip](../../../Generic%20Software%20Tools%20&%20Projects/Project%20Cooperation%20&%20Team%20Messaging/Zulip.md)
 
 ↗ [Z3 Theorem Prover](../../../../CyberSecurity/☠️%20Kill%20Chain%20&%20Security%20Tool%20Box/♊️%20Formal%20Verifiers%20&%20Constraint%20Solvers%20&%20Checkers/Theorem%20Provers%20&%20Constraint%20Solvers/SMT%20%28Satisfiability%20Modulo%20Theory%29%20Solvers/Z3%20Theorem%20Prover.md)
 
+↗ [AI4Math](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/❌%20AI4X,%20AGI%20%28Artificial%20General%20Intelligence%29%20&%20AIGC/AI4Math/AI4Math.md)
+
 
 ### Learning Resources
 
 
 ### Other Resources
-https://github.com/leanprover-community/mathlib4
+🔥 https://github.com/leanprover-community/mathlib4
 [Mathlib](https://leanprover-community.github.io/) is a user maintained library for the [Lean theorem prover](https://leanprover.github.io/). It contains both programming infrastructure and mathematics, as well as tactics that use the former and allow to develop the latter.
 
 https://leanprover-community.github.io/mathlib4_docs/

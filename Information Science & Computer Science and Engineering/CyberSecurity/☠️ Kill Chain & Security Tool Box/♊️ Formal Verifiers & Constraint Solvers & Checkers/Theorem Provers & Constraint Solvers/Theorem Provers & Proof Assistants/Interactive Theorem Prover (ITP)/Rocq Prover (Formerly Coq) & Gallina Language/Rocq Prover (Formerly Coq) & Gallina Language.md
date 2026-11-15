@@ -1,4 +1,4 @@
-# Rocq Prover (Formerly Coq)
+# Rocq Prover (Formerly Coq) & Gallina Language
 
 [TOC]
 
@@ -10,6 +10,13 @@
 
 
 ### Related Topics
+↗ [Computational Trilogy & Curry–Howard(–Lambek) Correspondence](../../../../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/Computational%20Trilogy%20&%20Curry–Howard%28–Lambek%29%20Correspondence.md)
+
+↗ [Calculus of Constructions (CoC)](../../../../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🪸%20Type%20Theory%20%28类型论%29/Calculus%20of%20Constructions%20%28CoC%29/Calculus%20of%20Constructions%20%28CoC%29.md)
+↗ [Calculus of Inductive Constructions (CIC)](../../../../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🪸%20Type%20Theory%20%28类型论%29/Calculus%20of%20Constructions%20%28CoC%29/Calculus%20of%20Inductive%20Constructions%20%28CIC%29.md)
+
+↗ [Functional Programming Languages](../../../../../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/GPL%20%28General%20Purpose%20Languages%29/📌%20Functional%20Programming%20Languages/Functional%20Programming%20Languages.md)
+- ↗ [OCaml](../../../../../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/GPL%20%28General%20Purpose%20Languages%29/📌%20Functional%20Programming%20Languages/Caml/OCaml/OCaml.md)
 
 
 ### Other Resources

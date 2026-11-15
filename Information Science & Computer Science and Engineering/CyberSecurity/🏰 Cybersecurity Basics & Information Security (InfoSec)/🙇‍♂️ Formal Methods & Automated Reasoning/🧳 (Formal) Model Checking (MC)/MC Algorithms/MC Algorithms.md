@@ -155,7 +155,7 @@ SAT 表示存在长度为 \(k\) 的 counterexample。
 
 #### Unbounded Symbolic Model Checking ⭐
 > [!links]
-> ↗ [Invariant Synthesis](../../🌋%20Invariant%20Synthesis/Invariant%20Synthesis.md)
+> ↗ [Invariant Inference & Synthesis](../../🌋%20Invariant%20Inference%20&%20Synthesis/Invariant%20Inference%20&%20Synthesis.md)
 
 > used to proof safety
 

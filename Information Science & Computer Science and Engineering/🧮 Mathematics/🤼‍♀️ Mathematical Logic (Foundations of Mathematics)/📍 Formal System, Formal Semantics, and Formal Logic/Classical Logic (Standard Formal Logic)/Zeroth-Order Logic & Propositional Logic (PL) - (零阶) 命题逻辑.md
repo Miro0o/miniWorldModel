@@ -668,9 +668,13 @@ $$
 这里注意是蕴含不是等价，也就是说左式成立时右式一定成立，而左式不成立时右式不一定不成立，也不一定成立。
 
 证明的思想很简单：$A$ 和 $\neg A$ 一定同时成立一个；如果要求左式成立，$B$ 和 $C$也得至少成立一个。
-#### Unit Resolution
+#### Unit Resolution /Boolean Constraint Propagation (BCP)
 > 📖 https://users.aalto.fi/~rintanj1/notes-logic.pdf
 > Logic and ApplicationsJussi Rintanen, Department of Computer Science, Aalto University
+#### SLD Resolution
+> 🔗 https://en.wikipedia.org/wiki/SLD_resolution
+
+**SLD resolution** (_Selective Linear Definite_ clause resolution) is the basic [inference rule](https://en.wikipedia.org/wiki/Rule_of_inference "Rule of inference") used in [logic programming](https://en.wikipedia.org/wiki/Logic_programming "Logic programming"). It is a refinement of [resolution](https://en.wikipedia.org/wiki/Resolution_\(logic\) "Resolution (logic)") that is both [sound](https://en.wikipedia.org/wiki/Soundness "Soundness") and [refutation complete](https://en.wikipedia.org/wiki/Completeness_\(logic\)#Refutation_completeness "Completeness (logic)") for [Horn clauses](https://en.wikipedia.org/wiki/Horn_clause "Horn clause").
 
 
 ### Subsumption
