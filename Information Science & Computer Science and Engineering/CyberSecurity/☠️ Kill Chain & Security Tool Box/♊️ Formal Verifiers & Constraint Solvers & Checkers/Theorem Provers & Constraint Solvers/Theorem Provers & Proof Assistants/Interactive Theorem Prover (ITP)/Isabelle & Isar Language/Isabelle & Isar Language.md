@@ -7,9 +7,40 @@
 ## Res
 🏠 https://isabelle.in.tum.de/index.html
 📂 https://isabelle.in.tum.de/documentation.html
+Isabelle Tutorials
+- [**prog-prove**: Programming and Proving in Isabelle/HOL](https://isabelle.in.tum.de/dist/Isabelle2026/doc/prog-prove.pdf)
+- [**locales**: Tutorial on Locales](https://isabelle.in.tum.de/dist/Isabelle2026/doc/locales.pdf)
+- [**classes**: Tutorial on Type Classes](https://isabelle.in.tum.de/dist/Isabelle2026/doc/classes.pdf)
+- [**datatypes**: Tutorial on (Co)datatype Definitions](https://isabelle.in.tum.de/dist/Isabelle2026/doc/datatypes.pdf)
+- [**functions**: Tutorial on Function Definitions](https://isabelle.in.tum.de/dist/Isabelle2026/doc/functions.pdf)
+- [**corec**: Tutorial on Nonprimitively Corecursive Definitions](https://isabelle.in.tum.de/dist/Isabelle2026/doc/corec.pdf)
+- [**codegen**: Tutorial on Code Generation](https://isabelle.in.tum.de/dist/Isabelle2026/doc/codegen.pdf)
+- [**nitpick**: User's Guide to Nitpick](https://isabelle.in.tum.de/dist/Isabelle2026/doc/nitpick.pdf)
+- [**sledgehammer**: User's Guide to Sledgehammer](https://isabelle.in.tum.de/dist/Isabelle2026/doc/sledgehammer.pdf) 🤔
+- [**eisbach**: The Eisbach User Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/eisbach.pdf)
+- [**sugar**: LaTeX Sugar for Isabelle documents](https://isabelle.in.tum.de/dist/Isabelle2026/doc/sugar.pdf)
+Isabelle Reference Manuals
+- [**main**: What's in Main](https://isabelle.in.tum.de/dist/Isabelle2026/doc/main.pdf)
+- [**isar-ref**: The Isabelle/Isar Reference Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/isar-ref.pdf)
+- [**implementation**: The Isabelle/Isar Implementation Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/implementation.pdf)
+- [**system**: The Isabelle System Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/system.pdf)
+- [**jedit**: Isabelle/jEdit](https://isabelle.in.tum.de/dist/Isabelle2026/doc/jedit.pdf)
+Demo Documents
+- [**demo_easychair**: Demo for Easychair LaTeX style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_easychair.pdf)
+- [**demo_eptcs**: Demo for EPTCS LaTeX style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_eptcs.pdf)
+- [**demo_foiltex**: Demo for FoilTeX: slides in LaTeX](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_foiltex.pdf)
+- [**demo_lipics**: Demo for Dagstuhl LIPIcs style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_lipics.pdf)
+- [**demo_llncs**: Demo for Springer LaTeX LNCS style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_llncs.pdf)
+Old Isabelle Manuals
+- [**tutorial**: Tutorial on Isabelle/HOL](https://isabelle.in.tum.de/dist/Isabelle2026/doc/tutorial.pdf)
+- [**intro**: Old Introduction to Isabelle](https://isabelle.in.tum.de/dist/Isabelle2026/doc/intro.pdf)
+- [**logics**: Isabelle's Logics: HOL and misc logics](https://isabelle.in.tum.de/dist/Isabelle2026/doc/logics.pdf)
+- [**logics-ZF**: Isabelle's Logics: FOL and ZF](https://isabelle.in.tum.de/dist/Isabelle2026/doc/logics-ZF.pdf)
 
 
 ### Related Topics
+↗ [Higher-Order Languages & Logics (HOL)](../../../../../../../🧮%20Mathematics/🤼‍♀️%20Mathematical%20Logic%20(Foundations%20of%20Mathematics)/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🎩%20Higher-Order%20Languages%20&%20Logics%20(HOL)/Higher-Order%20Languages%20&%20Logics%20(HOL).md)
+
 ↗ [Standard ML (SML)](../../../../../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/GPL%20(General%20Purpose%20Languages)/📌%20Functional%20Programming%20Languages/Standard%20ML%20(SML)/Standard%20ML%20(SML).md)
 
 

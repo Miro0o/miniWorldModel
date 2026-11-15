@@ -753,6 +753,7 @@ Properties
 ### Diagnosis & Repair & Synthesis
 ↗ [Program Synthesis & Code Generation](../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🧞‍♂️%20Programming%20Language%20Processing%20&%20Program%20Execution/🚮%20Program%20Transformation%20&%20Compilation%20Theory%20(Compile-time)/Compilation%20Phase/3️⃣%20Backend%20-%20Programming%20Language%20Synthesis/Program%20Synthesis%20&%20Code%20Generation/Program%20Synthesis%20&%20Code%20Generation.md)
 ↗ [Automated Program Repair](../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🧞‍♂️%20Programming%20Language%20Processing%20&%20Program%20Execution/🚮%20Program%20Transformation%20&%20Compilation%20Theory%20(Compile-time)/Compilation%20Phase/3️⃣%20Backend%20-%20Programming%20Language%20Synthesis/Program%20Synthesis%20&%20Code%20Generation/Automated%20Program%20Repair/Automated%20Program%20Repair.md)
+↗ [Invariant Inference & Synthesis](🌋%20Invariant%20Inference%20&%20Synthesis/Invariant%20Inference%20&%20Synthesis.md)
 
 
 
@@ -786,7 +787,7 @@ Properties
 	- Data abstraction
 	- Predicate abstraction
 	- ↗ [Counterexample-Guided Abstraction Refinement (CEGAR)](Formal%20Verification%20(FV)/Program%20(Formal)%20Verification/Program%20Verification%20Techniques/Counterexample-Guided%20Abstraction%20Refinement%20(CEGAR).md)
-	- ↗ [Invariant Synthesis](🌋%20Invariant%20Synthesis/Invariant%20Synthesis.md)
+	- ↗ [Invariant Inference & Synthesis](🌋%20Invariant%20Inference%20&%20Synthesis/Invariant%20Inference%20&%20Synthesis.md)
 		- ↗ [Counterexample-Guided Inductive Synthesis (CEGIS)](../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🧞‍♂️%20Programming%20Language%20Processing%20&%20Program%20Execution/🚮%20Program%20Transformation%20&%20Compilation%20Theory%20(Compile-time)/Compilation%20Phase/3️⃣%20Backend%20-%20Programming%20Language%20Synthesis/Program%20Synthesis%20&%20Code%20Generation/Counterexample-Guided%20Inductive%20Synthesis%20(CEGIS)/Counterexample-Guided%20Inductive%20Synthesis%20(CEGIS).md)
 - Computation & architecture
 	- Compositional reasoning

@@ -55,8 +55,7 @@ There is another dimension of neural networks that must be “optimized” as we
 - Dropouts and Regularizers.
 
 
-
-## Model Tuning Metrics
+### Model Tuning Metrics
 
 
 
@@ -64,13 +63,22 @@ There is another dimension of neural networks that must be “optimized” as we
 
 
 
-## Automated Hyperparameter Tuning
-
-
-
 ## Automated Machine Learning (AutoML)
-### HPO (HyperParameter Optimization)
-find a good set of hyperparameters through search algorithms.
+> 🔗 https://en.wikipedia.org/wiki/Automated_machine_learning
+
+**Automated machine learning** (**AutoML**) is the process of [automating](https://en.wikipedia.org/wiki/Automation "Automation") the tasks of applying [machine learning](https://en.wikipedia.org/wiki/Machine_learning "Machine learning") to real-world problems. It is the combination of automation and ML.
+
+AutoML potentially includes every stage from beginning with a raw dataset to building a machine learning model ready for deployment. AutoML was proposed as an [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence "Artificial intelligence")-based solution to the growing challenge of applying machine learning. The high degree of automation in AutoML aims to allow non-experts to make use of machine learning models and techniques without requiring them to become experts in machine learning. Automating the process of applying machine learning end-to-end additionally offers the advantages of producing simpler solutions, faster creation of those solutions, and models that often outperform hand-designed models.
+
+Common techniques used in AutoML include [hyperparameter optimization](https://en.wikipedia.org/wiki/Hyperparameter_optimization "Hyperparameter optimization"), [meta-learning](https://en.wikipedia.org/wiki/Meta-learning_\(computer_science\) "Meta-learning (computer science)") and [neural architecture search](https://en.wikipedia.org/wiki/Neural_architecture_search "Neural architecture search").
+
+
+### Automated Hyperparameter Tuning & HPO (HyperParameter Optimization)
+> 🔗 https://en.wikipedia.org/wiki/Hyperparameter_optimization
+
+In machine learning, hyperparameter optimization[1] or tuning is the problem of choosing a set of optimal hyperparameters for a learning algorithm. A hyperparameter is a parameter whose value is used to control the learning process, which must be configured before the process starts.[2][3]
+
+Hyperparameter optimization determines the set of hyperparameters that yields an optimal model which minimizes a predefined loss function on a given data set.[4] The objective function takes a set of hyperparameters and returns the associated loss.[4] Cross-validation is often used to estimate this generalization performance, and therefore choose the set of values for hyperparameters that maximize it.[5]
 #### Search Space
 ![](../../../../../../../../Assets/Pics/Screenshot%202023-01-31%20at%206.20.27%20PM.png)
 #### HPO algorithms: Black-box or Multi-fidelity
@@ -96,10 +104,10 @@ find a good set of hyperparameters through search algorithms.
 ###### Hyperband
 
 
-### NAS (Network Architecture Searching)
+### NAS (Neural Architecture Search)
 construct a good neural network model.
 
-↗️ [NAS (Network Architecture Searching)](NAS%20(Network%20Architecture%20Searching).md) 
+↗️ [NAS (Neural Architecture Search)](NAS%20(Neural%20Architecture%20Search).md) 
 
 
 
