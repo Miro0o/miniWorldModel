@@ -19,6 +19,8 @@
 ↗ [NPU (Network Processing Unit)](../../../Computer%20Engineering,%20Embedded%20&%20IoT/🚟%20Embedded%20Computer%20Systems/Embedded%20Hardwares%20&%20Chips/Computing%20Units%20&%20Chips%20&%20Boards/📌%20ASIC%20(Application-Specific%20Integrated%20Circuit)/Semi-Customized%20ASIC/NPU%20(Network%20Processing%20Unit)/NPU%20(Network%20Processing%20Unit).md)
 ↗ [High Performance Computer (HPC)](../../../🧠%20Computing%20Methodologies/⚡️%20High%20Performance%20Computing/High%20Performance%20Computer%20(HPC).md)
 
+↗ [eBPF (extended BPF)](../../../Software%20Engineering/👇%20System%20Software%20Engineering/System%20Level%20Projects/eBPF%20(extended%20BPF)/eBPF%20(extended%20BPF).md)
+
 
 ### Learning Resources
 📖《Linux 高性能网络详解：从DPDK、RDMA到XDP》刘伟

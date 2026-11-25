@@ -15,12 +15,23 @@ https://theory.stanford.edu/~aiken/publications/papers/fmsd16.pdf
 From Invariant Checking to Invariant Inference Using Randomized Search
 Rahul Sharma · Alex Aiken
 
+https://www.cs.utexas.edu/~isil/cs389L/esc-pldi02.pdf
+Extended Static Checking for Java
+Houdini Invariant Inference Algorithm
+
+https://www.cs.utexas.edu/~isil/cs389L/oopsla13.pdf
+Inductive Invariant Generation via Abductive Inference
+
+https://web.eecs.umich.edu/~weimerw/2022-481W/readings/Alur13.pdf
+Alur, Rajeev, et al. "Syntax-guided synthesis." _2013 Formal Methods in Computer-Aided Design_. IEEE, 2013.
+
 
 ### Other Resources
 https://plse.cs.washington.edu/daikon/
 The Daikon invariant detector
 
-Houdini Invariant Inference Algorithm
+https://sygus.org/
+The SyGuS competition (SyGuS-Comp)
 
 
 

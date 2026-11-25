@@ -468,7 +468,7 @@ Initialize Centers -> Assign Each Point to Nearest Center -> Update Centers by C
 K-means 是用有限个代表点近似整个数据集。
 
 
-### PCA
+### PCA (Principal Component Analysis)
 ↗ [Principal Component Analysis (PCA)](../../../../🧮%20Mathematics/🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/🏒%20Statistical%20Models%20&%20Statistical%20Inference/Principal%20Component%20Analysis%20(PCA)/Principal%20Component%20Analysis%20(PCA).md)
 
 $x\xrightarrow{W}z\xrightarrow{W^\top}\widehat x$
@@ -511,11 +511,13 @@ PCA 是用一个低维线性子空间近似整个数据集。
 | JEPA         | 根据 Context 预测 Target Representation               | 非对称预测、Target Encoder 等设计         |
 
 #### Objective Loss
-##### Pair-based Contrastive Loss
+##### Pair-based Contrastive Loss (Absolute Contrastive)
+###### Softmax + Cross Entropy
+↗ [Objective & Cost & Loss Functions](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Tuning%20&%20Hyperparameter%20Optimization%20(HPO)/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
 
-##### Triplet Learning
+##### Triplet Learning (Relative Contrastive)
 
-##### InfoNCE
+###### InfoNCE
 ↗ [Objective & Cost & Loss Functions](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Tuning%20&%20Hyperparameter%20Optimization%20(HPO)/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
 
 Probability Distribution, Density Ratio, and Mutual Information
@@ -523,7 +525,6 @@ Probability Distribution, Density Ratio, and Mutual Information
 $L_{\text{InfoNCE}} = -\log \frac{ \exp\left( \operatorname{sim}(z,z^+)/\tau \right) }{ \exp\left( \operatorname{sim}(z,z^+)/\tau \right) + \displaystyle\sum_{i=1}^{N} \exp\left( \operatorname{sim}(z,z_i^-)/\tau \right) }$
 $L_{\text{InfoNCE}} = -\log \frac{e^{s_+/\tau}} {e^{s_+/\tau}+\sum_i e^{s_i^-/\tau}}$
 $I(X;Y)\ge\log N-\mathcal L_{\text{InfoNCE}}$
-##### Softmax + Cross Entropy
 
 #### Self-Supervised Contrastive Learning
 $\text{Positive close} \longleftrightarrow \text{small intra-class variability}$
@@ -537,7 +538,7 @@ $\text{Negative far} \longleftrightarrow \text{large inter-class separability}$
 #### Representative Methods
 > [!links]
 > ↗ [Objective & Cost & Loss Functions](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Tuning%20&%20Hyperparameter%20Optimization%20(HPO)/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
-##### SimCLR
+##### SimCLR (Simple Framework for Contrastive Learning of Visual Representations)
 
 ##### MoCo (Momentum Contrastive Learning)
 
@@ -555,9 +556,143 @@ $\text{Negative far} \longleftrightarrow \text{large inter-class separability}$
 ## A Unified Framework for Loss Function & Objective
 > [!links]
 > ↗ [Objective & Cost & Loss Functions](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Tuning%20&%20Hyperparameter%20Optimization%20(HPO)/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
+> 
+> ↗ [Connectionist AI & Artificial Neural Networks (ANN) & Deep Learning](../🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning.md)
+> ```tikz
+> \begin{document}
+> \begin{tikzpicture}[
+>     section/.style={
+>         draw=gray,
+>         line width=0.9pt,
+>         rounded corners=3pt,
+>         align=center,
+>         text width=4.4cm,
+>         minimum height=2.65cm,
+>         inner sep=6pt
+>     },
+>     stage/.style={
+>         draw=gray,
+>         line width=0.9pt,
+>         rounded corners=3pt,
+>         align=center,
+>         text width=5.1cm,
+>         minimum height=1.2cm,
+>         inner sep=6pt
+>     },
+>     theory/.style={
+>         draw=gray,
+>         line width=0.9pt,
+>         rounded corners=3pt,
+>         align=center,
+>         text width=4.4cm,
+>         minimum height=1.7cm,
+>         inner sep=6pt
+>     },
+>     connector/.style={
+>         ->,
+>         draw=gray,
+>         line width=1.0pt
+>     }
+> ]
+>
+> % Title
+> \node[font=\large\bfseries] at (0,6.0) {
+>     Learning Framework
+> };
+>
+> % Learning Goals
+> \node[section] (goals) at (-3.1,4.5) {};
+>
+> \node[align=center] at (-3.1,4.88) {
+>     \textbf{Learning Goals}\\[4pt]
+>     {\footnotesize Learning outcomes and}\\
+>     {\footnotesize evaluation criteria}
+> };
+>
+> % Representation Learning
+> \node[
+>     draw=gray,
+>     line width=0.7pt,
+>     rounded corners=2pt,
+>     align=center,
+>     minimum width=3.65cm,
+>     minimum height=0.53cm,
+>     font=\small
+> ] at (-3.1,3.78) {
+>     Representation Learning
+> };
+>
+> % Model / Architecture
+> \node[section] (model) at (3.1,4.5) {
+>     \textbf{Model / Architecture}\\[6pt]
+>     {\footnotesize Hypothesis space}\\
+>     {\footnotesize and parameterization}
+> };
+>
+> % Training Objective
+> \node[stage] (objective) at (0,2.05) {
+>     \textbf{Training Objective}\\[5pt]
+>     $\mathcal{L}(\theta;\mathcal{D})$
+> };
+>
+> % Optimization
+> \node[stage] (optimization) at (0,0.24) {
+>     \textbf{Optimization}\\[5pt]
+>     $\theta^\star\in
+>     \arg\min_{\theta\in\Theta}
+>     \mathcal{L}(\theta;\mathcal{D})$
+> };
+>
+> % Main workflow
+> \draw[connector]
+>     (goals.south) -- (objective.north west);
+>
+> \draw[connector]
+>     (model.south) -- (objective.north east);
+>
+> \draw[connector]
+>     (objective.south) -- (optimization.north);
+>
+> % Theoretical Foundations
+> \draw[
+>     gray,
+>     dashed,
+>     line width=0.8pt
+> ] (-5.7,-0.83) -- (5.7,-0.83);
+>
+> \node[font=\bfseries] at (0,-1.30) {
+>     Cross-Cutting Theoretical Foundations
+> };
+>
+> % Probability Theory
+> \node[theory] at (-3.1,-2.65) {
+>     \textbf{Probability Theory}\\[5pt]
+>     {\footnotesize Randomness and distributions}\\[2pt]
+>     {\footnotesize Conditional dependence}\\[2pt]
+>     {\footnotesize Probabilistic inference}
+> };
+>
+> % Information Theory
+> \node[theory] at (3.1,-2.65) {
+>     \textbf{Information Theory}\\[5pt]
+>     {\footnotesize Uncertainty and information}\\[2pt]
+>     {\footnotesize Statistical dependence}\\[2pt]
+>     {\footnotesize Capacity and constraints}
+> };
+>
+> \end{tikzpicture}
+> \end{document}
+> ```
+>
+> | 维度                     | 回答的问题          | 典型例子                                                  |
+> | ---------------------- | -------------- | ----------------------------------------------------- |
+> | Model Architecture     | 用什么计算结构？       | MLP、CNN、RNN、Transformer                               |
+> | Learning Paradigm      | 训练信号从哪里来？      | Supervised、Unsupervised、Self-supervised、RL            |
+> | Training Objective     | Loss 鼓励模型学会什么？ | Classification、Reconstruction、Contrastive、Prediction  |
+> | Learned Representation | 学到了什么形式的表示？    | Continuous Embedding、Discrete Code、Contextual Feature |
 
 > [!TIP]
-> https://chatgpt.com/share/6aeecd31-da38-83e8-87fa-986e14585bf3
+> https://chatgpt.com/share/6afb308c-46f8-83ee-92c9-02331779ffc7
 > 
 > 核心是建立一个可以迁移到其他算法上的分析框架：$\text{Loss Design} = \text{Comparison Target} \times \text{Comparison Structure} \times \text{Similarity Geometry}$
 > 
@@ -584,10 +719,36 @@ $\text{Negative far} \longleftrightarrow \text{large inter-class separability}$
 另一个 Loss 可以是：$\text{Proxy-based + Pair + Non-angular}$
 注意，这不是三个只能选其一的类别，而是三个相互独立的分类维度。
 
-| |Proxy-based Angular|Proxy-based Non-angular|Proxy-free Angular|Proxy-free Non-angular|
-|---|---|---|---|---|
-|Triplet / Relative|Normalized CE（SphereFace）|Original Softmax CE|Angular Triplet（FaceNet）|Triplet Loss|
-|Pair / Absolute|1-vs-all Angular BCE（SphereFace2）|Binary CE|Angular Contrastive|Contrastive Loss（Siamese）|
+你可以注意到，这实际上只有两个核心问题。
+问题 1：和谁比较？
+- Proxy-based：和可学习的 Classifier Weights 比较。
+- Proxy-free：和其他样本的 Embeddings 比较。
+问题 2：怎么比较？
+- Relative：让正确对象相对于错误对象占优势。
+- Absolute：每个判断分别达到自己的标准。
+
+然后再加第三个问题：
+问题 3：用什么衡量相似度？
+- Angular：关注方向。
+- Non-angular：允许长度和方向共同影响匹配关系。
+这三个问题组合起来，就产生了 Lecture 的整个 Loss Function 分类系统。
+
+|                    | Proxy-based Angular               | Proxy-based Non-angular | Proxy-free Angular       | Proxy-free Non-angular    |
+| ------------------ | --------------------------------- | ----------------------- | ------------------------ | ------------------------- |
+| Triplet / Relative | Normalized CE（SphereFace）         | Original Softmax CE     | Angular Triplet（FaceNet） | Triplet Loss              |
+| Pair / Absolute    | 1-vs-all Angular BCE（SphereFace2） | Binary CE               | Angular Contrastive      | Contrastive Loss（Siamese） |
+
+
+### Original CE & Normalized CE
+
+
+### Binary CE & One-vs-All (OvA) BCE
+
+
+### Non-Angular & Angular Triplet Loss
+
+
+### Non-Angular & Angular Contrastive Loss
 
 
 

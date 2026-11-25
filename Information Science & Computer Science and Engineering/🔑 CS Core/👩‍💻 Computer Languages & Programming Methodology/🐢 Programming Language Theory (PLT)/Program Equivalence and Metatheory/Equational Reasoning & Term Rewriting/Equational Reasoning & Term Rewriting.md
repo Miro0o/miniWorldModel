@@ -49,6 +49,9 @@ Baader, Franz, and Tobias Nipkow. Term rewriting and all that. Cambridge univers
 
 
 ### Other Resources
+https://maude.cs.illinois.edu/
+https://github.com/maude-lang/Maude
+Language based on Rewriting Logic
 
 
 
