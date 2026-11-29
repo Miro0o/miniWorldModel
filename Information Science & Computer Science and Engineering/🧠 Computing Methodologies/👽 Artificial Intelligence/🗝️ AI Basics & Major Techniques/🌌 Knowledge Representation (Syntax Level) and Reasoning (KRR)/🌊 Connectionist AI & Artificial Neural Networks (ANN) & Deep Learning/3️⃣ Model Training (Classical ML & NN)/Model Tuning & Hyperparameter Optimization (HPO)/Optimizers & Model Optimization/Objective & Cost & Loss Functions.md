@@ -220,6 +220,8 @@ $H(P,Q)=H(P)+D_{KL}(P\parallel Q)$
 | Redundancy reduction  | **VICReg**                                 | 2022 | $\lambda\mathcal L_{inv}+\mu\mathcal L_{var}+\nu\mathcal L_{cov}$                                               | Explicit invariance, per-dimension variance, and covariance terms prevent collapse.                      | [Bardes et al. (2022)](https://arxiv.org/abs/2105.04906)       |
 | Masked reconstruction | **Masked autoencoder reconstruction**      | 2022 | $\mathcal L=\lVert x_{masked}-\hat x_{masked}\rVert_2^2$                                                        | Reconstructs only masked patches; an influential instance of masked modeling, not a novel base distance. | [He et al. (2022)](https://arxiv.org/abs/2111.06377)           |
 ##### InfoNCE
+> 📄 Rusak, Evgenia, et al. "Infonce: Identifying the gap between theory and practice." _arXiv preprint arXiv:2407.00143_ (2024).
+
 Probability Distribution, Density Ratio, and Mutual Information
 
 $L_{\text{InfoNCE}} = -\log \frac{ \exp\left( \operatorname{sim}(z,z^+)/\tau \right) }{ \exp\left( \operatorname{sim}(z,z^+)/\tau \right) + \displaystyle\sum_{i=1}^{N} \exp\left( \operatorname{sim}(z,z_i^-)/\tau \right) }$

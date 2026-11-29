@@ -26,11 +26,11 @@ A [seminorm](https://en.wikipedia.org/wiki/Seminorm "Seminorm") satisfies the fi
 The term **pseudonorm** has been used for several related meanings. It may be a synonym of "seminorm". It can also refer to a norm that can take infinite values or to certain functions parametrised by a [directed set](https://en.wikipedia.org/wiki/Directed_set "Directed set").
 
 
-### Manhattan Norm ( L1 Norm / 1-Norm)
+### Manhattan Norm ( $L_1$ Norm / 1-Norm)
 _Formula:_ $\Vert{}x\Vert{}_1 = \vert{}x_1\vert{} + \vert{}x_2\vert{} + \cdots + \vert{}x_n\vert{}$
 
 
-### Euclidean Norm (L2 Norm / 2-Norm)
+### Euclidean Norm ($L_2$ Norm / 2-Norm)
 _Formula:_ $\Vert{}x\Vert{}_2 = \sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$
 
 
@@ -38,8 +38,11 @@ _Formula:_ $\Vert{}x\Vert{}_2 = \sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$
 _Formula:_ $\Vert{}x\Vert{}_p = \left( \sum \vert{}x_i\vert{}^p \right)^{1/p}$ (for p ≥ 1)
 
 
-### Maximum Norm (L∞ Norm / Infinity-Norm):
+### Chebyshev/ Maximum Norm ($L_∞$ Norm / Infinity-Norm):
 _Formula:_ $\Vert{}x\Vert{}_\infty = \max(\vert{}x_1\vert{}, \vert{}x_2\vert{}, \ldots, \vert{}x_n\vert{}$
+
+
+### Octile?
 
 
 

@@ -345,11 +345,76 @@ Boolean circuits, which implement Boolean functions, are an example of feedforwa
 > ↗ [Model Training (Classical ML & NN)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Training%20%28Classical%20ML%20&%20NN%29.md)
 > ↗ [Model Tuning & Hyperparameter Optimization (HPO)](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29.md)
 > ↗ [Model Validation & Metrics](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Validation%20&%20Metrics/Model%20Validation%20&%20Metrics.md)
-#### Initialization
-Gaussian initialization
-kaiming-uniform initialization
+#### Parameter Initialization
+```md
+GPT 6.1Sol
 
-Identity Initialization /Zero-Update Initialization
+https://docs.pytorch.org/docs/2.15/nn.init.html?utm_source=chatgpt.com
+
+
+Deep Learning Parameter Initialization — Concept Map
+│
+├── 1. Basic Initialization
+│   ├── Zero / Constant
+│   │   └── For biases and special layers; hidden weights need symmetry breaking
+│   └── Random (Uniform / Gaussian)
+│       └── Requires careful scale selection; poor deep-network default
+│
+├── 2. Variance-Scaling Initialization [Core Methods]
+│   │   Goal: Stabilize forward activations and backward gradients
+│   │
+│   ├── Xavier / Glorot → Tanh, Linear; also used with Sigmoid
+│   │   ├── Normal:  $Var(W) = 2/(n_{in}+n_{out})$
+│   │   └── Uniform: $U(-a,a)$, $a=\sqrt{6/(n_{in}+n_{out})}$
+│   │
+│   ├── He / Kaiming → ReLU, LeakyReLU, PReLU
+│   │   ├── Normal:  $Var(W) = 2/[(1+\alpha^2)n_{in}]$
+│   │   └── Uniform: $U(-a,a)$, $a=\sqrt{6/[(1+\alpha^2)n_{in}]}$
+│   │       ($\alpha=0$ for ReLU; negative slope otherwise)
+│   │
+│   └── LeCun → SELU / Self-Normalizing Networks
+│       ├── Normal:  $Var(W) = 1/n_{in}$
+│       └── Uniform: $U(-a,a)$, $a=\sqrt{3/n_{in}}$
+│
+├── 3. Structural & Architecture-Aware Initialization
+│   ├── Orthogonal → (Semi-)orthogonal matrices; useful for RNNs
+│   │   └── Preserves norms in linear mappings, not universally
+│   ├── Identity / Dirac → Identity mappings (IRNN / CNN)
+│   ├── Gate-Aware → LSTM forget-gate bias often initialized to 1
+│   └── Residual-Aware → Deep residual networks
+│       ├── Zero-init last branch scale → Starts near identity
+│       └── Fixup / ReZero / LayerScale / DeepNorm
+│           → Control residual contribution and training stability
+│
+├── 4. Data-Dependent Initialization
+│   ├── LSUV → Orthogonal init + layerwise unit-variance calibration
+│   └── ActNorm → Initialize scale/shift from batch statistics
+│
+├── 5. Transformer & Large-Scale Initialization
+│   ├── Small Gaussian / Truncated Normal
+│   │   └── Model-specific std (e.g., 0.02); truncation resamples tails
+│   ├── Depth-Scaled Initialization
+│   │   └── GPT-2 residual projections:
+│   │       $\sigma_{res}=\sigma_0/\sqrt{2L}$, $L$ = number of blocks
+│   └── Width-Aware Parameterization ($\mu P$)
+│       └── Coordinates initialization and learning-rate scaling
+│           across model widths
+│
+├── 6. Parameter-Specific Conventions
+│   ├── Biases → Usually 0 (with gate-specific exceptions)
+│   ├── LayerNorm / BatchNorm → Scale = 1, Shift = 0
+│   └── Embeddings / Output Heads → Model-specific scaling or tying
+│
+└── 7. Pre-trained Weight Transfer [Separate Paradigm]
+    └── Load pretrained weights → Fine-tuning / Transfer Learning
+
+Key Principles
+├── Symmetry breaking → Avoid identical hidden-neuron weights
+├── Signal propagation → Control activation and gradient scales
+├── Fan mode → $fan_{in}$ for forward, $fan_{out}$ for backward stability
+├── Architecture matters → Activation, depth, residual paths, gates
+└── No universal best initializer → Match initialization to the model
+```
 #### Loss Function & Objective Function
 > [!links]
 > ↗ [Objective & Cost & Loss Functions](3️⃣%20Model%20Training%20%28Classical%20ML%20&%20NN%29/Model%20Tuning%20&%20Hyperparameter%20Optimization%20%28HPO%29/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
@@ -515,6 +580,14 @@ A loss function $Loss(x,y,w)$ quantifies how unhappy we are with the weights $
 \end{tikzpicture}
 \end{document}
 ```
+
+
+|维度|回答的问题|典型例子|
+|---|---|---|
+|Model Architecture|用什么计算结构？|MLP、CNN、RNN、Transformer|
+|Learning Paradigm|训练信号从哪里来？|Supervised、Unsupervised、Self-supervised、RL|
+|Training Objective|Loss 鼓励模型学会什么？|Classification、Reconstruction、Contrastive、Prediction|
+|Learned Representation|学到了什么形式的表示？|Continuous Embedding、Discrete Code、Contextual Feature|
 
 ---
 > 🤖 GPT polished
