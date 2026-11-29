@@ -297,15 +297,20 @@ state representation for different CS problems:
 这比单纯寻找“新的 e-graph 应用”更一般。
 
 #### Principles for Choosing Research Directions
-- how to design better search space /state representation?
-	- what constitutes a good search space representation?
+- ① how to design better search space /state representation?
+	- An appropriate IR connects the problem and search engine
+	- A compact representation
 		- quotienting
 		- factorization
 		- set-valued state
 		- monotonic refinement
 		- maintainable bounds / cost
-- make use of optimizers, not to replace them with llm
-- make use of verifier
+- ② how to extract candidate more efficiently?
+	- llm as heuristics. more powerful foundation model?
+	- make use of (classical) optimizers to trim? not to replace them with llm
+- ③ correctness guarantee of the extracted candidate?
+	- faster /simpler verification
+	- more accurate verification
 
 #### Caveats
 specification gaming / reward hacking / Goodhart's law
