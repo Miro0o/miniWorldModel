@@ -1117,6 +1117,10 @@ Automated Reasoning & Proof Assistance
 
 
 ## Exploring The Frontier of Mathematics
+> [!links]
+> ↗ [AI4Math](../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4Math/AI4Math.md) 🔥
+> ↗ [Formal Methods & Automated Reasoning](../CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20(InfoSec)/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/Formal%20Methods%20&%20Automated%20Reasoning.md)
+
 https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics
 List of unsolved problems in mathematics
 
@@ -1190,3 +1194,5 @@ As of 2026, the only Millennium Prize problem to have been solved is the Poincar
 著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
 
 [18 【“函数”为什么会是“函”？ - 寧世科学辞海 | 小红书 - 你的生活兴趣社区】 😆 5S8BzU9XHLSWs1y 😆 ]: https://www.xiaohongshu.com/discovery/item/6864ee7a000000001c037de0?source=webshare&xhsshare=pc_web&xsec_token=ABHzGdmnpgYvtcNm2A8tGi6K37DylddLz7LmNksWs70Dk=&xsec_source=pc_share
+
+[🎬【李永乐老师】一块黑板读懂黎曼猜想：从欧拉到Claude，数学圣杯的征服之路！]: https://youtu.be/8Nz5W2YUAj4?si=Ec2nYDaMhw5MIZuu
