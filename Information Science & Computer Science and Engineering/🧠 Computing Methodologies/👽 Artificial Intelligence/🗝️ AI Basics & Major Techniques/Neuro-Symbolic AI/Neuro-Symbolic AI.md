@@ -311,6 +311,7 @@ state representation for different CS problems:
 - ③ correctness guarantee of the extracted candidate?
 	- faster /simpler verification
 	- more accurate verification
+	- 确定的，小的，充分的评价指标：ai目标明确，非常适合
 
 #### Caveats
 specification gaming / reward hacking / Goodhart's law

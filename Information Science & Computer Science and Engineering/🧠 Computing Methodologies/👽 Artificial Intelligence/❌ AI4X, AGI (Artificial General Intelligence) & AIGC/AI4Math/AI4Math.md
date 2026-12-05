@@ -59,6 +59,32 @@ This collection includes results at different stages of verification. Not all ha
 
 Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly. We are also exploring community-hosted repositories for these materials.
 
+|Family|Subject|
+|---|---|
+|007|[Ordinary two-point correlations of multiplicative functions](https://github.com/openai/math/blob/main/reasoning_traces/ordinary-two-point-correlations.pdf)|
+|017|[The irrationality exponent of π](https://github.com/openai/math/blob/main/reasoning_traces/irrationality-exponent-of-pi.pdf)|
+|087|[Symmetric and general Mahler conjectures](https://github.com/openai/math/blob/main/reasoning_traces/symmetric-and-general-mahler-conjectures.pdf)|
+|102|[Ordinary NP-hardness at the basic semidefinite threshold](https://github.com/openai/math/blob/main/reasoning_traces/basic-semidefinite-threshold-np-hardness.pdf)|
+|159|[Quasipolynomial bounds for arithmetic progressions](https://github.com/openai/math/blob/main/reasoning_traces/quasipolynomial-arithmetic-progressions.pdf)|
+|197|[Kaplansky's direct-finiteness conjecture in characteristic two](https://github.com/openai/math/blob/main/reasoning_traces/kaplansky-direct-finiteness-characteristic-two.pdf)|
+|221|[The Mézard–Parisi formula for diluted spin glasses](https://github.com/openai/math/blob/main/reasoning_traces/mezard-parisi-formula.pdf)|
+|271|[Spontaneous magnetization in the quantum Heisenberg ferromagnet](https://github.com/openai/math/blob/main/reasoning_traces/spontaneous-magnetization-quantum-heisenberg-ferromagnet.pdf)|
+|287|[Isomorphism of free group factors](https://github.com/openai/math/blob/main/reasoning_traces/free-group-factor-isomorphism.pdf)|
+|362|[The three-dimensional relativistic Vlasov–Maxwell system](https://github.com/openai/math/blob/main/reasoning_traces/relativistic-vlasov-maxwell.pdf)|
+
+
+https://github.com/anthropics/formal-math
+Machine-checked Lean 4 formalizations published by Anthropic.
+
+| Project                                                                                         | Statement                                                                                                                                                                                                                                                                                                                                                                  | Lean / Mathlib                                         |
+| ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| [`zeta23/`](https://github.com/anthropics/formal-math/blob/main/zeta23)                         | More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpöge–Furman, arXiv:2608.13637)                                                                                                                                                                                                                                       | `leanprover/lean4:v4.33.0-rc2` / Mathlib `v4.33.0-rc2` |
+| [`3sum-apsp/`](https://github.com/anthropics/formal-math/blob/main/3sum-apsp)                   | Programs of a word RAM solve 3SUM in O(n^1.9992) steps and the (min,+)-product and APSP in O(n^2.99942) steps, on integers of polynomial size; also bounds for Exact Triangle and Zero-Weight k-Clique, and further results of the paper, item by item (Alman–Vassilevska Williams, arXiv:2610.06783)                                                                      | `leanprover/lean4:v4.33.1` / Mathlib `v4.33.1`         |
+| [`eth/`](https://github.com/anthropics/formal-math/blob/main/eth)                               | One deterministic Turing machine counts the satisfying assignments of every k-CNF with m ≥ 2 clauses on n ≥ 4 variables, each of which occurs, in 2^O(min{k^2 n log log n/√log n, km/√log m}) steps, which refutes the Exponential Time Hypothesis (Claude, [paper](https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf) in the folder)                      | `leanprover/lean4:v4.33.1` / Mathlib `v4.33.1`         |
+| [`vp-vnp/`](https://github.com/anthropics/formal-math/blob/main/vp-vnp)                         | For every field, circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, need more than m^(c (log m)^(1/3)) gates for all large m, also for approximating circuits; so VP ≠ VNP and VNP is not contained in the closure of VP (Claude, [paper](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf) in the folder) | `leanprover/lean4:v4.33.1` / Mathlib `0df444a`         |
+| [`lattices/`](https://github.com/anthropics/formal-math/blob/main/lattices)                     | The main theorems of four papers on lattice problems and lattice-based cryptography, among them galactic quasi-polynomial quantum algorithms for integral and module lattices, stated for programs of a quantum word RAM (Claude, [papers](https://github.com/anthropics/formal-math/blob/main/lattices/papers) in the folder)                                             | `leanprover/lean4:v4.34.1` / Mathlib `d13f23b7`        |
+| [`isp-hilbert-spaces/`](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces) | There is a bounded operator on ℓ² whose only closed invariant subspaces are {0} and ℓ², so the invariant subspace problem on separable complex Hilbert space has a negative answer (Claude, [paper](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf) in the folder)                                                                       | `leanprover/lean4:v4.34.1` / Mathlib `v4.34.1`         |
+
 
 
 ## Intro
