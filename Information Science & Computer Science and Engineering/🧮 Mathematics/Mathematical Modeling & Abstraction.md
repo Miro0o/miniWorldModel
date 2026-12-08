@@ -21,6 +21,8 @@
 - ↗ [Data Integration](../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/Data%20Integration/Data%20Integration.md)
 - ↗ [Enterprise Architecture Modeling (Software Integration)](../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/Enterprise%20Architecture%20Modeling%20(Software%20Integration)/Enterprise%20Architecture%20Modeling%20(Software%20Integration).md)
 
+↗ [Models of Computation & Abstract Machines](🤼‍♀️%20Mathematical%20Logic%20(Foundations%20of%20Mathematics)/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines/Models%20of%20Computation%20&%20Abstract%20Machines.md)
+
 
 ### Other Resources
 https://m3challenge.siam.org/what-is-math-modeling/
@@ -168,11 +170,18 @@ Generally speaking, each arrow involves the addition of some new symbols and the
 > [!quote]
 > **确定性与概率性（随机性）**：确定性模型是所有变量集合的状态都能由模型参数和这些变量的先前状态唯一确定的一种模型；因此，在一组给定的初始条件下确定性模型总会表现相同。相反，在随机模型（通常成为“概率模型”）中存在随机性，而且变量状态并不能用唯一值来描述，而用概率分布来描述。
 
+↗ [Chaos Theory](🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/Dynamical%20Systems%20Theory/🇺🇳%20Chaos%20Theory/Chaos%20Theory.md)
+
 ↗ [Probability Theory & Statistics](🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/Probability%20Theory%20&%20Statistics.md)
 ↗ [Probabilistic Models (Distributions) & Stochastic Process](🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/🏌🏻‍♂️%20Probabilistic%20Models%20(Distributions)%20&%20Stochastic%20Process/Probabilistic%20Models%20(Distributions)%20&%20Stochastic%20Process.md)
 ↗ [Bayesian Statistics & Statistical Analysis](🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/Bayesian%20Statistics%20&%20Statistical%20Analysis/Bayesian%20Statistics%20&%20Statistical%20Analysis.md)
 
 🤔 ↗ [Statistical Models & Statistical Inference](🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/🏒%20Statistical%20Models%20&%20Statistical%20Inference/Statistical%20Models%20&%20Statistical%20Inference.md)
+
+#### Laplace's Demon
+> 🔗 https://en.wikipedia.org/wiki/Laplace%27s_demon
+
+In the [history of science](https://en.wikipedia.org/wiki/History_of_science "History of science"), **Laplace's demon** was a notable articulation of the idea of scientific [causal determinism](https://en.wikipedia.org/wiki/Causal_determinism "Causal determinism"), published in 1814 by [Pierre-Simon Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace "Pierre-Simon Laplace"). According to determinism, if someone (the demon) knows the precise [location](https://en.wikipedia.org/wiki/Position_\(vector\) "Position (vector)") and [momentum](https://en.wikipedia.org/wiki/Momentum "Momentum") of every particle in the universe, their past and future values for any given time are entailed, and can be calculated from the laws of [classical mechanics](https://en.wikipedia.org/wiki/Classical_mechanics "Classical mechanics").
 
 
 ### Logics-Based Models & Drift Models

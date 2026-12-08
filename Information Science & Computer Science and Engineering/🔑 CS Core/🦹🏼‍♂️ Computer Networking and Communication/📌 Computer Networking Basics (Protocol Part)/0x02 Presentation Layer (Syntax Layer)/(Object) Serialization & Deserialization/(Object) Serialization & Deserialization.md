@@ -30,6 +30,11 @@
 
 ↗ [Insecure Deserialization](../../../../../CyberSecurity/Application%20Security/💉%20Web%20Security/🛟%20Web%20Application%20Security%20Risks%20(Threats,%20Attacks,%20Vulnerabilities)%20&%20OWASP/Insecure%20Design%20&%20Failures/Software%20and%20Data%20Integrity%20Failures/Insecure%20Deserialization.md)
 
+↗ [Serializability and Recoverability](../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20Development/Transaction%20Management/Concurrency%20Control/Serializability%20and%20Recoverability.md)
+
+
+### Other Resources
+
 
 
 ## Intro

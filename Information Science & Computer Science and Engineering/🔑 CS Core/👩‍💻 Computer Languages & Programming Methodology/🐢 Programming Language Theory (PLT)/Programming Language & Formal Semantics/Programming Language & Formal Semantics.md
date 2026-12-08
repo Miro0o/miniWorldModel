@@ -401,7 +401,7 @@ Some formal semantics:
 - ↗ [Denotational Semantics](Denotational%20Semantics/Denotational%20Semantics.md)
 - ↗ [Operational Semantics](Operational%20Semantics/Operational%20Semantics.md)
 - ↗ [Algebraic Semantics](Algebraic%20Semantics/Algebraic%20Semantics.md)
-- ↗ [Transaction Management](../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20(Physical%20Modeling)/Transaction%20Management/Transaction%20Management.md)
+- ↗ [Transaction Management](../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20Development/Transaction%20Management/Transaction%20Management.md)
 - Fixed-Point Semantics
 - 🔗 [Categorical](https://en.wikipedia.org/wiki/Categorical_logic "Categorical logic")
 - 🔗 [Concurrency](https://en.wikipedia.org/wiki/Concurrency_semantics "Concurrency semantics")

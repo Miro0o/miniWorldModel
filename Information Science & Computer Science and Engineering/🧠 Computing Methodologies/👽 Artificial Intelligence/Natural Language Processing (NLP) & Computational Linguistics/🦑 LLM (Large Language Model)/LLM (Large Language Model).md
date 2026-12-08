@@ -651,3 +651,11 @@ Gruber & Tal: [The Market Opportunity Navigator](https://wheretoplay.co/the-nav
 [🤔 大语言模型的成功否定了乔姆斯基的普遍语法]: http://xhslink.com/o/5hvBkMxyUli
 
 [Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast]: https://youtu.be/vif8NQcjVf0?si=BSZQsouaan-kVLr4
+
+[Perplexity and Intelligence | OpenAI]: https://openai.com/index/perplexity-and-intelligence/
+
+https://x.com/DimitrisPapail/status/2125477785049198661
+![](../../../../../Assets/Pics/Pasted%20image%2020261207224254.png)
+
+https://lnkd.in/p/gPKB3bFw
+![](../../../../../Assets/Pics/Pasted%20image%2020261207224618.png)

@@ -42,6 +42,8 @@
 
 ↗ [Computation as Programs - Computer Program Semantics & Models](../../../../🗺%20CS%20Overview/Computation%20as%20Programs%20-%20Computer%20Program%20Semantics%20&%20Models.md)
 
+↗ [System Modeling & Integration](../../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/System%20Modeling%20&%20Integration.md)
+
 
 ### Other Resources
 https://github.com/Jacopo00811/02141_Computer_Science_Modelling
@@ -805,7 +807,7 @@ There is a program counter/instruction pointer (`RIP` in 64-bit mode), along wit
 ↗ [Python Concurrent Programming](../../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/GPL%20(General%20Purpose%20Languages)/🐍%20Python/📌%20Python%20Basics/Python%20Concurrent%20Programming.md)
 
 ↗ [Concurrency Control](../../../../🔑%20CS%20Core/👷🏾‍♂️%20Computer%20(Host)%20System/Operating%20System%20&%20OS%20Kernel%20(Theory%20Part)/OS%20Processes%20&%20Automata%20Management%20(CPU%20+%20Main%20Memory%20Resource)/Concurrency%20Control/Concurrency%20Control.md)
-↗ [Concurrency Control](../../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20(Physical%20Modeling)/Transaction%20Management/Concurrency%20Control/Concurrency%20Control.md)
+↗ [Concurrency Control](../../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20Development/Transaction%20Management/Concurrency%20Control/Concurrency%20Control.md)
 
 ↗ [Actor Model & Actor Model Theory](Concurrent%20Computation%20Models/Actor%20Model%20&%20Actor%20Model%20Theory.md)
 ↗ [Process Calculi (Process Algebras)](Concurrent%20Computation%20Models/Process%20Calculi%20(Process%20Algebras).md)

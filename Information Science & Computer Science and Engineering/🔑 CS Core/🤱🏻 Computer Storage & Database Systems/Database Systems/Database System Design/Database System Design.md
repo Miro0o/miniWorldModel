@@ -19,10 +19,9 @@
 
 
 ## Intro
-![](../../../../../Assets/Pics/Screenshot%202023-03-06%20at%204.44.56%20PM.png)
-<small>Review: Database System Environment</small>
-
-![](../../../../../Assets/Pics/Pasted%20image%2020240228232522.png)
+> [!TIP] Review of Database System Environment
+> ![](../../../../../Assets/Pics/Screenshot%202023-03-06%20at%204.44.56%20PM.png)
+> <small>Review: Database System Environment</small>
 
 
 ### The Information Systems Lifecycle
@@ -32,8 +31,9 @@
 > **Information System**: The resources that enable the collection, management, control, and dissemination of information throughout an organization.
 
 
-### Case Tools in Database Design
-↗ [CASE (Computer-Aided Software Engineering) Tools](../../../../Software%20Engineering/CASE%20(Computer-Aided%20Software%20Engineering)%20Tools/CASE%20(Computer-Aided%20Software%20Engineering)%20Tools.md)
+### CASE Tools in Database Design
+> [!links]
+> ↗ [CASE (Computer-Aided Software Engineering) Tools](../../../../Software%20Engineering/CASE%20(Computer-Aided%20Software%20Engineering)%20Tools/CASE%20(Computer-Aided%20Software%20Engineering)%20Tools.md)
 
 Support provided by CASE(计算机辅助软件工程) tools include:
 - data dictionary to store information about database system’s data;
@@ -96,6 +96,11 @@ For small database systems, with a small number of users, the lifecycle need not
 
 ![](../../../../../../Assets/Pics/Pasted%20image%2020260318145616.png)
 <small><a>https://medium.com/@lasyachowdary1703/day-9-intro-to-conceptual-logical-physical-data-models-mapping-ideas-to-reality-cb02608b18b3</a></small>
+
+
+### DBMS Selection
+↗ [DBMS (DataBase Management System) Implementations](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20(DataBase%20Management%20System)%20Implementations.md)
+- ![](../../../../../Assets/Pics/Pasted%20image%2020240228232522.png)
 
 
 ### 3️⃣ Database Application Design

@@ -189,8 +189,8 @@ Integration can be binary or n-ary
 > ![](../../../../Assets/Pics/Screenshot%202026-04-08%20at%2016.51.26.png)
 #### 3️⃣ Schema Mapping
 > [!links]
-> ↗ [Query Processing](../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20(Physical%20Modeling)/Query%20Processing/Query%20Processing.md)
-> ↗ [Database Query Engines](../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/🏋️%20Database%20Engines%20&%20Search%20Engines/Database%20Query%20Engines/Database%20Query%20Engines.md)
+> ↗ [Query Processors & Search Engines](../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20Development/🏋️%20Query%20Processors%20&%20Search%20Engines/Query%20Processors%20&%20Search%20Engines.md)
+> ↗ [Database Query Engines](../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20Development/🏋️%20Query%20Processors%20&%20Search%20Engines/Database%20Query%20Engines/Database%20Query%20Engines.md)
 
 Identifies how data from LCS can be mapped to GCS
 - Schema matching has NOT specified how to transform the whole data source

@@ -5,8 +5,8 @@
 
 ## Res
 ### Related Topics
-Recall ↗ [Database System Languages](../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Design/Database%20System%20Languages.md)
-↗ [DBMS /Relational Database](../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/RDBMS%20(Relational)/RDBMS%20(Relational).md)
+Recall ↗ [Database System Languages](../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20System%20Languages.md)
+↗ [DBMS /Relational Database](../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20Projects/RDBMS%20(Relational)/RDBMS%20(Relational).md)
 
 
 

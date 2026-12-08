@@ -25,7 +25,7 @@
 
 
 ## Indexing Data Structure
-↗ [Indexing Data Structure](../../../../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20(Physical%20Modeling)/Storage%20&%20Indexing/Indexing%20Data%20Structure/Indexing%20Data%20Structure.md)
+↗ [Indexing Data Structure](../../../../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20Development/Storage%20&%20Indexing/Indexing%20Data%20Structure/Indexing%20Data%20Structure.md)
 
 
 
