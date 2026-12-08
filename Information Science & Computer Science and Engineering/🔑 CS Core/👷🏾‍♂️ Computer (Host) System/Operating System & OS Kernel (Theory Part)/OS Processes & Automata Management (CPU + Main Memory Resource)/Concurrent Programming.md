@@ -12,7 +12,7 @@
 ↗ [Java Concurrent Programming](../../../👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/GPL%20%28General%20Purpose%20Languages%29/⚰️%20JVM-Based%20Languages/☕️%20Java/Java%20Advanced/Java%20Concurrent%20Programming.md)
 ↗ [Python Concurrent Programming](../../../👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/GPL%20%28General%20Purpose%20Languages%29/🐍%20Python/📌%20Python%20Basics/Python%20Concurrent%20Programming.md)
 
-↗ [Physical Database Design (Software Engineering) /Transaction Management /Concurrency Control](../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20%28Physical%20Modeling%29/Transaction%20Management/Concurrency%20Control/Concurrency%20Control.md)
+↗ [Physical Database Design (Software Engineering) /Transaction Management /Concurrency Control](../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20Development/Transaction%20Management/Concurrency%20Control/Concurrency%20Control.md)
 
 ↗ [Concurrent Computing](../../../../🧠%20Computing%20Methodologies/⚡️%20High%20Performance%20Computing/Concurrent%20Computing/Concurrent%20Computing.md)
 ↗ [Parallel Computing & Programming](../../../../🧠%20Computing%20Methodologies/⚡️%20High%20Performance%20Computing/Parallel%20Computing%20&%20Programming/Parallel%20Computing%20&%20Programming.md)

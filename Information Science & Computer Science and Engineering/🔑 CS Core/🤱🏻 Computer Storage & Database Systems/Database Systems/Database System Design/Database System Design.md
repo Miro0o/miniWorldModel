@@ -6,12 +6,12 @@
 
 ## Res
 ### Related Topics
-↗ [Database Applications (DBAP) & Services](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20(DBAP)%20&%20Services/Database%20Applications%20(DBAP)%20&%20Services.md)
+↗ [Database Applications (DBAP) & Services](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20%28DBAP%29%20&%20Services/Database%20Applications%20%28DBAP%29%20&%20Services.md)
 
 ↗ [Information Systems & System Architecture Design](../../../../Information%20Systems%20&%20System%20Architecture%20Design/Information%20Systems%20&%20System%20Architecture%20Design.md)
 ↗ [System Modeling & Integration](../../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/System%20Modeling%20&%20Integration.md)
 - ↗ [Data Integration](../../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/Data%20Integration/Data%20Integration.md)
-↗ [Enterprise Architecture Modeling (Software Integration)](../../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/Enterprise%20Architecture%20Modeling%20(Software%20Integration)/Enterprise%20Architecture%20Modeling%20(Software%20Integration).md)
+↗ [Enterprise Architecture Modeling (Software Integration)](../../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/Enterprise%20Architecture%20Modeling%20%28Software%20Integration%29/Enterprise%20Architecture%20Modeling%20%28Software%20Integration%29.md)
 
 
 ### Other Resources
@@ -19,10 +19,9 @@
 
 
 ## Intro
-![](../../../../../Assets/Pics/Screenshot%202023-03-06%20at%204.44.56%20PM.png)
-<small>Review: Database System Environment</small>
-
-![](../../../../../Assets/Pics/Pasted%20image%2020240228232522.png)
+> [!TIP] Review of Database System Environment
+> ![](../../../../../Assets/Pics/Screenshot%202023-03-06%20at%204.44.56%20PM.png)
+> <small>Review: Database System Environment</small>
 
 
 ### The Information Systems Lifecycle
@@ -32,8 +31,9 @@
 > **Information System**: The resources that enable the collection, management, control, and dissemination of information throughout an organization.
 
 
-### Case Tools in Database Design
-↗ [CASE (Computer-Aided Software Engineering) Tools](../../../../Software%20Engineering/CASE%20(Computer-Aided%20Software%20Engineering)%20Tools/CASE%20(Computer-Aided%20Software%20Engineering)%20Tools.md)
+### CASE Tools in Database Design
+> [!links]
+> ↗ [CASE (Computer-Aided Software Engineering) Tools](../../../../Software%20Engineering/CASE%20%28Computer-Aided%20Software%20Engineering%29%20Tools/CASE%20%28Computer-Aided%20Software%20Engineering%29%20Tools.md)
 
 Support provided by CASE(计算机辅助软件工程) tools include:
 - data dictionary to store information about database system’s data;
@@ -56,14 +56,14 @@ Provide following benefits:
 > [!links]
 > ↗ [Database Design](Database%20Design/Database%20Design.md)
 > 
-> ↗ [Database Application (DBAP) Design](Database%20Application%20(DBAP)%20Design/Database%20Application%20(DBAP)%20Design.md)
-> ↗ [Database Applications (DBAP) & Services](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20(DBAP)%20&%20Services/Database%20Applications%20(DBAP)%20&%20Services.md)
+> ↗ [Database Application (DBAP) Design](Database%20Application%20%28DBAP%29%20Design/Database%20Application%20%28DBAP%29%20Design.md)
+> ↗ [Database Applications (DBAP) & Services](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20%28DBAP%29%20&%20Services/Database%20Applications%20%28DBAP%29%20&%20Services.md)
 
 > 🔗 
 > Informations System;
 > Information System Lifecycle (ISLC), or Softwrae Development Lifecycle (SDLC);
 > 
-> ↗ [SDLC (Software Development Life Circle) & SDLC Models](../../../../Software%20Engineering/Software%20Development%20Norms%20&%20Patterns/🔄%20SDLC%20(Software%20Development%20Life%20Circle)%20&%20SDLC%20Models/SDLC%20(Software%20Development%20Life%20Circle)%20&%20SDLC%20Models.md)
+> ↗ [SDLC (Software Development Life Circle) & SDLC Models](../../../../Software%20Engineering/Software%20Development%20Norms%20&%20Patterns/🔄%20SDLC%20%28Software%20Development%20Life%20Circle%29%20&%20SDLC%20Models/SDLC%20%28Software%20Development%20Life%20Circle%29%20&%20SDLC%20Models.md)
 
 As a database system is a fundamental component of the larger organization-wide information system, the **database system development lifecycle** is inherently associated with the **lifecycle of the information system**. The stages of the database system development lifecycle are shown in Figure 10.1. Below the name of each stage is the section in this chapter that describes that stage.
 
@@ -87,10 +87,10 @@ For small database systems, with a small number of users, the lifecycle need not
 
 ### 2️⃣ Database Design & Three Schema Model
 ↗ [Database Design](Database%20Design/Database%20Design.md)
-- ↗ [Conceptual Database Design (Conceptual Modeling)](Database%20Design/Conceptual%20Database%20Design%20(Conceptual%20Modeling)/Conceptual%20Database%20Design%20(Conceptual%20Modeling).md)
-- ↗ [Logical Database Design (Data Modeling)](Database%20Design/Logical%20Database%20Design%20(Data%20Modeling)/Logical%20Database%20Design%20(Data%20Modeling).md)
-- ↗ [Physical Database Design (Physical Modeling)](Database%20Design/Physical%20Database%20Design%20(Physical%20Modeling)/Physical%20Database%20Design%20(Physical%20Modeling).md)
-	- ↗ [DBMS (DataBase Management System) Implementations](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20(DataBase%20Management%20System)%20Implementations/DBMS%20(DataBase%20Management%20System)%20Implementations.md)
+- ↗ [Conceptual Database Design (Conceptual Modeling)](Database%20Design/Conceptual%20Database%20Design%20%28Conceptual%20Modeling%29/Conceptual%20Database%20Design%20%28Conceptual%20Modeling%29.md)
+- ↗ [Logical Database Design (Data Modeling)](Database%20Design/Logical%20Database%20Design%20%28Data%20Modeling%29/Logical%20Database%20Design%20%28Data%20Modeling%29.md)
+- ↗ [Physical Database Design (Physical Modeling)](Database%20Design/Physical%20Database%20Design%20%28Physical%20Modeling%29/Physical%20Database%20Design%20%28Physical%20Modeling%29.md)
+	- ↗ [DBMS (DataBase Management System) Implementations](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20%28DataBase%20Management%20System%29%20Implementations.md)
 
 ↗ [Data Integration](../../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/Data%20Integration/Data%20Integration.md)
 
@@ -98,9 +98,14 @@ For small database systems, with a small number of users, the lifecycle need not
 <small><a>https://medium.com/@lasyachowdary1703/day-9-intro-to-conceptual-logical-physical-data-models-mapping-ideas-to-reality-cb02608b18b3</a></small>
 
 
+### DBMS Selection
+↗ [DBMS (DataBase Management System) Implementations](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20%28DataBase%20Management%20System%29%20Implementations.md)
+- ![](../../../../../Assets/Pics/Pasted%20image%2020240228232522.png)
+
+
 ### 3️⃣ Database Application Design
-↗ [Database Application (DBAP) Design](Database%20Application%20(DBAP)%20Design/Database%20Application%20(DBAP)%20Design.md)
-↗ [Database Applications (DBAP) & Services](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20(DBAP)%20&%20Services/Database%20Applications%20(DBAP)%20&%20Services.md)
+↗ [Database Application (DBAP) Design](Database%20Application%20%28DBAP%29%20Design/Database%20Application%20%28DBAP%29%20Design.md)
+↗ [Database Applications (DBAP) & Services](../Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20%28DBAP%29%20&%20Services/Database%20Applications%20%28DBAP%29%20&%20Services.md)
 
 
 

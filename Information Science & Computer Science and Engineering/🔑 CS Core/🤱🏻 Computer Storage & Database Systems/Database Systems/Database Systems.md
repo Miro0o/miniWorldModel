@@ -63,13 +63,6 @@ https://www.infoq.cn/theme/46
 摩天轮 中国数据库行业资讯
 
 
-### 🧱 Projects
-[TrivialDB —— A Simple Database Engine](https://github.com/miskcoo/TrivialDB)
-[SimpleDB](https://github.com/Harry-Chen/SimpleDB)
-[Echo - 开源社区系统](https://github.com/Veal98/Echo)
-[JStarCraft based search engine with recommandation system](https://github.com/HongZhaoHua/jstarcraft-example)
-
-
 ### Other Resources
 
 
@@ -102,7 +95,7 @@ https://www.infoq.cn/theme/46
 * Services to Promote Data Independence
 * Utility Services
 
-==marked== part is discussed at ↗ [Transaction Management](Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20%28Physical%20Modeling%29/Transaction%20Management/Transaction%20Management.md)
+==marked== part is discussed at ↗ [Transaction Management](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20Development/Transaction%20Management/Transaction%20Management.md)
 
 
 ### DS Pros & Cons
@@ -136,7 +129,9 @@ Data Warehouses (OLAP):
 
 
 ## Database System in a Nutshell
-![](../../../../Assets/Pics/Pasted%20image%2020240228232633.png)
+> [!links]
+> ↗ [System Modeling & Integration](../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/System%20Modeling%20&%20Integration.md)
+> ↗ [Data Integration](../../../Information%20Systems%20&%20System%20Architecture%20Design/👨🏻‍🔧%20System%20Modeling%20&%20Integration/Data%20Integration/Data%20Integration.md)
 
 
 ### Database System Concepts & Overview
@@ -146,7 +141,6 @@ Data Warehouses (OLAP):
 
 
 ### Database System Environment ⭐
-
 ![](../../../../Assets/Pics/Screenshot%202023-03-06%20at%204.44.56%20PM.png)
 
 #### View - Schema - Model
@@ -193,22 +187,21 @@ The view is the ‘real world’ represented in a form that is familiar for user
 Logical Data independence
 Physical Data independence
 #### Roles in Database Environment
-##### Data Admin & Database Admin
-DA
-DBA
-##### Database Designer
-Conceptual Design
-Physical Design
-##### Application Developer
-##### End User
+Data Admin (DA) & Database Admin (DBA)
 
+Database Designer
+- Conceptual Design
+- Physical Design
 
+Application Developer
 
+End User
 
 
 ### 1️⃣ DBMS (DataBase Management System)
-> [!links]
-> ↗ [DBMS (DataBase Management System) Implementations](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20%28DataBase%20Management%20System%29%20Implementations.md)
+↗ [DBMS (DataBase Management System) Implementations](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20%28DataBase%20Management%20System%29%20Implementations.md)
+
+![](../../../../Assets/Pics/Pasted%20image%2020240228232633.png)
 
 ![](../../../../Assets/Pics/Screenshot%202023-02-27%20at%205.44.00%20PM.png)
 <small>DBMS's Hierarchical Architecture (SQL & Relational datamodel as an example)</small>
@@ -221,12 +214,11 @@ The system catalog **consists of tables and views that describe the structure o
 
 
 ### 2️⃣ Database Application/ Clients
-> [!links]
-> ↗ [Database Applications (DBAP) & Services](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20%28DBAP%29%20&%20Services/Database%20Applications%20%28DBAP%29%20&%20Services.md)
+↗ [Database Applications (DBAP) & Services](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20%28DBAP%29%20&%20Services/Database%20Applications%20%28DBAP%29%20&%20Services.md)
 
 
 
-## 🖼️ Database System Design
+## 🖼️ Database System Design & Implementation
 ↗ [Database System Design](Database%20System%20Design/Database%20System%20Design.md)
 - ↗ [Database System Meta Design](Database%20System%20Design/Database%20System%20Meta%20Design/Database%20System%20Meta%20Design.md)
 - ↗ [Database Design](Database%20System%20Design/Database%20Design/Database%20Design.md)
@@ -234,6 +226,11 @@ The system catalog **consists of tables and views that describe the structure o
 	- ↗ [Logical Database Design (Data Modeling)](Database%20System%20Design/Database%20Design/Logical%20Database%20Design%20%28Data%20Modeling%29/Logical%20Database%20Design%20%28Data%20Modeling%29.md)
 	- ↗ [Physical Database Design (Physical Modeling)](Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20%28Physical%20Modeling%29/Physical%20Database%20Design%20%28Physical%20Modeling%29.md)
 - ↗ [Database Application (DBAP) Design](Database%20System%20Design/Database%20Application%20%28DBAP%29%20Design/Database%20Application%20%28DBAP%29%20Design.md)
+
+↗ [Database System Implementation & Deployment & Maintenance](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance.md)
+- ↗ [DBMS (DataBase Management System) Implementations](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20%28DataBase%20Management%20System%29%20Implementations.md)
+- ↗ [Database Applications (DBAP) & Services](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20%28DBAP%29%20&%20Services/Database%20Applications%20%28DBAP%29%20&%20Services.md)
+- ↗ [Database System Languages](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20System%20Languages.md)
 
 
 
@@ -247,7 +244,7 @@ Database System Security Management
 Professional, Legal, and Ethical Issues in Data Management
 
 Risk Management & Data Recovery
-↗ [Database Recovery](Database%20System%20Design/Database%20Design/Physical%20Database%20Design%20%28Physical%20Modeling%29/Transaction%20Management/Database%20Recovery/Database%20Recovery.md)
+↗ [Database Recovery](Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20Development/Transaction%20Management/Database%20Recovery/Database%20Recovery.md)
 
 ↗ [Risk Management (In Cyberspace)](../../../CyberSecurity/⛈️%20Risk%20Management%20%28In%20Cyberspace%29/Risk%20Management%20%28In%20Cyberspace%29.md)
 

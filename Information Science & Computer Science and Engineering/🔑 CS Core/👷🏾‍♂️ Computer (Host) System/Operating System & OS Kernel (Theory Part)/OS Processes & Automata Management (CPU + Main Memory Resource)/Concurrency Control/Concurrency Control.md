@@ -8,8 +8,15 @@
 ### Related Topics
 ↗ [Concurrent Programming](../Concurrent%20Programming.md)
 
+↗ [DBMS (DataBase Management System) Implementations](../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20%28DataBase%20Management%20System%29%20Implementations.md)
+↗ [Transaction Management](../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20Development/Transaction%20Management/Transaction%20Management.md)
+- ↗ [Concurrency Control](../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20Development/Transaction%20Management/Concurrency%20Control/Concurrency%20Control.md)
+
 
 ### Learning Resources
+
+
+### Other Resources
 
 
 
@@ -74,11 +81,11 @@ A race condition occurs when multiple processes or threads read and write data i
 
 Conditions will not always be as clear-cut as suggested in figure above. Rather, several processes may exhibit aspects of both competition and cooperation. Nevertheless, it is productive to examine each of the three items in the preceding list separately and determine their implications for the OS.
 #### 1️⃣ Competition for Resources (Unaware)
-Mutual exclusion at ↗ [Mutual Exclusive & Synchronization (互斥与同步)](Mutual%20Exclusive%20&%20Synchronization%20(互斥与同步).md)
+Mutual exclusion at ↗ [Mutual Exclusive & Synchronization (互斥与同步)](Mutual%20Exclusive%20&%20Synchronization%20%28互斥与同步%29.md)
 #### 2️⃣ Cooperation by Sharing (Indirectly Aware)
-Synchronization at ↗ [Mutual Exclusive & Synchronization (互斥与同步)](Mutual%20Exclusive%20&%20Synchronization%20(互斥与同步).md)
+Synchronization at ↗ [Mutual Exclusive & Synchronization (互斥与同步)](Mutual%20Exclusive%20&%20Synchronization%20%28互斥与同步%29.md)
 #### 3️⃣ Cooperation by Communication (Directly Aware)(IPC) ⭐
-A broad topic at ↗ [IPC (Inter Process Communication)](../IPC%20(Inter%20Process%20Communication)/IPC%20(Inter%20Process%20Communication).md)
+A broad topic at ↗ [IPC (Inter Process Communication)](../IPC%20%28Inter%20Process%20Communication%29/IPC%20%28Inter%20Process%20Communication%29.md)
 
 
 
@@ -94,7 +101,7 @@ To achieve concurrency control, the key is to achieve **mutual exclusive**.
 
 The cases of synchronization are subset of cases of mutual exclusive. 
 
-↗ [Mutual Exclusive & Synchronization (互斥与同步)](Mutual%20Exclusive%20&%20Synchronization%20(互斥与同步).md)
+↗ [Mutual Exclusive & Synchronization (互斥与同步)](Mutual%20Exclusive%20&%20Synchronization%20%28互斥与同步%29.md)
 
 
 
@@ -111,7 +118,7 @@ Starvation arises mainly because of the **scheduling algorithms** adopted when a
 
 
 ## IPC
-↗ [IPC (Inter Process Communication)](../IPC%20(Inter%20Process%20Communication)/IPC%20(Inter%20Process%20Communication).md)
+↗ [IPC (Inter Process Communication)](../IPC%20%28Inter%20Process%20Communication%29/IPC%20%28Inter%20Process%20Communication%29.md)
 
 
 

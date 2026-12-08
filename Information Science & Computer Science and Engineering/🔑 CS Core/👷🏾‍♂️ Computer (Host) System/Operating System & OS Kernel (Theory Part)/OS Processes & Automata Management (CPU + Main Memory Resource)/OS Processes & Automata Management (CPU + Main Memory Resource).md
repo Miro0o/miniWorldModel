@@ -8,12 +8,20 @@
 ### Related Topics
 ↗ [C&CPP /OS Level Programming /Process Management](../../../../Software%20Engineering/👇%20System%20Software%20Engineering/OS%20Level%20Programming%20in%20Different%20Languages/OS%20Level%20Programming%20with%20C%20&%20CPP/Process%20Management/Process%20Management.md)
 
+↗ [Process Models & Management](../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20Development/Process%20Models%20&%20Management/Process%20Models%20&%20Management.md)
+
 ↗ [Instruction Execution](../../../👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🧞‍♂️%20Programming%20Language%20Processing%20&%20Program%20Execution/🤡%20Program%20Execution%20%28Runtime%29/Instruction%20Execution/Instruction%20Execution.md)
 
 ↗ [Distributed Process Management](../../../../🧠%20Computing%20Methodologies/Distributed%20Computing%20&%20Systems/☯️%20Distributed%20Systems%20Design/Distributed%20Process%20Management/Distributed%20Process%20Management.md)
 ↗ [Operating System Kernel (Kernel Mode)](../😴%20Operating%20System%20Components%20&%20Runtime%20Libraries/Operating%20System%20Kernel%20%28Kernel%20Mode%29.md)
 
 ↗ [Programming Language Processing & Program Execution](../../../👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🧞‍♂️%20Programming%20Language%20Processing%20&%20Program%20Execution/Programming%20Language%20Processing%20&%20Program%20Execution.md)
+
+↗ [Process Management Basics](../../../🥷🏼%20Operating%20Systems%20&%20Kernels%20%28Engineering%20Part%29/Linux%20%28Derived%20From%20UNIX%20Family%29/Linux%20Free%20Software%20&%20OSS%20%28Open%20Source%20Software%29/🪆%20Process%20Management/Process%20Management%20Basics.md)
+↗ [Task Management & Scheduling (Process & Threads)](../../../🥷🏼%20Operating%20Systems%20&%20Kernels%20%28Engineering%20Part%29/Linux%20%28Derived%20From%20UNIX%20Family%29/🔩%20Linux%20Kernel/⭕️%20Task%20Management%20&%20Scheduling%20%28Process%20&%20Threads%29/Task%20Management%20&%20Scheduling%20%28Process%20&%20Threads%29.md)
+↗ [UNIX Process Management](../../../🥷🏼%20Operating%20Systems%20&%20Kernels%20%28Engineering%20Part%29/UNIX%20Family/📌%20UNIX%20Kernel/UNIX%20Process%20Management/UNIX%20Process%20Management.md)
+↗ [macOS Process Management](../../../🥷🏼%20Operating%20Systems%20&%20Kernels%20%28Engineering%20Part%29/Apple%20Operating%20Systems/macOS%20%28Derived%20From%20UNIX%20Family%29/📌%20macOS%20Kernel%20%28xnu%29%20&%20Darwin/macOS%20Process%20Management/macOS%20Process%20Management.md)
+↗ [Windows Process Management & Resources Scheduling](../../../🥷🏼%20Operating%20Systems%20&%20Kernels%20%28Engineering%20Part%29/Microsoft%20Operating%20Systems/Windows/📌%20Windows%20NT%20%28New%20Technology%29%20Kernel/Windows%20Process%20Management%20&%20Resources%20Scheduling/Windows%20Process%20Management%20&%20Resources%20Scheduling.md)
 
 
 ### Other Resources

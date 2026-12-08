@@ -10,7 +10,7 @@
 
 ↗ [Graph Theory](../../../../🧮%20Mathematics/Combinatorics%20%28Combinatorial%20Mathematics%29/🫆%20Graph%20Theory/Graph%20Theory.md)
 
-↗ [GDBMS (Graph)](../../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/GDBMS%20%28Graph%29/GDBMS%20%28Graph%29.md)
+↗ [GDBMS (Graph)](../../../../🔑%20CS%20Core/🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/DBMS%20%28DataBase%20Management%20System%29%20Implementations/DBMS%20Projects/GDBMS%20%28Graph%29/GDBMS%20%28Graph%29.md)
 ↗ [Graph Analysis Platforms](Graph%20Analysis/🚣🏻‍♂️%20Graph%20Analysis%20Platforms/Graph%20Analysis%20Platforms.md)
 ↗ [Graph Computing Engines](Graph%20Analysis/🔥%20Graph%20Computing%20Engines/Graph%20Computing%20Engines.md)
 
