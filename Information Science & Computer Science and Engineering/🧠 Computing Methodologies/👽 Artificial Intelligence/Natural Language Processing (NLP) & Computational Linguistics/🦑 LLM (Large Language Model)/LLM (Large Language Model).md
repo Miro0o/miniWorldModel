@@ -38,7 +38,53 @@ LLM & Academics 🧑‍🎓
 
 
 ### Learning Resource
-#### Texts & Docs
+#### Texts & Docs & Blogs & Communities
+👍 https://huggingface.co/docs
+- Hub & Client Libraries
+    - [Hub](https://huggingface.co/docs/hub): Host Git-based models, datasets, and Spaces on the HF Hub
+    - [Hub Python Library](https://huggingface.co/docs/huggingface_hub): Python client to interact with the Hugging Face Hub
+    - [CLI](https://huggingface.co/docs/cli): Tools for agents and humans to interact with all the Hugging Face services
+    - [Huggingface.js](https://huggingface.co/docs/huggingface.js): JavaScript libraries for Hugging Face with built-in TS types
+    - [Tasks](https://huggingface.co/tasks): Explore demos, models, and datasets for any ML tasks
+    - [Dataset viewer](https://huggingface.co/docs/dataset-viewer): API for metadata, stats, and content of HF Hub datasets
+- Deployment & Inference
+    - [Inference Providers](https://huggingface.co/docs/inference-providers): Call 200k+ models hosted by our 10+ Inference partners
+    - [Inference Endpoints (dedicated)](https://huggingface.co/docs/inference-endpoints): Deploy models on dedicated & fully managed infrastructure on HF
+    - [Deploying on AWS](https://huggingface.co/docs/sagemaker): Train/deploy models from Hugging Face to AWS with DLCs
+    - [Text Embeddings Inference](https://huggingface.co/docs/text-embeddings-inference): Serve embeddings models with TEI optimized toolkit
+    - [Microsoft Azure](https://huggingface.co/docs/microsoft-azure): Deploy Hugging Face models on Microsoft Azure
+    - [Google Cloud](https://huggingface.co/docs/google-cloud): Train and Deploy Hugging Face models on Google Cloud
+- Core ML Libraries
+    - [Transformers](https://huggingface.co/docs/transformers): State-of-the-art AI models for PyTorch
+    - [Diffusers](https://huggingface.co/docs/diffusers): State-of-the-art Diffusion models in PyTorch
+    - [Datasets](https://huggingface.co/docs/datasets): Access & share datasets for any ML tasks
+    - [Transformers.js](https://huggingface.co/docs/transformers.js): State-of-the-art ML running directly in your browser
+    - [Tokenizers](https://huggingface.co/docs/tokenizers): Fast tokenizers optimized for research & production
+    - [timm](https://huggingface.co/docs/timm): State-of-the-art vision models: layers, optimizers, and utilities
+    - [Sentence Transformers](https://sbert.net/): Embeddings, Retrieval, and Reranking
+    - [Kernels](https://huggingface.co/docs/kernels): Load and run compute kernels from the Hugging Face Hub
+- Training & Optimization
+    - [PEFT](https://huggingface.co/docs/peft): Parameter-efficient finetuning for large language models
+    - [Accelerate](https://huggingface.co/docs/accelerate): Train PyTorch models with multi-GPU, TPU, mixed precision
+    - [Optimum](https://huggingface.co/docs/optimum): Optimize HF Transformers for faster training/inference
+    - [AWS Trainium & Inferentia](https://huggingface.co/docs/optimum-neuron): Train/deploy Transformers/Diffusers on AWS
+    - [Google TPUs](https://huggingface.co/docs/optimum-tpu): Train and Deploy models on Google TPUs via Optimum.
+    - [TRL](https://huggingface.co/docs/trl): Train transformers LMs with reinforcement learning
+    - [OpenEnv](https://huggingface.co/docs/openenv): Create and deploy agentic RL execution environments
+    - [Safetensors](https://huggingface.co/docs/safetensors): Safe way to store/distribute neural network weights
+    - [Bitsandbytes](https://huggingface.co/docs/bitsandbytes): Optimize and quantize models with bitsandbytes
+    - [Lighteval](https://huggingface.co/docs/lighteval): All-in-one toolkit to evaluate LLMs across multiple backends
+- Collaboration & Extras
+    - [Gradio](https://www.gradio.app/docs/): Build ML demos and web apps with a few lines of Python
+    - [Trackio](https://huggingface.co/docs/trackio): A lightweight, local-first, and free experiment tracking Python library
+    - [smolagents](https://huggingface.co/docs/smolagents): Smol library to build great agents in Python
+    - [LeRobot](https://huggingface.co/docs/lerobot): Making AI for Robotics more accessible with end-to-end learning
+    - [Reachy Mini](https://huggingface.co/docs/reachy_mini): Open-source expressive robot SDK for hackers and AI builders
+    - [Chat UI](https://huggingface.co/docs/chat-ui): Open source chat frontend powering HuggingChat
+    - [Leaderboards](https://huggingface.co/docs/leaderboards): Create custom Leaderboards on Hugging Face
+    - [Xet](https://huggingface.co/docs/xet): Xet Protocol Specification
+
+---
 📖 大规模语言模型：从理论到实践
 https://intro-llm.github.io
 大语言模型（Large Language Models，LLM）是一种由包含数百亿以上权重的深度神经网络构建的语言模型，使用自监督学习方法通过大量无标记文本进行训练。自2018年以来，包含Google、OpenAI、Meta、百度、华为等公司和研究机构都纷纷发布了包括BERT， GPT等在内多种模型，并在几乎所有自然语言处理任务中都表现出色。2021年开始大模型呈现爆发式的增长，特别是2022年11月ChatGPT发布后，更是引起了全世界的广泛关注。用户可以使用自然语言与系统交互，从而实现包括问答、分类、摘要、翻译、聊天等从理解到生成的各种任务。大型语言模型展现出了强大的对世界知识掌握和对语言的理解。本书将介绍大语言模型的基础理论包括语言模型、分布式模型训练以及强化学习，并以Deepspeed-Chat框架为例介绍实现大语言模型和类ChatGPT系统的实践。
@@ -82,31 +128,22 @@ Large Language Models(LLM) have taken the ~~NLP community~~ ~~AI community~~ 
 - [Open Pretrained Transformers](https://www.youtube.com/watch?v=p9IxoSkvZ-M&t=4s)
 - [Scaling, emergence, and reasoning in large language models](https://docs.google.com/presentation/d/1EUV7W7X_w0BDrscDhPg7lMGzJCkeaPkGCJ3bN8dluXc/edit?pli=1&resourcekey=0-7Nz5A7y8JozyVrnDtcEKJA#slide=id.g16197112905_0_0)
 
-**Miscellaneous**
-> 🔗 https://github.com/Hannibal046/Awesome-LLM/tree/main?tab=readme-ov-file#miscellaneous
-
-- [Arize-Phoenix](https://phoenix.arize.com/) - Open-source tool for ML observability that runs in your notebook environment. Monitor and fine tune LLM, CV and Tabular Models.
-- [Emergent Mind](https://www.emergentmind.com/) - The latest AI news, curated & explained by GPT-4.
-- [ShareGPT](https://sharegpt.com/) - Share your wildest ChatGPT conversations with one click.
-- [Major LLMs + Data Availability](https://docs.google.com/spreadsheets/d/1bmpDdLZxvTCleLGVPgzoMTQ0iDP2-7v7QziPrzPdHyM/edit#gid=0)
-- [500+ Best AI Tools](https://vaulted-polonium-23c.notion.site/500-Best-AI-Tools-e954b36bf688404ababf74a13f98d126)
-- [Cohere Summarize Beta](https://txt.cohere.ai/summarize-beta/) - Introducing Cohere Summarize Beta: A New Endpoint for Text Summarization
-- [chatgpt-wrapper](https://github.com/mmabrouk/chatgpt-wrapper) - ChatGPT Wrapper is an open-source unofficial Python API and CLI that lets you interact with ChatGPT.
-- [Open-evals](https://github.com/open-evals/evals) - A framework extend openai's [Evals](https://github.com/openai/evals) for different language model.
-- [Cursor](https://www.cursor.so/) - Write, edit, and chat about your code with a powerful AI.
-- [AutoGPT](https://github.com/Significant-Gravitas/Auto-GPT) - an experimental open-source application showcasing the capabilities of the GPT-4 language model.
-- [OpenAGI](https://github.com/agiresearch/OpenAGI) - When LLM Meets Domain Experts.
-- [EasyEdit](https://github.com/zjunlp/EasyEdit) - An easy-to-use framework to edit large language models.
-- [chatgpt-shroud](https://github.com/guyShilo/chatgpt-shroud) - A Chrome extension for OpenAI's ChatGPT, enhancing user privacy by enabling easy hiding and unhiding of chat history. Ideal for privacy during screen shares.
-
----
-https://github.com/Shubhamsaboo/awesome-llm-apps
-A curated collection of **Awesome LLM apps built with RAG, AI Agents, Multi-agent Teams, MCP, Voice Agents, and more.** This repository features LLM apps that use models from OpenAI, Anthropic, Google, and open-source models like DeepSeek, Qwen or Llama that you can run locally on your computer.
-
 ---
 🤔 https://transformer-circuits.pub/2025/attribution-graphs/biology.html
 **On the Biology of a Large Language Model | Anthropic**
 We investigate the internal mechanisms used by Claude 3.5 Haiku — Anthropic's lightweight production model — in a variety of contexts, using our circuit tracing methodology.
+
+---
+https://www.alignmentforum.org/
+
+https://faichou.com/posts/a-transformer-walkthrough/
+From Embedding to Attention: A Transformer Walkthrough
+February 11, 2026 / 28 min read
+
+https://faichou.com/posts/llm-cache/
+LLM 缓存机制：从计费到原理
+February 5, 2026 / 15 min read
+
 #### Tutorials & Books & Courses ⭐
 https://csdiy.wiki/%E6%B7%B1%E5%BA%A6%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/roadmap/
 近几年大语言模型成为大热的方向，也和笔者博士期间的课题非常相关。这篇路线图旨在分享笔者在熟悉和深入深度生成模型这一领域过程中学习和参考的各类课程资料，方便相关领域的从业者或者对生成模型的底层原理感兴趣的朋友共同学习。由于笔者科研之余时间有限，很多课程的实验并未完成，等后续有时间完成之后会在该目录下一一添加。
@@ -252,16 +289,6 @@ Hamel Husain
 Jason Liu
 
 Dave Ebbelaar
-#### Blogs & Communities
-https://www.alignmentforum.org/
-
-https://faichou.com/posts/a-transformer-walkthrough/
-From Embedding to Attention: A Transformer Walkthrough
-February 11, 2026 / 28 min read
-
-https://faichou.com/posts/llm-cache/
-LLM 缓存机制：从计费到原理
-February 5, 2026 / 15 min read
 
 
 ### Papers & Researches
@@ -344,6 +371,28 @@ I follow the 35 year journey that led to the explosion of Large Language Models.
 
 https://www.anthropic.com/research/estimating-productivity-gains
 Estimating AI productivity gains from Claude conversations
+
+
+**Miscellaneous**
+> 🔗 https://github.com/Hannibal046/Awesome-LLM/tree/main?tab=readme-ov-file#miscellaneous
+
+- [Arize-Phoenix](https://phoenix.arize.com/) - Open-source tool for ML observability that runs in your notebook environment. Monitor and fine tune LLM, CV and Tabular Models.
+- [Emergent Mind](https://www.emergentmind.com/) - The latest AI news, curated & explained by GPT-4.
+- [ShareGPT](https://sharegpt.com/) - Share your wildest ChatGPT conversations with one click.
+- [Major LLMs + Data Availability](https://docs.google.com/spreadsheets/d/1bmpDdLZxvTCleLGVPgzoMTQ0iDP2-7v7QziPrzPdHyM/edit#gid=0)
+- [500+ Best AI Tools](https://vaulted-polonium-23c.notion.site/500-Best-AI-Tools-e954b36bf688404ababf74a13f98d126)
+- [Cohere Summarize Beta](https://txt.cohere.ai/summarize-beta/) - Introducing Cohere Summarize Beta: A New Endpoint for Text Summarization
+- [chatgpt-wrapper](https://github.com/mmabrouk/chatgpt-wrapper) - ChatGPT Wrapper is an open-source unofficial Python API and CLI that lets you interact with ChatGPT.
+- [Open-evals](https://github.com/open-evals/evals) - A framework extend openai's [Evals](https://github.com/openai/evals) for different language model.
+- [Cursor](https://www.cursor.so/) - Write, edit, and chat about your code with a powerful AI.
+- [AutoGPT](https://github.com/Significant-Gravitas/Auto-GPT) - an experimental open-source application showcasing the capabilities of the GPT-4 language model.
+- [OpenAGI](https://github.com/agiresearch/OpenAGI) - When LLM Meets Domain Experts.
+- [EasyEdit](https://github.com/zjunlp/EasyEdit) - An easy-to-use framework to edit large language models.
+- [chatgpt-shroud](https://github.com/guyShilo/chatgpt-shroud) - A Chrome extension for OpenAI's ChatGPT, enhancing user privacy by enabling easy hiding and unhiding of chat history. Ideal for privacy during screen shares.
+
+---
+https://github.com/Shubhamsaboo/awesome-llm-apps
+A curated collection of **Awesome LLM apps built with RAG, AI Agents, Multi-agent Teams, MCP, Voice Agents, and more.** This repository features LLM apps that use models from OpenAI, Anthropic, Google, and open-source models like DeepSeek, Qwen or Llama that you can run locally on your computer.
 
 
 

@@ -26,6 +26,8 @@
 
 ↗ [JDBC (Java DataBase Connectivity)](../../../../👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🛠️%20Programming%20Tool%20Chain/🚠%20Application%20Runtimes%20&%20SDKs/Java%20Runtimes%20(JRE%20&%20JDKs%20Tools)/📌%20JAVA%20Libraries/Java%20Web%20Backend/JDBC%20(Java%20DataBase%20Connectivity).md)
 
+↗ [AI&DB](../../../../../Academics%20🎓%20(In%20CS)/🗒️%20My%20Academic%20Projects%20Workspace/AI&DB/AI&DB.md)
+
 
 ### Learning Resources
 https://web.stanford.edu/class/cs345d-01/rl/db-arch.pdf#
