@@ -1,0 +1,92 @@
+# Isabelle & Isar Language
+
+[TOC]
+
+
+
+## Res
+🏠 https://isabelle.in.tum.de/index.html
+📂 https://isabelle.in.tum.de/documentation.html
+Isabelle Tutorials
+- [**prog-prove**: Programming and Proving in Isabelle/HOL](https://isabelle.in.tum.de/dist/Isabelle2026/doc/prog-prove.pdf)
+- [**locales**: Tutorial on Locales](https://isabelle.in.tum.de/dist/Isabelle2026/doc/locales.pdf)
+- [**classes**: Tutorial on Type Classes](https://isabelle.in.tum.de/dist/Isabelle2026/doc/classes.pdf)
+- [**datatypes**: Tutorial on (Co)datatype Definitions](https://isabelle.in.tum.de/dist/Isabelle2026/doc/datatypes.pdf)
+- [**functions**: Tutorial on Function Definitions](https://isabelle.in.tum.de/dist/Isabelle2026/doc/functions.pdf)
+- [**corec**: Tutorial on Nonprimitively Corecursive Definitions](https://isabelle.in.tum.de/dist/Isabelle2026/doc/corec.pdf)
+- [**codegen**: Tutorial on Code Generation](https://isabelle.in.tum.de/dist/Isabelle2026/doc/codegen.pdf)
+- [**nitpick**: User's Guide to Nitpick](https://isabelle.in.tum.de/dist/Isabelle2026/doc/nitpick.pdf)
+- [**sledgehammer**: User's Guide to Sledgehammer](https://isabelle.in.tum.de/dist/Isabelle2026/doc/sledgehammer.pdf) 🤔
+- [**eisbach**: The Eisbach User Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/eisbach.pdf)
+- [**sugar**: LaTeX Sugar for Isabelle documents](https://isabelle.in.tum.de/dist/Isabelle2026/doc/sugar.pdf)
+Isabelle Reference Manuals
+- [**main**: What's in Main](https://isabelle.in.tum.de/dist/Isabelle2026/doc/main.pdf)
+- [**isar-ref**: The Isabelle/Isar Reference Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/isar-ref.pdf)
+- [**implementation**: The Isabelle/Isar Implementation Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/implementation.pdf)
+- [**system**: The Isabelle System Manual](https://isabelle.in.tum.de/dist/Isabelle2026/doc/system.pdf)
+- [**jedit**: Isabelle/jEdit](https://isabelle.in.tum.de/dist/Isabelle2026/doc/jedit.pdf)
+Demo Documents
+- [**demo_easychair**: Demo for Easychair LaTeX style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_easychair.pdf)
+- [**demo_eptcs**: Demo for EPTCS LaTeX style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_eptcs.pdf)
+- [**demo_foiltex**: Demo for FoilTeX: slides in LaTeX](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_foiltex.pdf)
+- [**demo_lipics**: Demo for Dagstuhl LIPIcs style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_lipics.pdf)
+- [**demo_llncs**: Demo for Springer LaTeX LNCS style](https://isabelle.in.tum.de/dist/Isabelle2026/doc/demo_llncs.pdf)
+Old Isabelle Manuals
+- [**tutorial**: Tutorial on Isabelle/HOL](https://isabelle.in.tum.de/dist/Isabelle2026/doc/tutorial.pdf)
+- [**intro**: Old Introduction to Isabelle](https://isabelle.in.tum.de/dist/Isabelle2026/doc/intro.pdf)
+- [**logics**: Isabelle's Logics: HOL and misc logics](https://isabelle.in.tum.de/dist/Isabelle2026/doc/logics.pdf)
+- [**logics-ZF**: Isabelle's Logics: FOL and ZF](https://isabelle.in.tum.de/dist/Isabelle2026/doc/logics-ZF.pdf)
+
+
+### Related Topics
+↗ [Higher-Order Languages & Logics (HOL)](../../../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20(Foundations%20of%20Mathematics)/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🎩%20Higher-Order%20Languages%20&%20Logics%20(HOL)/Higher-Order%20Languages%20&%20Logics%20(HOL).md)
+
+↗ [Standard ML (SML)](../../../../../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/GPL%20(General%20Purpose%20Languages)/📌%20Functional%20Programming%20Languages/Standard%20ML%20(SML)/Standard%20ML%20(SML).md)
+
+
+### Other Resources
+
+
+
+## Intro
+> 🔗 https://isabelle.in.tum.de/index.html
+
+Isabelle is a generic proof assistant. It allows mathematical formulas to be expressed in a formal language and provides tools for proving those formulas in a logical calculus. Isabelle was originally developed at the [University of Cambridge](https://www.cl.cam.ac.uk/research/hvg/Isabelle/Cambridge) and [Technische Universität München](https://www21.in.tum.de/), but now includes numerous contributions from institutions and individuals worldwide. See the [Isabelle overview](https://isabelle.in.tum.de/overview.html) for a brief introduction.
+
+> 🔗 https://en.wikipedia.org/wiki/Isabelle_(proof_assistant)
+
+The Isabelle[a] automated theorem prover is a higher-order logic (HOL) theorem prover, written in Standard ML and Scala. As a Logic for Computable Functions (LCF) style theorem prover, it is based on a small logical core (kernel) to increase the trustworthiness of proofs without requiring, yet supporting, explicit proof objects.
+
+Isabelle is available inside a flexible system framework allowing for logically safe extensions, which comprise both theories and implementations for code-generating, documenting, and specific support for a variety of formal methods. It can be seen as an integrated development environment (IDE) for formal methods. In recent years, a substantial number of theories and system extensions have been collected in the Isabelle Archive of Formal Proofs (Isabelle AFP).[2]
+
+Isabelle was named by Lawrence Paulson after Gérard Huet's daughter.[3]
+
+The Isabelle theorem prover is free software, released under the revised BSD license.
+
+
+**Features**
+Isabelle is generic: it provides a meta-logic (a weak type theory), which is used to encode object logics like first-order logic (FOL), higher-order logic (HOL) or Zermelo–Fraenkel set theory (ZFC). The most widely used object logic is Isabelle/HOL, although significant set theory developments were completed in Isabelle/ZF. Isabelle's main proof method is a higher-order version of resolution, based on higher-order unification.
+
+Though interactive, Isabelle features efficient automatic reasoning tools, such as a term rewriting engine and a tableaux prover, various decision procedures, and, through the Sledgehammer proof-automation interface, external satisfiability modulo theories (SMT) solvers (including CVC4) and resolution-based automated theorem provers (ATPs), including E, SPASS, and Vampire (the Metis[b] proof method reconstructs resolution proofs generated by these ATPs).[4] It also features two model finders (counterexample generators): Nitpick[5] and Nunchaku.[6]
+
+Isabelle features locales which are modules that structure large proofs. A locale fixes types, constants, and assumptions within a specified scope[5] so that they do not have to be repeated for every lemma.
+
+Isar ("intelligible semi-automated reasoning") is Isabelle's formal proof language. It is inspired by the Mizar system.[5]
+
+
+### Example Proof
+> 🔗 https://en.wikipedia.org/wiki/Isabelle_(proof_assistant)#Example_proof
+
+
+### Applications
+> 🔗 https://en.wikipedia.org/wiki/Isabelle_(proof_assistant)#Applications
+
+Isabelle has been used to aid [formal methods](https://en.wikipedia.org/wiki/Formal_methods "Formal methods") for the specification, development and [verification](https://en.wikipedia.org/wiki/Formal_verification "Formal verification") of software and hardware systems.
+
+Isabelle has been used to formalize numerous theorems from [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics") and [computer science](https://en.wikipedia.org/wiki/Computer_science "Computer science"), like [Gödel's completeness theorem](https://en.wikipedia.org/wiki/G%C3%B6del%27s_completeness_theorem "Gödel's completeness theorem"), Gödel's theorem about the consistency of the [axiom of choice](https://en.wikipedia.org/wiki/Axiom_of_choice "Axiom of choice"), the [prime number theorem](https://en.wikipedia.org/wiki/Prime_number_theorem "Prime number theorem"), correctness of [security protocols](https://en.wikipedia.org/wiki/Security_protocol "Security protocol"), and properties of [programming language semantics](https://en.wikipedia.org/wiki/Formal_semantics_of_programming_languages "Formal semantics of programming languages"). Many of the formal proofs are, as mentioned, maintained in the Archive of Formal Proofs, which contains (as of 2019) at least 500 articles with over 2 million lines of proof in total.
+- In 2009, the L4.verified project at [NICTA](https://en.wikipedia.org/wiki/NICTA "NICTA") produced the first formal proof of functional correctness of a general-purpose operating system kernel: the seL4 (secure embedded [L4](https://en.wikipedia.org/wiki/L4_microkernel_family "L4 microkernel family")) [microkernel](https://en.wikipedia.org/wiki/Microkernel "Microkernel"). The proof is constructed and checked in Isabelle/HOL and comprises over 200,000 lines of proof script to verify 7,500 lines of C. The verification covers code, design, and implementation, and the main theorem states that the C code correctly implements the formal specification of the kernel. The proof uncovered 144 bugs in an early version of the C code of the seL4 kernel, and about 150 issues in each of design and specification.
+- The definition of the programming language [Lightweight Java](https://en.wikipedia.org/wiki/Lightweight_Java "Lightweight Java") was proven [type-sound](https://en.wikipedia.org/wiki/Type_soundness "Type soundness") in Isabelle.
+
+
+
+## Ref

@@ -333,11 +333,11 @@ Information Theory ^hHO0EOjY
 ## Element Links
 beoV83HH: [[../Web/web_and_Internet_arch.excalidraw]]
 
-NPaW7lPF: [[../../../Information Science & Computer Science and Engineering/🗺 CS Overview/Computation as Programs - Computer Program Semantics & Models]]
+NPaW7lPF: [[../../../Science & Engineering/Natural Science & Engineering and Technology/Applied Science/🖥️ Information Science & Computer Science and Engineering/🗺 CS Overview/Computation as Programs - Computer Program Semantics & Models]]
 
 zO6sFaOt: [[../Computer Microarchitectures (Computer Organization) & von Neumann Model/Computer Microarchitectures (Computer Organization) & von Neumann Model]]
 
-jen5JEwS: [[../../../Information Science & Computer Science and Engineering/🧮 Mathematics/Mathematics]]
+jen5JEwS: [[../../../Science & Engineering/🧮 Mathematics & Formal Science/Mathematics & Formal Science]]
 
 FbM2Rwli: [[../../../Information Science & Computer Science and Engineering/🧮 Mathematics/🤼♀️ Mathematical Logic (Foundations of Mathematics)/Proof Theory/Computational Trilogy & Curry–Howard(–Lambek) Correspondence]]
 
