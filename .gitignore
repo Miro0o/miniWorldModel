@@ -1,6 +1,7 @@
 *.DS_Store
 *.git
 *.gitattributes
+!/.gitattributes
 *.gitignore
 *.obsidian
 *.obsidian.vimrc
@@ -12,7 +13,6 @@ Assets/*
 !Assets/Cheat_Sheets
 !Assets/Codes_Samples
 !Assets/Illustrations
-# Assets/Illustrations/US/NMAH-ET2014-41022.jpg
 /Science & Engineering/Natural Science & Engineering and Technology/Applied Science/🖥️ Information Science & Computer Science and Engineering/🗺 CS Overview/🤲🏼 Opportunities & Career Development/
 
 # Local audit reports, test fixtures, and release bundles
