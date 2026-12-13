@@ -116,6 +116,43 @@ function changes(source, base, head) {
   return result;
 }
 
+function renamedPaths(operations, config) {
+  return new Map(operations.filter(op => op.status === 'R')
+    .map(op => [sanitizeTarget(op.old, config), sanitizeTarget(op.next, config)]));
+}
+
+function recoverMovedNotes(operations, { source, base, head, config, sourceIndex, incomingPaths }) {
+  const deleted = operations.filter(op => op.status === 'D' && /\.(md|markdown)$/i.test(op.old));
+  if (!deleted.length) return operations;
+  const added = new Map(operations.filter(op => op.status === 'A').map(op => [sanitizeTarget(op.next, config), op]));
+  if (!added.size) return operations;
+  const incomingIndex = new VaultIndex(incomingPaths.map(file => sanitizeTarget(file, config)));
+  const relocations = renamedPaths(operations, config);
+  const directoryPair = (old, next) => path.posix.dirname(old) + '\0' + path.posix.dirname(next);
+  const directoryMoves = new Set(Array.from(relocations, ([old, next]) => directoryPair(old, next)));
+  const paired = new Set();
+  for (const deletion of deleted) {
+    const old = sanitizeTarget(deletion.old, config);
+    const candidates = incomingIndex.byName(old);
+    if (candidates.length !== 1 || sourceIndex.byName(old).length !== 1) continue;
+    const [next] = candidates;
+    const addition = added.get(next);
+    if (!addition || path.posix.basename(deletion.old) !== path.posix.basename(addition.next)) continue;
+    if (!directoryMoves.has(directoryPair(old, next))) continue;
+
+    // A long rewritten link can dominate Git's similarity score. Confirm the
+    // move against both main snapshots before involving the Windows edits.
+    const before = converted(blob(source, base, deletion.old), next, incomingIndex, config,
+      { sourceFile: old, sourceIndex, relocations });
+    const after = converted(blob(source, head, addition.next), next, incomingIndex, config);
+    if (!same(before, after)) continue;
+    deletion.status = 'R';
+    deletion.next = addition.next;
+    paired.add(addition);
+  }
+  return operations.filter(op => !paired.has(op));
+}
+
 export async function sync({ source, target, config, stateFile = STATE, head: requestedHead, base: requestedBase, baseline: requestedBaseline }) {
   source = path.resolve(source);
   target = path.resolve(target);
@@ -142,17 +179,17 @@ export async function sync({ source, target, config, stateFile = STATE, head: re
     names.set(normalized, file);
   }
   const existingPaths = paths(target, 'HEAD');
-  const operations = changes(source, base, head).filter(change => (change.next ?? change.old) !== stateFile);
+  const sourceIndex = new VaultIndex(paths(source, base).map(file => sanitizeTarget(file, config)));
+  const pending = changes(source, base, head).filter(change => (change.next ?? change.old) !== stateFile);
+  const operations = recoverMovedNotes(pending, { source, base, head, config, sourceIndex, incomingPaths });
   const finalPaths = new Set(existingPaths);
   for (const op of operations) {
     if (op.old) finalPaths.delete(sanitizeTarget(op.old, config));
     if (op.next) finalPaths.add(sanitizeTarget(op.next, config));
   }
   const index = new VaultIndex(finalPaths);
-  const sourceIndex = new VaultIndex(paths(source, base).map(file => sanitizeTarget(file, config)));
   const windowsIndex = new VaultIndex(existingPaths);
-  const relocations = new Map(operations.filter(op => op.status === 'R')
-    .map(op => [sanitizeTarget(op.old, config), sanitizeTarget(op.next, config)]));
+  const relocations = renamedPaths(operations, config);
   const plans = [];
   const errors = [];
   const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'vault-three-way-'));
