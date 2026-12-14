@@ -157,6 +157,44 @@ test('main rename retains manual Windows edits', async t => {
   assert.ok((await fs.readFile(path.join(f.target, 'Renamed.md'), 'utf8')).includes('manual second'));
 });
 
+test('a directory move with a rewritten long link preserves the Windows heading and backlinks', async t => {
+  const oldAsset = 'a'.repeat(160) + '.png';
+  const newAsset = 'b'.repeat(160) + '.png';
+  const note = '# Topic\n\n[diagram](../' + oldAsset + ')\n';
+  const f = await fixture(t, {
+    'Old/Topic.md': note, 'Old/Sibling.md': '# Sibling\n', [oldAsset]: 'image content'
+  });
+  await write(f.target, 'Old/Topic.md', note.replace('# Topic', '# Windows heading'));
+  await write(f.target, 'Manual.md', '[topic](Old/Topic.md)\n');
+  commit(f.target, 'Windows heading and backlink');
+  run(f.source, ['mv', 'Old', 'New']);
+  run(f.source, ['mv', oldAsset, newAsset]);
+  await write(f.source, 'New/Topic.md', note.replace(oldAsset, newAsset));
+  const head = commit(f.source, 'move folder and rewrite the link');
+  const diff = run(f.source, ['diff', '--name-status', '--find-renames', f.initialMain, head]);
+  assert.match(diff, /^D\tOld\/Topic\.md$/m);
+  assert.match(diff, /^A\tNew\/Topic\.md$/m);
+
+  await sync(f);
+  assert.equal(await fs.readFile(path.join(f.target, 'New/Topic.md'), 'utf8'),
+    '# Windows heading\n\n[diagram](../' + newAsset + ')\n');
+  await assert.rejects(fs.access(path.join(f.target, 'Old/Topic.md')), { code: 'ENOENT' });
+  assert.equal(await fs.readFile(path.join(f.target, 'Manual.md'), 'utf8'), '[topic](New/Topic.md)\n');
+  assert.equal(JSON.parse(await fs.readFile(path.join(f.target, STATE))).last_synced_main, head);
+});
+
+test('a sibling move cannot pair a deleted note with an unrelated new note of the same name', async t => {
+  const f = await fixture(t, { 'Old/Topic.md': 'old topic\n', 'Old/Sibling.md': '# Sibling\n' });
+  await write(f.target, 'Old/Topic.md', 'Windows edit\n');
+  commit(f.target, 'Windows edit');
+  run(f.source, ['mv', 'Old', 'New']);
+  await write(f.source, 'New/Topic.md', 'entirely different topic\n');
+  commit(f.source, 'move sibling and replace topic');
+  await assert.rejects(sync(f), /modify\/delete conflict/);
+  assert.equal(run(f.target, ['status', '--porcelain']), '');
+  assert.equal(JSON.parse(await fs.readFile(path.join(f.target, STATE))).last_synced_main, f.initialMain);
+});
+
 test('add/add and binary conflicts preserve the Windows version', async t => {
   const f = await fixture(t, { 'Image.bin': Buffer.from([0, 1]) });
   await write(f.target, 'Image.bin', Buffer.from([0, 2]));
