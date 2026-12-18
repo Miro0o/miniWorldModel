@@ -10,6 +10,8 @@
 
 ↗ [Complex System Science & Systems Theory](../../../Science%20&%20Engineering/Natural%20Science%20&%20Engineering%20and%20Technology/Complex%20System%20Science%20&%20Systems%20Theory.md)
 
+↗ [Dynamical Systems Theory](../🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/Dynamical%20Systems%20Theory/Dynamical%20Systems%20Theory.md)
+
 ↗ [Operations Research (OR) & Optimization & Rational Decision-Making](../🧑‍🦯‍➡️%20Operations%20Research%20(OR)%20&%20Optimization%20&%20Rational%20Decision-Making/Operations%20Research%20(OR)%20&%20Optimization%20&%20Rational%20Decision-Making.md)
 - ↗ [Mathematical Optimization (Programming)](../🧑‍🦯‍➡️%20Operations%20Research%20(OR)%20&%20Optimization%20&%20Rational%20Decision-Making/Mathematical%20Optimization%20(Programming)/Mathematical%20Optimization%20(Programming).md)
 	- ↗ [Dynamic Optimization & Optimal Control](../🧑‍🦯‍➡️%20Operations%20Research%20(OR)%20&%20Optimization%20&%20Rational%20Decision-Making/Mathematical%20Optimization%20(Programming)/Dynamic%20Optimization%20&%20Optimal%20Control/Dynamic%20Optimization%20&%20Optimal%20Control.md)

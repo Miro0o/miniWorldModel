@@ -952,6 +952,101 @@ https://gist.github.com/notnotrobby/ceef71527b4f15869133ba7b397912e9
 > 🤖 GPT 6.0 Astra
 > https://chatgpt.com/share/6ac38f2d-5694-83ec-b7e8-300cd5d007ee
 
+```md
+Model Coordinates
+       ↓ model transform
+World Coordinates
+       ↓ view transform
+View Coordinates
+       ↓ projection
+Clip Coordinates
+       ↓ clipping + perspective divide
+NDC
+       ↓ viewport transform
+Screen Coordinates
+
+-----
+3D Model / Mesh
+    |
+    v
+Vertex Data
+    |
+    v
+Vertex Shader
+    |
+    +-- Model Transformation
+    +-- View Transformation
+    +-- Projection Transformation
+    |
+    v
+Clip Coordinates
+    |
+    v
+Clipping / Primitive Processing
+    |
+    v
+Perspective Division
+    |
+    v
+Viewport Transformation
+    |
+    v
+Rasterization
+    |
+    v
+Fragments
+    |
+    v
+Fragment Shader
+    |
+    +-- Texture Sampling
+    +-- Material Evaluation/ Lighting Calculation
+    +-- Color Computation
+    +-- Alpha Output
+    |
+    v
+Depth / Stencil Tests
+    |
+    v
+Blending / Framebuffer
+    |
+    v
+Display
+```
+
+这是概念上的典型流水线。具体 GPU API 还可能包含额外 Shader Stage，各阶段的执行和优化细节也不同。
+
+整个流程：
+```
+3D Models
+   ↓
+Coordinate Transformation
+   ↓
+Rasterization
+   ↓
+Fragment Shading
+   ↓
+Depth / Stencil / Blending
+   ↓
+Image
+```
+
+对应问题分别是：
+```
+模型是什么形状？
+        ↓
+模型在哪里？相机在哪里？
+        ↓
+哪些屏幕位置被三角形覆盖？
+        ↓
+这些位置应该是什么颜色？
+        ↓
+它最终应该真的显示出来吗？
+```
+
+课件总结：3D 游戏把对象储存为 geometry，渲染管线把 geometry 转换到 camera view，rasterization 决定三角形覆盖屏幕哪里，shader 计算位置与表面外观，最终 depth/stencil/blending 决定 framebuffer 中写入什么。
+
+----
 - 3D Games and Real-Time Rendering
     - Virtual world
     - Interactive control
@@ -1459,52 +1554,6 @@ https://gist.github.com/notnotrobby/ceef71527b4f15869133ba7b397912e9
     - Final Image
         - Result of the complete rendering pipeline
 
-
----
-整个流程：
-```
-3D Models
-   ↓
-Coordinate Transformation
-   ↓
-Rasterization
-   ↓
-Fragment Shading
-   ↓
-Depth / Stencil / Blending
-   ↓
-Image
-```
-
-对应问题分别是：
-```
-模型是什么形状？
-        ↓
-模型在哪里？相机在哪里？
-        ↓
-哪些屏幕位置被三角形覆盖？
-        ↓
-这些位置应该是什么颜色？
-        ↓
-它最终应该真的显示出来吗？
-```
-
-课件总结：3D 游戏把对象储存为 geometry，渲染管线把 geometry 转换到 camera view，rasterization 决定三角形覆盖屏幕哪里，shader 计算位置与表面外观，最终 depth/stencil/blending 决定 framebuffer 中写入什么。
-
----
-```
-Model Coordinates
-       ↓ model transform
-World Coordinates
-       ↓ view transform
-View Coordinates
-       ↓ projection
-Clip Coordinates
-       ↓ clipping + perspective divide
-NDC
-       ↓ viewport transform
-Screen Coordinates
-```
 #### Light Source & Reflection
 > 🤖 GPT 6.1 Sol
 > https://chatgpt.com/share/6ae05817-3c78-83ec-969b-329600784977

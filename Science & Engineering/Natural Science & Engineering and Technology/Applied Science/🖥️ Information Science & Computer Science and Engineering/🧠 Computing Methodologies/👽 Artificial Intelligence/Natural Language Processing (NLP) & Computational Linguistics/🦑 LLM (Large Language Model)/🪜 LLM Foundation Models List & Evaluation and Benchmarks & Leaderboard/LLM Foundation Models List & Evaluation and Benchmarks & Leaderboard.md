@@ -6,8 +6,6 @@
 
 ## Res
 ### Related Topics
-↗ [MLLM Evaluation & Benchmarks](../../🐝%20Multimodal%20AI%20&%20MLLM/MLLM%20Evaluation%20&%20Benchmarks.md)
-
 ↗ [Pre-trained NN Weights & NN Models](../../../🏗️%20AI%20(Data)%20Infrastructure%20&%20Machine%20Learning%20Systems/🛫%20Foundation%20Models%20&%20Development%20&%20SDKs/Pre-trained%20NN%20Weights%20&%20NN%20Models/Pre-trained%20NN%20Weights%20&%20NN%20Models.md)
 ↗ [Transformers](../../../🗝️%20AI%20Basics%20&%20Major%20Techniques/🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/2️⃣%20Neural%20Network%20Models%20🗿/Transformers/Transformers.md)
 
@@ -237,7 +235,7 @@ mirothinker
 
 ## A List of Evaluation & Benchmarks
 > [!links]
-> ↗ [MLLM Evaluation & Benchmarks](../../🐝%20Multimodal%20AI%20&%20MLLM/MLLM%20Evaluation%20&%20Benchmarks.md)
+> ↗ [MLLM Evaluation & Benchmarks](MLLM%20Evaluation%20&%20Benchmarks.md)
 
 
 https://agi.safe.ai/

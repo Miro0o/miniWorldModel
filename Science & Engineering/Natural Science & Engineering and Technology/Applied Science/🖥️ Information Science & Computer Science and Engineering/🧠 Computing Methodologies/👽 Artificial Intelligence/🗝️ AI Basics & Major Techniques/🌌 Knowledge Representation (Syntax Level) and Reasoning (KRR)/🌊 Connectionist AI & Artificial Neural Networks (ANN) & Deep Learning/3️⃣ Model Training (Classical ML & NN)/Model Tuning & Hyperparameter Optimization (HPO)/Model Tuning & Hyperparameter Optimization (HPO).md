@@ -25,7 +25,7 @@
 > ↗ [Reinforcement Learning (RL) & Sequential Decision Making](../../../../Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Reinforcement%20Learning%20(RL)%20&%20Sequential%20Decision%20Making/Reinforcement%20Learning%20(RL)%20&%20Sequential%20Decision%20Making.md)
 
 > [!links]
-> ↗ [Models of Computation & Abstract Machines](../../../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20(Foundations%20of%20Mathematics)/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines/Models%20of%20Computation%20&%20Abstract%20Machines.md)
+> ↗ [Models of Computation & Abstract Machines & Beyond](../../../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20(Foundations%20of%20Mathematics)/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md)
 > 
 > ![](../../../../../../../../../../../Assets/Pics/Pasted%20image%2020260318160336.png)
 > <small><a>https://www.activestate.com/blog/neural-network-showdown-tensorflow-vs-pytorch/</a></small>
@@ -124,7 +124,7 @@ Optimal Learning Rate is Architecture-dependent:
 > ↗ [Probabilistic Models (Distributions) & Stochastic Process](../../../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/🏌🏻‍♂️%20Probabilistic%20Models%20(Distributions)%20&%20Stochastic%20Process/Probabilistic%20Models%20(Distributions)%20&%20Stochastic%20Process.md)
 > ↗ [Random Walk](../../../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/🏌🏻‍♂️%20Probabilistic%20Models%20(Distributions)%20&%20Stochastic%20Process/Random%20Walk/Random%20Walk.md)
 > 
-> ↗ [Connectionist AI & Artificial Neural Networks (ANN) & Deep Learning](../../../Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning.md) "normalization - RMSNorm"
+> ↗ [Connectionist AI & Artificial Neural Networks (ANN) & Deep Learning](../../Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning.md) "normalization - RMSNorm"
 
 > [!links]
 > 🔗 maximal update parametrization (µP)

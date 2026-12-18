@@ -169,7 +169,7 @@ For a variety of applications, basic prompt engineering of a very large LLM can 
 > - ↗ [MCP (Model Context Protocol)](🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/LLM%20Agent%20Protocols/MCP%20(Model%20Context%20Protocol).md)
 > 
 > ↗ [Agentic AI Workflow Dev](../../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/Agentic%20AI%20Workflow%20Dev/Agentic%20AI%20Workflow%20Dev.md)
-> ↗ [AI Agent Assistants (General Purpose) & LLM OS](../../../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS.md)
+> ↗ [AI Agent Assistants & Personal Agents & LLM OS](../../../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20&%20Personal%20Agents%20&%20LLM%20OS/AI%20Agent%20Assistants%20&%20Personal%20Agents%20&%20LLM%20OS.md)
 
 
 

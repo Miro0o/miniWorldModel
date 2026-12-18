@@ -362,7 +362,7 @@ While none of the following models have been shown to have more power than the s
 Useful in complexity theory.
 ##### Enumerator, oracle TM, probabilistic TM, alternating TM...
 #### More Turing Complete Models
-↗ [Models of Computation & Abstract Machines](../Models%20of%20Computation%20&%20Abstract%20Machines/Models%20of%20Computation%20&%20Abstract%20Machines.md)
+↗ [Models of Computation & Abstract Machines & Beyond](../Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md)
 
 
 
@@ -462,7 +462,7 @@ In [computer science](https://en.wikipedia.org/wiki/Computer_science "Computer 
 ## Computable Functions
 > [!links]
 > ↗ [Set Mapping & Function](../../🛒%20Set%20Theory%20&%20Axiomatic%20Set%20Theory/Set%20Mapping%20&%20Function/Set%20Mapping%20&%20Function.md)
-> ↗ [Models of Computation & Abstract Machines](../Models%20of%20Computation%20&%20Abstract%20Machines/Models%20of%20Computation%20&%20Abstract%20Machines.md)
+> ↗ [Models of Computation & Abstract Machines & Beyond](../Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md)
 
 > 🔗 https://en.wikipedia.org/wiki/Computable_function
 

@@ -11,6 +11,8 @@
 
 ↗ [Vision Transformer (ViT)](../../🗝️%20AI%20Basics%20&%20Major%20Techniques/🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/2️⃣%20Neural%20Network%20Models%20🗿/Transformers/Vision%20Transformer%20(ViT).md)
 
+↗ [MLLM Evaluation & Benchmarks](../🦑%20LLM%20(Large%20Language%20Model)/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/MLLM%20Evaluation%20&%20Benchmarks.md)
+
 
 ### List of Multimodal Models
 https://deepmind.google/models/

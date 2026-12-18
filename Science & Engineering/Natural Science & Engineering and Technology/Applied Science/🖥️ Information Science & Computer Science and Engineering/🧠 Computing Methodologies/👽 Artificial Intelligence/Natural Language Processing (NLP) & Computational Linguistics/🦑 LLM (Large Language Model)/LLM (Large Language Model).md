@@ -511,7 +511,7 @@ In operation, reasoning models generate internal chains of intermediate steps, t
 
 Agentic LLM and LLM OS
 - ↗ [Agentic LLMs & LLM Agent Harness](LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
-- ↗ [AI Agent Assistants (General Purpose) & LLM OS](../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS/AI%20Agent%20Assistants%20(General%20Purpose)%20&%20LLM%20OS.md)
+- ↗ [AI Agent Assistants & Personal Agents & LLM OS](../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20&%20Personal%20Agents%20&%20LLM%20OS/AI%20Agent%20Assistants%20&%20Personal%20Agents%20&%20LLM%20OS.md)
 
 Artificial General Intelligence?
 - ↗ [AI4X, AGI (Artificial General Intelligence) & AIGC](../../❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC.md)
