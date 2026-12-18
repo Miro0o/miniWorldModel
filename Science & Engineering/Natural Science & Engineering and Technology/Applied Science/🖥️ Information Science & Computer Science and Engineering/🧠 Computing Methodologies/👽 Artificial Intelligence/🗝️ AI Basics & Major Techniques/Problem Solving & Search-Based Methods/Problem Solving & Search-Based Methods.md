@@ -16,7 +16,8 @@
 
 ↗ [Numerical Search](../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/🦜%20Programming%20Implementation%20of%20Math%20Problems/Programming%20for%20Numerical%20Methods/Numerical%20Search.md)
 
-↗ [Operations Research (OR) & Optimization & Rational Decision-Making](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making.md)
+↗ [Uncertain Knowledge & Probabilistic Reasoning (Decision Making)](../🌌%20Knowledge%20Representation%20%28Syntax%20Level%29%20and%20Reasoning%20%28KRR%29/Uncertain%20Knowledge%20&%20Probabilistic%20Reasoning%20%28Decision%20Making%29.md)
+↗ [Operations Research (OR) & Optimization & Rational Decision-Making](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making.md) 🤔
 - ↗ [Combinatorics (Combinatorial Mathematics)](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/Combinatorics%20%28Combinatorial%20Mathematics%29/Combinatorics%20%28Combinatorial%20Mathematics%29.md)
 - ↗ [Mathematical Optimization (Programming)](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/Mathematical%20Optimization%20%28Programming%29/Mathematical%20Optimization%20%28Programming%29.md)
 	- ↗ [Heuristics & Metaheuristics](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/Mathematical%20Optimization%20%28Programming%29/🦋%20Optimization%20Algorithms%20&%20Computation/💡%20Heuristics%20&%20Metaheuristics/Heuristics%20&%20Metaheuristics.md)
@@ -47,6 +48,8 @@ Search problems and search state space:
 	- state space refuses to collapse.
 - state space unknown (learning-based methods)
 	- 
+
+problem solving, decision making, and planning?
 
 tbd.
 
@@ -97,6 +100,9 @@ If you want an even cleaner academic phrasing
 > ↗ [Mathematical Optimization (Programming)](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/Mathematical%20Optimization%20%28Programming%29/Mathematical%20Optimization%20%28Programming%29.md)
 > ↗ [Heuristics & Metaheuristics](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/Mathematical%20Optimization%20%28Programming%29/🦋%20Optimization%20Algorithms%20&%20Computation/💡%20Heuristics%20&%20Metaheuristics/Heuristics%20&%20Metaheuristics.md)
 
+admissible
+consistent (monotonic)
+
 
 
 ## 🎯 Search under Fully Known Environments
@@ -106,7 +112,7 @@ If you want an even cleaner academic phrasing
 
 Imagine an agent enjoying a touring vacation in Romania. The agent wants to take in the sights, improve its Romanian, enjoy the nightlife, avoid hangovers, and so on. The decision problem is a complex one. Now, suppose the agent is currently in the city of Arad and has a nonrefundable ticket to fly out of Bucharest the following day. The agent observes street signs and sees that there are three roads leading out of Arad: one toward Sibiu, one to Timisoara, and one to Zerind. None of these are the goal, so unless the agent is familiar with the geography of Romania, it will not know which road to follow.
 
-If the agent has no additional information—that is, if the environment is unknown—then the agent can do no better than to execute one of the actions at random. This sad situation is discussed in Chapter 4. In this chapter, we will assume our agents always have access to information about the world, such as the map in Figure 3.1. With that information, the agent can follow this **four-phase problem-solving process**:
+If the agent has no additional information—that is, if the environment is unknown—then the agent can do no better than to execute one of the actions at random. This sad situation is discussed in Chapter 4. In this chapter, we will assume our agents always have access to information about the world, such as the map in Figure 3.1. With that information, the agent can follow this ==**four-phase problem-solving process**==:
 - **Goal formulation**: The agent adopts the goal of reaching Bucharest. Goals organize Goal formulation behavior by limiting the objectives and hence the actions to be considered.
 - **Problem formulation**: The agent devises a description of the states and actions necessary to reach the goal—an abstract model of the relevant part of the world. For our agent, one good model is to consider the actions of traveling from one city to an adjacent city, and therefore the only fact about the state of the world that will change due to an action is the current city.
 - **Search**: Before taking any action in the real world, the agent simulates sequences of actions in its model, searching until it finds a sequence of actions that reaches the goal. Such a sequence is called a solution. The agent might have to simulate multiple sequences that do not reach the goal, but eventually it will find a solution (such as going from Arad to Sibiu to Fagaras to Bucharest), or it will find that no solution is possible.
@@ -149,6 +155,8 @@ The problem-solving approach has been applied to a vast array of task environmen
 ### Search Algorithms (State Space Search /Systematic Combinatorial Search)
 > [!links]
 > ↗ [Systematic & Combinatorial Search (Classical Search)](Systematic%20&%20Combinatorial%20Search%20%28Classical%20Search%29/Systematic%20&%20Combinatorial%20Search%20%28Classical%20Search%29.md)
+> 
+> ↗ [Lattice (Order Theory)](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/🛒%20Set%20Theory%20&%20Axiomatic%20Set%20Theory/👬%20Relation%20&%20Relation%20Theory/Partial%20Order%20&%20Order%20Theory/Lattice%20%28Order%20Theory%29/Lattice%20%28Order%20Theory%29.md) " Fixed Point Computation & Worklist Algorithm"
 
 > 🔗 https://en.wikipedia.org/wiki/Artificial_intelligence#Search_and_optimization
 

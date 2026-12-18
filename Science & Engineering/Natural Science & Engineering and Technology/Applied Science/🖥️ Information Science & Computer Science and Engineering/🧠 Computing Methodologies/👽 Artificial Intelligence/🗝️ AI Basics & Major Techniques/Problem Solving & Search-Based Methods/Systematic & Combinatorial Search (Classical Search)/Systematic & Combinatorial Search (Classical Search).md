@@ -16,6 +16,12 @@
 ↗ [Basic Searching](../../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/Basic%20Searching/Basic%20Searching.md)
 ↗ [Dynamic Programming (DP) & Multi-Objective Optimization](../../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/Dynamic%20Programming%20%28DP%29%20&%20Multi-Objective%20Optimization/Dynamic%20Programming%20%28DP%29%20&%20Multi-Objective%20Optimization.md)
 
+↗ [Programming Implementation of Math Problems](../../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/🦜%20Programming%20Implementation%20of%20Math%20Problems/Programming%20Implementation%20of%20Math%20Problems.md)
+↗ [Programming for Combinatorics Problems](../../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/🦜%20Programming%20Implementation%20of%20Math%20Problems/Programming%20for%20Combinatorics%20Problems/Programming%20for%20Combinatorics%20Problems.md)
+↗ [Shortest Path Problem](../../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/🦜%20Programming%20Implementation%20of%20Math%20Problems/Programming%20for%20Graphs%20%28and%20Trees%29%20Problems/Shortest%20Path%20Problem/Shortest%20Path%20Problem.md)
+- ↗ [Multiple-Source Shortest Path (All-Pairs Shortest Paths)](../../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/🦜%20Programming%20Implementation%20of%20Math%20Problems/Programming%20for%20Graphs%20%28and%20Trees%29%20Problems/Shortest%20Path%20Problem/Multiple-Source%20Shortest%20Path%20%28All-Pairs%20Shortest%20Paths%29/Multiple-Source%20Shortest%20Path%20%28All-Pairs%20Shortest%20Paths%29.md)
+- ↗ [Single-Source Shortest Path (SSSP)](../../../../../🔑%20CS%20Core/🧙‍♂️%20Algorithm%20&%20Data%20Structure/Algorithms%20Implementation%20For%20Classical%20Problems/🦜%20Programming%20Implementation%20of%20Math%20Problems/Programming%20for%20Graphs%20%28and%20Trees%29%20Problems/Shortest%20Path%20Problem/Single-Source%20Shortest%20Path%20%28SSSP%29/Single-Source%20Shortest%20Path%20%28SSSP%29.md)
+
 
 ### Other Resources
 

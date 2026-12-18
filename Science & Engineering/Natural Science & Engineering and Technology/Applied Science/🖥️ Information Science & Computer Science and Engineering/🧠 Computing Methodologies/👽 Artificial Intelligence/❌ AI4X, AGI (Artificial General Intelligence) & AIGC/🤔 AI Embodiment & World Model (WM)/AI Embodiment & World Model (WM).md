@@ -37,6 +37,8 @@ LeWorldModel: Stable End-to-End JEPA from Pixels
 - [Lucas Maes*](https://x.com/lucasmaes_)1, [Quentin Le Lidec*](https://quentinll.github.io/)2, [Damien Scieur](https://mila.quebec/en/directory/damien-scieur)1,3, [Yann LeCun](http://yann.lecun.com/)2, [Randall Balestriero](https://randallbalestriero.github.io/)4,
 - Joint Embedding Predictive Architectures (JEPAs) offer a compelling framework for learning world models in compact latent spaces, yet existing methods remain fragile, relying on complex multi-term losses, exponential moving averages, pretrained encoders, or auxiliary supervision to avoid representation collapse. In this work, we introduce LeWorldModel (LeWM), the first JEPA that trains stably end-to-end from raw pixels using only two loss terms: a next-embedding prediction loss and a regularizer enforcing Gaussian-distributed latent embeddings. This reduces tunable loss hyperparameters from six to one compared to the only existing end-to-end alternative. With 15M parameters trainable on a single GPU in a few hours, LeWM plans up to 48× faster than foundation-model-based world models while remaining competitive across diverse 2D and 3D control tasks. Beyond control, we show that LeWM’s latent space encodes meaningful physical structure through probing of physical quantities. Surprise evaluation confirms that the model reliably detects physically implausible events.
 
+https://www.happyoyster.com/home
+
 
 ### Learning Resources
 

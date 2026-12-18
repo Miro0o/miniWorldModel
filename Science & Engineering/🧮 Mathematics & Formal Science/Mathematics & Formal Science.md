@@ -925,7 +925,7 @@ If the formal system is not [complete](https://en.wikipedia.org/wiki/Completene
 > [!links]
 > ↗ [Model Theory (模型论)](🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/Model%20Theory%20%28模型论%29/Model%20Theory%20%28模型论%29.md)
 > ↗ [Mathematical Modeling & Abstraction](Mathematical%20Modeling%20&%20Abstraction.md)
-> ↗ [Models of Computation & Abstract Machines](🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines/Models%20of%20Computation%20&%20Abstract%20Machines.md)
+> ↗ [Models of Computation & Abstract Machines & Beyond](🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md)
 
 A model for an axiomatic system is a formal structure, which assigns meaning for the undefined terms presented in the system, in a manner that is correct with the relations defined in the system. If an axiom system has a model, the axioms are said to have been satisfied.[74] The existence of a model which satisfies an axiom system, proves the consistency of the system.[75]
 

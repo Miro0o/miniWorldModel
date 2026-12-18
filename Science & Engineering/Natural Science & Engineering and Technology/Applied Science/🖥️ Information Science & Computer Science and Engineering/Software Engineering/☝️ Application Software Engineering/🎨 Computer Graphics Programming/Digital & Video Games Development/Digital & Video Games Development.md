@@ -32,9 +32,6 @@
 ↗ [Computer Graphics (CG)](../../../../🧠%20Computing%20Methodologies/Computer%20Graphics%20%28CG%29/Computer%20Graphics%20%28CG%29.md)
 ↗ [Computer Vision (CV)](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/Computer%20Vision%20%28CV%29/Computer%20Vision%20%28CV%29.md)
 
-↗ [AI & Gaming](../../../🤖%20AI4SE/AI%20&%20Gaming/AI%20&%20Gaming.md)
-↗ [AI + Virtual Reality](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/❌%20AI4X,%20AGI%20%28Artificial%20General%20Intelligence%29%20&%20AIGC/🤔%20AI%20Embodiment%20&%20World%20Model%20%28WM%29/AI%20+%20Virtual%20Reality/AI%20+%20Virtual%20Reality.md)
-
 
 ### Other Resources
 
@@ -668,6 +665,55 @@ Genres may encompass a wide variety of games, leading to even more specific clas
         - PVS: Conservative Visibility Information
         - Portals Can Be Used to Compute PVS
         - Neither Strictly Requires the Other
+
+
+
+## Procedural Content Generation (PCG)
+> [!links]
+> ↗ [Randomness & (Pseudo) Random Number Generation (P-RNG)](../../../../CyberSecurity/🚬%20Cryptology%20&%20Secure%20Communication/🤐%20Cryptography/Randomness%20&%20%28Pseudo%29%20Random%20Number%20Generation%20%28P-RNG%29.md)
+
+> GPT 6.3
+> https://chatgpt.com/share/6b23e976-95a0-83ee-9fdc-23e73406019b
+
+Search-Based PCG
+
+| Component              | 作用           | 地下城例子        |
+| ---------------------- | ------------ | ------------ |
+| Search Algorithm       | 决定怎样寻找更好的候选解 | 使用进化算法不断修改地图 |
+| Content Representation | 决定怎样表示候选内容   | 使用二维数组表示地图   |
+| Evaluation Function    | 决定什么样的内容更好   | 评价可通关性、难度、长度 |
+
+
+Constructive PCG
+
+| 方法                        | 基本思想          | 典型用途     |
+| ------------------------- | ------------- | -------- |
+| Space Partitioning        | 不断分割空间        | 结构化地下城   |
+| Agent-Based               | 让 Agent 移动、挖掘 | 不规则地下城   |
+| Cellular Automata         | 根据邻居状态更新格子    | 天然洞穴     |
+| Multi-pass Template-Based | 分阶段组合模板       | 平台跳跃游戏关卡 |
+| Grammar-Based             | 使用文法不断重写符号    | 树木、植物、分形 |
+
+
+
+## AI in Games
+↗ [Artificial Intelligence](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/Artificial%20Intelligence.md)
+↗ [AI Basics & Major Techniques](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/🗝️%20AI%20Basics%20&%20Major%20Techniques/AI%20Basics%20&%20Major%20Techniques.md)
+- ↗ [Problem Solving & Search-Based Methods](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/🗝️%20AI%20Basics%20&%20Major%20Techniques/Problem%20Solving%20&%20Search-Based%20Methods/Problem%20Solving%20&%20Search-Based%20Methods.md)
+- ↗ [Knowledge Representation (Syntax Level) and Reasoning (KRR)](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/🗝️%20AI%20Basics%20&%20Major%20Techniques/🌌%20Knowledge%20Representation%20%28Syntax%20Level%29%20and%20Reasoning%20%28KRR%29/Knowledge%20Representation%20%28Syntax%20Level%29%20and%20Reasoning%20%28KRR%29.md)
+↗ [Automated Planning and Scheduling (APS) & AI Planning](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/Automated%20Planning%20and%20Scheduling%20%28APS%29%20&%20AI%20Planning/Automated%20Planning%20and%20Scheduling%20%28APS%29%20&%20AI%20Planning.md)
+
+↗ [Game Theory & Multi-Agent Decision-Making](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/👩🏻‍⚖️%20Rational%20Decision-Making%20Problems%20&%20Theory/Game%20Theory%20&%20Multi-Agent%20Decision-Making/Game%20Theory%20&%20Multi-Agent%20Decision-Making.md)
+
+↗ [AI & Gaming](../../../🤖%20AI4SE/AI%20&%20Gaming/AI%20&%20Gaming.md)
+↗ [AI + Virtual Reality](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/❌%20AI4X,%20AGI%20%28Artificial%20General%20Intelligence%29%20&%20AIGC/🤔%20AI%20Embodiment%20&%20World%20Model%20%28WM%29/AI%20+%20Virtual%20Reality/AI%20+%20Virtual%20Reality.md)
+
+↗ [AI4X, AGI (Artificial General Intelligence) & AIGC](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/❌%20AI4X,%20AGI%20%28Artificial%20General%20Intelligence%29%20&%20AIGC/AI4X,%20AGI%20%28Artificial%20General%20Intelligence%29%20&%20AIGC.md)
+
+
+Reactive AI
+
+Deliberative AI
 
 
 

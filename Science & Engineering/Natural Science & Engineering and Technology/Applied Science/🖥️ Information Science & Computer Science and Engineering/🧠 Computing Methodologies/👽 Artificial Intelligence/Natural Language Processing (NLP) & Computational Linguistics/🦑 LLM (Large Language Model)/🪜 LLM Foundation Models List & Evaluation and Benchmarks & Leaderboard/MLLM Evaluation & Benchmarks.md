@@ -6,7 +6,7 @@
 
 ## Res
 ### Related Topics
-↗ [LLM Foundation Models List & Evaluation and Benchmarks & Leaderboard](../🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard.md)
+↗ [Multimodal AI & MLLM](../../🐝%20Multimodal%20AI%20&%20MLLM/Multimodal%20AI%20&%20MLLM.md)
 
 
 ### Papers

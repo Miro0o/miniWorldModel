@@ -8,16 +8,12 @@
 ### Related Topics
 ↗ [LLM (Large Language Model)](../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/LLM%20%28Large%20Language%20Model%29.md)
 ↗ [Multimodal AI & MLLM](../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🐝%20Multimodal%20AI%20&%20MLLM/Multimodal%20AI%20&%20MLLM.md)
+↗ [AI Embodiment & World Model (WM)](🤔%20AI%20Embodiment%20&%20World%20Model%20%28WM%29/AI%20Embodiment%20&%20World%20Model%20%28WM%29.md)
 
 ↗ [AI4SE](../../../Software%20Engineering/🤖%20AI4SE/AI4SE.md)
 - ↗ [AI & Gaming](../../../Software%20Engineering/🤖%20AI4SE/AI%20&%20Gaming/AI%20&%20Gaming.md)
 - ↗ [AI4Code](../../../Software%20Engineering/🤖%20AI4SE/🤔%20AI4Code/AI4Code.md)
 ↗ [AI4Security](../../../CyberSecurity/🫧%20AI4Security/AI4Security.md)
-
-↗ [AI4Math](AI4Math/AI4Math.md)
-
-↗ [AI For Science (AI4S)](AI%20For%20Science%20%28AI4S%29/AI%20For%20Science%20%28AI4S%29.md)
-↗ [AI4EDU](AI4EDU.md)
 
 
 ### Related Information
@@ -56,6 +52,12 @@ https://deepmind.google/models/
 
 
 ## Intro
+> [!Abstract]
+> https://youtu.be/EocLKUzsaoc?si=CAoPIH0qiRZB20aT
+> 
+> Le monde est entré dans un nouveau millénaire.
+
+
 ### AGI (Artificial General Intelligence)
 > 🔗 https://en.wikipedia.org/wiki/Artificial_general_intelligence
 

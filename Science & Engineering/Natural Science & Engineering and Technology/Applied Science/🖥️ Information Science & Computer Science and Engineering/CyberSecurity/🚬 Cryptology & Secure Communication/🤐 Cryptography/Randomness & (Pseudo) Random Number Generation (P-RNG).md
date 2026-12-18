@@ -13,6 +13,9 @@
 ↗ [Pseudo-Random Stream Generation](Modern%20Cryptography/📌%20Symmetric%20Cipher/Stream%20Cipher%20%28Sequence%20Cipher%29/📌%20Stream%20Cipher%20Design/Pseudo-Random%20Stream%20Generation/Pseudo-Random%20Stream%20Generation.md)
 
 
+### Other Resources
+
+
 
 ## Intro
 > 🔗 https://textbook.cs161.org/crypto/prng.html
@@ -88,6 +91,11 @@ Properties
 
 
 ## PRNG Algorithms
+Linear Congruential Generator (LCG)
+Mersenne Twister (MT)
+Permuted Congruential Generator (PCG)
+
+
 ### CTR-DRBG
 
 

@@ -11,7 +11,7 @@
 ↗ [Neuro-Symbolic AI](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/🗝️%20AI%20Basics%20&%20Major%20Techniques/Neuro-Symbolic%20AI/Neuro-Symbolic%20AI.md)
 
 ↗ [Agentic LLMs & LLM Agent Harness](../../../../🧠%20Computing%20Methodologies/👽%20Artificial%20Intelligence/Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/LLM%20Training,%20Utilization,%20and%20Evaluation/LLM%20Utilization%20&%20Application%20&%20Harness%20Engineering/🫣%20Agentic%20LLMs%20&%20LLM%20Agent%20Harness/Agentic%20LLMs%20&%20LLM%20Agent%20Harness.md)
-↗ [AI Agent Assistants (General Purpose) & LLM OS](../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20%28General%20Purpose%29%20&%20LLM%20OS/AI%20Agent%20Assistants%20%28General%20Purpose%29%20&%20LLM%20OS.md)
+↗ [AI Agent Assistants & Personal Agents & LLM OS](../../../../Software%20Engineering/🤖%20AI4SE/AI%20Agent%20Assistants%20&%20Personal%20Agents%20&%20LLM%20OS/AI%20Agent%20Assistants%20&%20Personal%20Agents%20&%20LLM%20OS.md)
 
 
 ### Other Resources

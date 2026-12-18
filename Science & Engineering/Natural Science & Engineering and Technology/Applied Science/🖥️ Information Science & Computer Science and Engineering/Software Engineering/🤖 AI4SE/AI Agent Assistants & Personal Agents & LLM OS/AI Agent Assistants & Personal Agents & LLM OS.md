@@ -1,4 +1,4 @@
-# AI Agent Assistants (General Purpose) & LLM OS
+# AI Agent Assistants & Personal Agents & LLM OS
 
 [TOC]
 
