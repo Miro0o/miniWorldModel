@@ -221,7 +221,7 @@ https://stanford.edu/~shervine/
 
 ## Intro
 ### Neuron, and The Connection of Information
-↗ [Models of Computation & Abstract Machines & Beyond](../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md) "Artificial Neuron & Neuron Networks"
+↗ [Models of Computation & Abstract Machines & Beyond](../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/📍%20Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md) "Artificial Neuron & Neuron Networks"
 
 ![computing.excalidraw | 800](../../../../../../../../../Assets/Illustrations/Philosophy/computing.excalidraw.md)
 
@@ -294,7 +294,7 @@ Zhao, W. X., Zhou, K., Li, J., Tang, T., Wang, X., Hou, Y., Min, Y., Zhang, B., 
 
 ### 🎯 NN Modeling: Neuron and Neural Network
 #### Mathematical Modeling of Neuron
-↗ [Models of Computation & Abstract Machines & Beyond](../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md) "Artificial Neuron & Neuron Networks"
+↗ [Models of Computation & Abstract Machines & Beyond](../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/📍%20Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md) "Artificial Neuron & Neuron Networks"
 
 ![](../../../../../../../../../Assets/Pics/Pasted%20image%2020260318160336.png)
 <small><a>https://www.activestate.com/blog/neural-network-showdown-tensorflow-vs-pytorch/</a></small>

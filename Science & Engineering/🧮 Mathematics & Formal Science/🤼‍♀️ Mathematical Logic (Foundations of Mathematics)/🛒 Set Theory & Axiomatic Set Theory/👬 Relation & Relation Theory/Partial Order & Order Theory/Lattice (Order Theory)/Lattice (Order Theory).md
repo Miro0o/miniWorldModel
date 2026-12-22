@@ -369,8 +369,8 @@ Every lattice can be embedded into a bounded lattice by adding a greatest and a 
 > [!links]
 > ↗ [MC Algorithms](../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/🧳%20%28Formal%29%20Model%20Checking%20%28MC%29/MC%20Algorithms/MC%20Algorithms.md)
 > 
-> ↗ [Modal Logic (模态逻辑)](../../../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Modal%20Logic%20%28模态逻辑%29/Modal%20Logic%20%28模态逻辑%29.md)
-> ↗ [Computation-Tree Logic (CTL*) Family](../../../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Modal%20Logic%20%28模态逻辑%29/Temporal%20Logic%20%28时态逻辑%29/Computation-Tree%20Logic%20%28CTLstar%29%20Family/Computation-Tree%20Logic%20%28CTLstar%29%20Family.md)
+> ↗ [Modal Logic (模态逻辑)](../../../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Extended%20Logics/Modal%20Logic%20%28模态逻辑%29/Modal%20Logic%20%28模态逻辑%29.md)
+> ↗ [Computation-Tree Logic (CTL*) Family](../../../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Extended%20Logics/Modal%20Logic%20%28模态逻辑%29/Temporal%20Logic%20%28时态逻辑%29/Computation-Tree%20Logic%20%28CTLstar%29%20Family/Computation-Tree%20Logic%20%28CTLstar%29%20Family.md)
 
 > 🤖 GPT 6.1 Sol
 > https://chatgpt.com/share/6ad0d315-029c-83ec-ab33-497889eec859

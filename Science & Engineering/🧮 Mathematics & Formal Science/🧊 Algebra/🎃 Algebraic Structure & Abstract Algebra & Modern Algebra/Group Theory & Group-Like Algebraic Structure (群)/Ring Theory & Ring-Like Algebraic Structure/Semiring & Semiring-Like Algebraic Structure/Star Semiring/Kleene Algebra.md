@@ -6,7 +6,7 @@
 
 ## Res
 ### Related Topics
-↗ [Regular Language (RL) & Finite Automata (FA)](../../../../../../🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/🍏%20Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Regular%20Language%20%28RL%29%20&%20Finite%20Automata%20%28FA%29.md)
+↗ [Regular Language (RL) & Finite Automata (FA)](../../../../../../🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/😶‍🌫️%20Theory%20of%20Computation/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Regular%20Language%20%28RL%29%20&%20Finite%20Automata%20%28FA%29.md)
 ↗ [regex (Regular Expression)](../../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/DSL%20%28Domain%20Specific%20Languages%29/📌%20regex%20%28Regular%20Expression%29/regex%20%28Regular%20Expression%29.md)
 
 

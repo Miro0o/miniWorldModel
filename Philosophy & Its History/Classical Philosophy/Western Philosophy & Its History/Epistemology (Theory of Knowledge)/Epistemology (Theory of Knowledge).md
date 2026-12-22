@@ -6,7 +6,7 @@
 
 ## Res
 ### Related Topics
-↗ [Epistemic (Modal) Logic](../../../../Science%20&%20Engineering/🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Modal%20Logic%20%28模态逻辑%29/Epistemic%20%28Modal%29%20Logic/Epistemic%20%28Modal%29%20Logic.md)
+↗ [Epistemic & Doxastic Logic](../../../../Science%20&%20Engineering/🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Extended%20Logics/Modal%20Logic%20%28模态逻辑%29/Epistemic%20&%20Doxastic%20Logic/Epistemic%20&%20Doxastic%20Logic.md)
 
 
 ### Other Resources

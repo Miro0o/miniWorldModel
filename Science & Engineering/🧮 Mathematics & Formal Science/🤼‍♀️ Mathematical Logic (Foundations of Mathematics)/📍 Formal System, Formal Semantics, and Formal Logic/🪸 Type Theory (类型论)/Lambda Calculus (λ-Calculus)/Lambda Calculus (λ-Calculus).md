@@ -6,7 +6,7 @@
 
 ## Res
 ### Related Topics
-↗ [Higher-Order Languages & Logics (HOL)](../../🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Higher-Order%20Languages%20&%20Logics%20%28HOL%29.md)
+↗ [Higher-Order Languages & Logics (HOL)](../../Classical%20Logic%20%28Standard%20Formal%20Logic%29/🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Higher-Order%20Languages%20&%20Logics%20%28HOL%29.md)
 
 ↗ [PL Static Syntactic Analysis & Type System](../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🐢%20Programming%20Language%20Theory%20%28PLT%29/Programming%20Language%20Analysis%20&%20Systems/🦖%20PL%20Static%20Syntactic%20Analysis%20&%20Type%20System/PL%20Static%20Syntactic%20Analysis%20&%20Type%20System.md)
 ↗ [Type Analysis](../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🧞‍♂️%20Programming%20Language%20Processing%20&%20Program%20Execution/🚮%20Program%20Transformation%20&%20Compilation%20Theory%20%28Compile-time%29/Compilation%20Phase/1️⃣%20Frontend%20-%20Programming%20Language%20Analysis/Semantic%20Analysis/Type%20Analysis/Type%20Analysis.md)
@@ -147,7 +147,7 @@ What is PLUS times PLUS?
 
 如果我们记 $\lambda f.\lambda x.x \equiv 0$, $\lambda f.\lambda x.fx \equiv 1, \cdots, \lambda f.\lambda x.f^n x \equiv n$，我们就得到了自然数的另一种表示方式，称之为**邱奇编码**。
 #### CL (Combinatory Logic) & $CL_w$
-↗ [Combinatory Logic](../../🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Combinatory%20Logic.md)
+↗ [Combinatory Logic](../../Classical%20Logic%20%28Standard%20Formal%20Logic%29/🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Combinatory%20Logic.md)
 
 > 🔗 https://thzt.github.io/2017/09/07/type-3/
 

@@ -1,4 +1,4 @@
-# Epistemic (Modal) Logic
+# Epistemic & Doxastic Logic
 
 [TOC]
 
@@ -6,7 +6,7 @@
 
 ## Res
 ### Related Topics
-↗ [Epistemology (Theory of Knowledge)](../../../../../../Philosophy%20&%20Its%20History/Classical%20Philosophy/Western%20Philosophy%20&%20Its%20History/Epistemology%20%28Theory%20of%20Knowledge%29/Epistemology%20%28Theory%20of%20Knowledge%29.md)
+↗ [Epistemology (Theory of Knowledge)](../../../../../../../Philosophy%20&%20Its%20History/Classical%20Philosophy/Western%20Philosophy%20&%20Its%20History/Epistemology%20%28Theory%20of%20Knowledge%29/Epistemology%20%28Theory%20of%20Knowledge%29.md)
 
 
 ### Other Resources

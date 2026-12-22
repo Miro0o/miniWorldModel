@@ -26,7 +26,7 @@
 
 ↗ [JDBC (Java DataBase Connectivity)](../../../../👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/🛠️%20Programming%20Tool%20Chain/🚠%20Application%20Runtimes%20&%20SDKs/Java%20Runtimes%20%28JRE%20&%20JDKs%20Tools%29/📌%20JAVA%20Libraries/Java%20Web%20Backend/JDBC%20%28Java%20DataBase%20Connectivity%29.md)
 
-↗ [AI&DB](../../../../../Academics%20🎓%20%28In%20CS%29/🗒️%20My%20Academic%20Projects%20Workspace/AI&DB/AI&DB.md)
+↗ [AI&DB](../../../../../Academics%20🎓%20%28In%20CS%29/🗒️%20My%20Academic%20Projects%20Workspace/Exploring%20Neuro-Symbolic%20AI/AI&DB/AI&DB.md)
 
 
 ### Learning Resources

@@ -949,7 +949,7 @@ https://gist.github.com/notnotrobby/ceef71527b4f15869133ba7b397912e9
 
 ### 3D Graphics Rendering
 #### 3D Rendering Pipeline
-> 🤖 GPT 6.0 Astra
+> 🤖 GPT 6.0 Astrjja
 > https://chatgpt.com/share/6ac38f2d-5694-83ec-b7e8-300cd5d007ee
 
 ```md

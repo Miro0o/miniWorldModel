@@ -6,11 +6,11 @@
 
 ## Res
 ### Related Topics
-↗ [Sequential Logic Circuits (时序逻辑电路)](../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/EE%20Related%20Theories%20&%20Hardware%20Implementation/⚡️%20Digital%20%28Logic%29%20Electronics%20Foundations/0x04%20Sequential%20Logic%20Circuits%20%28时序逻辑电路%29/Sequential%20Logic%20Circuits%20%28时序逻辑电路%29.md)
-↗ [Zeroth-Order Logic & Propositional Logic (PL) - (零阶) 命题逻辑](../../../Classical%20Logic%20%28Standard%20Formal%20Logic%29/Zeroth-Order%20Logic%20&%20Propositional%20Logic%20%28PL%29%20-%20%28零阶%29%20命题逻辑.md)
-↗ [(Formal) Model Checking (MC)](../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/🧳%20%28Formal%29%20Model%20Checking%20%28MC%29/%28Formal%29%20Model%20Checking%20%28MC%29.md)
+↗ [Sequential Logic Circuits (时序逻辑电路)](../../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/EE%20Related%20Theories%20&%20Hardware%20Implementation/⚡️%20Digital%20%28Logic%29%20Electronics%20Foundations/0x04%20Sequential%20Logic%20Circuits%20%28时序逻辑电路%29/Sequential%20Logic%20Circuits%20%28时序逻辑电路%29.md)
+↗ [Zeroth-Order Logic & Propositional Logic (PL) - (零阶) 命题逻辑](../../../../Classical%20Logic%20%28Standard%20Formal%20Logic%29/Zeroth-Order%20Logic%20&%20Propositional%20Logic%20%28PL%29%20-%20%28零阶%29%20命题逻辑.md)
+↗ [(Formal) Model Checking (MC)](../../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/🧳%20%28Formal%29%20Model%20Checking%20%28MC%29/%28Formal%29%20Model%20Checking%20%28MC%29.md)
 
-↗ [MC Algorithms For CTLstar](../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/🧳%20%28Formal%29%20Model%20Checking%20%28MC%29/MC%20Algorithms/MC%20Algorithms%20For%20CTLstar%20Family/MC%20Algorithms%20For%20CTLstar.md)
+↗ [MC Algorithms For CTLstar](../../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/🧳%20%28Formal%29%20Model%20Checking%20%28MC%29/MC%20Algorithms/MC%20Algorithms%20For%20CTLstar%20Family/MC%20Algorithms%20For%20CTLstar.md)
 
 
 ### Other Resources
@@ -27,7 +27,7 @@ Temporal logics may differ according to how they handle branching in the underly
 
 The **computation tree logic CTL\***(NOTICE FOR THE PRIME) combines both branching-time and linear-time operators.
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-10-13%20at%2022.14.33.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-10-13%20at%2022.14.33.png)
 
 > 🔗 <a>https://en.wikipedia.org/wiki/CTL*</a>
 
@@ -43,7 +43,7 @@ In this logic a **path quantifier** can prefix an assertion composed of arbitrar
 	- For a path $\pi = s_0, s_1, s_2, …$ we define the $(i-1)$-th state by $\pi[i]=s_i$
 	- We can also define the prefix starting at the $(i-1)$-th state $\pi[i...]=s_i, s_{i+1}, ...$
 - We define the ==satisfaction set== of a (LTL, CTL, CTL\*, etc.) formula as the set of states that satisfy the formula $sat(\phi) = \{s ∣ s \models \phi\}$
-	- ↗ [(Formal) Model Checking (MC)](../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/🧳%20%28Formal%29%20Model%20Checking%20%28MC%29/%28Formal%29%20Model%20Checking%20%28MC%29.md)
+	- ↗ [(Formal) Model Checking (MC)](../../../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/🧳%20%28Formal%29%20Model%20Checking%20%28MC%29/%28Formal%29%20Model%20Checking%20%28MC%29.md)
 	- We say that a transition system ($T$) satisfies a formula ($\phi$) if all its initial states ($s\in I$) satisfy the formula:
 		- $T\models\phi \iff \forall s\in I. s \models\phi$
 	- or, equivalently:
@@ -61,7 +61,7 @@ In this logic a **path quantifier** can prefix an assertion composed of arbitrar
 	- $G_p$ -- $p$ holds <a>G</a>lobally in the future
 	- $_pU_q$ -- $p$ holds <a>U</a>ntil $q$ holds
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-10-14%20at%2001.24.00.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-10-14%20at%2001.24.00.png)
 
 
 **Syntax**
@@ -78,14 +78,14 @@ Main differences:
 
 
 ### Semantics of CTL*
-![](../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.18.21.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.18.21.png)
 #### Semantic Equivalences & Equations of CTL\* Formula ⭐
 
 
 ### Expressive Power of CTL, LTL, and CTL*
 It can be shown that the three logics discussed in this section have different expressive powers. 
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-10-13%20at%2022.14.33.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-10-13%20at%2022.14.33.png)
 
 Example 1:
 - For example, there is no CTL formula that is equivalent to the LTL formula $A(FG p)$ .
@@ -94,7 +94,7 @@ Example 1:
 
 
 Example 2: CTL can distinguish more than LTL
-- ![](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.38.42.png)
+- ![](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.38.42.png)
 - A simple CTL formula that distinguishes them is `AX ( EX c ∧ EX d )`
 	- Reason: evaluate at the initial state `a`.
 		- In **T₁** `a` has a single successor `b`, and at that `b` there exists a next state labelled `c` and there exists a next state labelled `d`. So `EX c ∧ EX d` holds at `b`, hence `AX(...)` holds at `a`. Therefore the formula is **true** in T₁.
@@ -103,7 +103,7 @@ Example 2: CTL can distinguish more than LTL
 
 
 Example 3: LTL can distinguish more than CTL
-- ![](../../../../../../../Assets/Pics/Screenshot%202025-12-09%20at%2019.16.01.png)
+- ![](../../../../../../../../Assets/Pics/Screenshot%202025-12-09%20at%2019.16.01.png)
 - Are $\varphi \land G\varphi$ and $\varphi \land AG\varphi$ equivalent?
 - No. They are _not_ equivalent. They look similar, but they quantify in fundamentally different ways:
 	- In CTL: $AG \varphi$ means:  

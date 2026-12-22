@@ -7,7 +7,7 @@
 ## Res
 ### Related Topics
 ↗ [Theory of Computation](../Theory%20of%20Computation.md)
-- ↗ [Automata Theory and (Formal) Language Theory](../🍏%20Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
+- ↗ [Automata Theory and (Formal) Language Theory](../Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
 - ↗ [Computability (Recursion) Theory - Turing Machine and R.E. Language](../Computability%20%28Recursion%29%20Theory%20-%20Turing%20Machine%20and%20R.E.%20Language/Computability%20%28Recursion%29%20Theory%20-%20Turing%20Machine%20and%20R.E.%20Language.md)
 - ↗ [Complexity Theory & Computational Complexity](../Complexity%20Theory%20&%20Computational%20Complexity/Complexity%20Theory%20&%20Computational%20Complexity.md)
 
@@ -15,7 +15,7 @@
 
 ↗ [Formal System, Formal Semantics, and Formal Logic](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic.md)
 - ↗ [Classical Logic (Standard Formal Logic)](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Classical%20Logic%20%28Standard%20Formal%20Logic%29/Classical%20Logic%20%28Standard%20Formal%20Logic%29.md)
-- ↗ [Higher-Order Languages & Logics (HOL)](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Higher-Order%20Languages%20&%20Logics%20%28HOL%29.md)
+- ↗ [Higher-Order Languages & Logics (HOL)](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Classical%20Logic%20%28Standard%20Formal%20Logic%29/🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Higher-Order%20Languages%20&%20Logics%20%28HOL%29.md)
 	- ↗ [Lambda Calculus (λ-Calculus)](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🪸%20Type%20Theory%20%28类型论%29/Lambda%20Calculus%20%28λ-Calculus%29/Lambda%20Calculus%20%28λ-Calculus%29.md)
 
 ↗ [Computer Languages & Programming Methodology](../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/Computer%20Languages%20&%20Programming%20Methodology.md)
@@ -64,7 +64,7 @@ https://github.com/Jacopo00811/02141_Computer_Science_Modelling
 > - ↗ [Computational Trilogy & Curry–Howard(–Lambek) Correspondence](../../Computational%20Trilogy%20&%20Curry–Howard%28–Lambek%29%20Correspondence.md)
 > ↗ [Model Theory (模型论)](../../Model%20Theory%20%28模型论%29/Model%20Theory%20%28模型论%29.md)
 > 
-> ↗ [Automata Theory and (Formal) Language Theory](../🍏%20Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
+> ↗ [Automata Theory and (Formal) Language Theory](../Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
 > 
 > ↗ [Computer (Host) System](../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/👷🏾‍♂️%20Computer%20%28Host%29%20System/Computer%20%28Host%29%20System.md)
 
@@ -356,8 +356,8 @@ The labeling function $L$ relates a set $L(s) \in AP^2$ of atomic propositions t
 #### Action Language
 [Action languages](https://en.wikipedia.org/wiki/Action_language "Action language") are extensions of transition systems, adding a set of _fluents_ _F_, a set of values _V_, and a function that maps _F_ × _S_ to _V_.
 #### Automata & State Machine 🤔
-↗ [Automata Theory and (Formal) Language Theory](../🍏%20Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
-↗ [Regular Language (RL) & Finite Automata (FA)](../🍏%20Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Regular%20Language%20%28RL%29%20&%20Finite%20Automata%20%28FA%29.md)
+↗ [Automata Theory and (Formal) Language Theory](../Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
+↗ [Regular Language (RL) & Finite Automata (FA)](../Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Regular%20Language%20%28RL%29%20&%20Finite%20Automata%20%28FA%29.md)
 
 > [!quote]
 > Transition systems coincide mathematically with [abstract rewriting systems](https://en.wikipedia.org/wiki/Abstract_rewriting_system "Abstract rewriting system") (as explained further in this md note) and [directed graphs](https://en.wikipedia.org/wiki/Directed_graph "Directed graph"). They differ from [finite-state automata](https://en.wikipedia.org/wiki/Finite-state_automata "Finite-state automata") in several ways:
@@ -409,7 +409,7 @@ Replacing every state in an execution by its atomic properties yields a trace.
 We may even drop the transitions and their actions.
 #### Computational Tree
 > [!links]
-> ↗ [Computation-Tree Logic (CTL*) Family](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Modal%20Logic%20%28模态逻辑%29/Temporal%20Logic%20%28时态逻辑%29/Computation-Tree%20Logic%20%28CTLstar%29%20Family/Computation-Tree%20Logic%20%28CTLstar%29%20Family.md)
+> ↗ [Computation-Tree Logic (CTL*) Family](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Extended%20Logics/Modal%20Logic%20%28模态逻辑%29/Temporal%20Logic%20%28时态逻辑%29/Computation-Tree%20Logic%20%28CTLstar%29%20Family/Computation-Tree%20Logic%20%28CTLstar%29%20Family.md)
 
 Executions and traces can be seen as the system running with a fixed scheduler.
 They are not appropriate if we want to see how the system makes choices.
@@ -583,7 +583,7 @@ In [theoretical computer science](https://en.wikipedia.org/wiki/Theoretical_com
 
 ### Automaton /Automata
 > [!links]
-> ↗ [Automata Theory and (Formal) Language Theory](../🍏%20Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
+> ↗ [Automata Theory and (Formal) Language Theory](../Automata%20Theory%20and%20%28Formal%29%20Language%20Theory/Automata%20Theory%20and%20%28Formal%29%20Language%20Theory.md)
 
 #### Queue Automaton (Pull-Up Automaton)
 
@@ -591,7 +591,7 @@ In [theoretical computer science](https://en.wikipedia.org/wiki/Theoretical_com
 
 
 ### Combinatory Logic
-↗ [Combinatory Logic](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Combinatory%20Logic.md)
+↗ [Combinatory Logic](../../📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Classical%20Logic%20%28Standard%20Formal%20Logic%29/🎩%20Higher-Order%20Languages%20&%20Logics%20%28HOL%29/Combinatory%20Logic.md)
 
 
 

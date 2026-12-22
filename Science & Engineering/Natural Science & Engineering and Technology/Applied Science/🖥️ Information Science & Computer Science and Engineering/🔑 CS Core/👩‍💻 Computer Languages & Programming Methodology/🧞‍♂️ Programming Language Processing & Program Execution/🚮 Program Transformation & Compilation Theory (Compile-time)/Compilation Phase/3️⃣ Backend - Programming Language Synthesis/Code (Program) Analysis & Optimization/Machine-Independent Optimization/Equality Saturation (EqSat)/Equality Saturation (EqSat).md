@@ -13,6 +13,9 @@
 ↗ [Program Equivalence and Metatheory](../../../../../../../🐢%20Programming%20Language%20Theory%20%28PLT%29/Program%20Equivalence%20and%20Metatheory/Program%20Equivalence%20and%20Metatheory.md)
 ↗ [Equational Reasoning & Term Rewriting](../../../../../../../🐢%20Programming%20Language%20Theory%20%28PLT%29/Program%20Equivalence%20and%20Metatheory/Equational%20Reasoning%20&%20Term%20Rewriting/Equational%20Reasoning%20&%20Term%20Rewriting.md)
 
+↗ [Rewriting Logic](../../../../../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Deviant%20Logics/Substructural%20Logic/Rewriting%20Logic/Rewriting%20Logic.md)
+↗ [Equational Logic](../../../../../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Classical%20Logic%20%28Standard%20Formal%20Logic%29/First-Order%20Logic%20%28FOL%29%20&%20Predicate%20Calculus%20-（一阶）谓词逻辑/Equational%20Logic.md)
+
 ↗ [Program Synthesis & Code Generation](../../../Program%20Synthesis%20&%20Code%20Generation/Program%20Synthesis%20&%20Code%20Generation.md)
 
 ↗ [Relational (Data) Models](../../../../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Design/Database%20Design/Logical%20Database%20Design%20%28Data%20Modeling%29/Record-Based%20Data%20Models/Relational%20%28Data%29%20Models/Relational%20%28Data%29%20Models.md)
