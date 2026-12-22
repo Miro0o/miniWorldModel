@@ -14,7 +14,7 @@
 
 ## Intro
 > [!links]
-> Distinguish between combinatory logic (组合子逻辑) and ↗ [Combinational Logic Circuits (组合逻辑电路)](../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/EE%20Related%20Theories%20&%20Hardware%20Implementation/⚡️%20Digital%20(Logic)%20Electronics%20Foundations/0x02%20Combinational%20Logic%20Circuits%20(组合逻辑电路)/Combinational%20Logic%20Circuits%20(组合逻辑电路).md). 
+> Distinguish between combinatory logic (组合子逻辑) and ↗ [Combinational Logic Circuits (组合逻辑电路)](../../../../../Natural%20Science%20&%20Engineering%20and%20Technology/Applied%20Science/🖥️%20Information%20Science%20&%20Computer%20Science%20and%20Engineering/🔑%20CS%20Core/EE%20Related%20Theories%20&%20Hardware%20Implementation/⚡️%20Digital%20(Logic)%20Electronics%20Foundations/0x02%20Combinational%20Logic%20Circuits%20(组合逻辑电路)/Combinational%20Logic%20Circuits%20(组合逻辑电路).md). 
 
 > 🔗 https://en.wikipedia.org/wiki/Combinatory_logic
 

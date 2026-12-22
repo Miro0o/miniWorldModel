@@ -68,7 +68,7 @@ In addition, while BPMN shows the flow of data (messages), and the association o
 
 ### Elements & Connections
 > [!links]
-> ↗ [Models of Computation & Abstract Machines & Beyond](../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20(Foundations%20of%20Mathematics)/😶‍🌫️%20Theory%20of%20Computation/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md) "transition system"
+> ↗ [Models of Computation & Abstract Machines & Beyond](../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20(Foundations%20of%20Mathematics)/😶‍🌫️%20Theory%20of%20Computation/📍%20Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond/Models%20of%20Computation%20&%20Abstract%20Machines%20&%20Beyond.md) "transition system"
 
 > 🔗 https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation#Elements
 

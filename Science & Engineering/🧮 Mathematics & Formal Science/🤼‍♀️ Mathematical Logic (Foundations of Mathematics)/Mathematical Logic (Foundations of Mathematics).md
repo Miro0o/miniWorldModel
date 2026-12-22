@@ -379,7 +379,7 @@ It supplies:
 Set theory is **one powerful construction** using this toolkit.
 #### Formal Language, Formal System, and Formal Logic 🆚 Proof, Reason, and Computation
 > [!links]
-> ↗ [Automata Theory and (Formal) Language Theory](😶‍🌫️%20Theory%20of%20Computation/🍏%20Automata%20Theory%20and%20(Formal)%20Language%20Theory/Automata%20Theory%20and%20(Formal)%20Language%20Theory.md)
+> ↗ [Automata Theory and (Formal) Language Theory](😶‍🌫️%20Theory%20of%20Computation/Automata%20Theory%20and%20(Formal)%20Language%20Theory/Automata%20Theory%20and%20(Formal)%20Language%20Theory.md)
 > 
 > ↗ [Classical Logic (Standard Formal Logic)](📍%20Formal%20System,%20Formal%20Semantics,%20and%20Formal%20Logic/Classical%20Logic%20(Standard%20Formal%20Logic)/Classical%20Logic%20(Standard%20Formal%20Logic).md)
 > > [!quote]

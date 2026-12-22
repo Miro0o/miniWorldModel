@@ -70,7 +70,7 @@ Closely related fields in [theoretical computer science](https://en.wikipedia.o
 
 ### (Computational) Complexity Classes ⭐
 > [!TIP]
-> Recall Chomsky Hierarchy ↗ [Automata Theory and (Formal) Language Theory](../🍏%20Automata%20Theory%20and%20(Formal)%20Language%20Theory/Automata%20Theory%20and%20(Formal)%20Language%20Theory.md)
+> Recall Chomsky Hierarchy ↗ [Automata Theory and (Formal) Language Theory](../Automata%20Theory%20and%20(Formal)%20Language%20Theory/Automata%20Theory%20and%20(Formal)%20Language%20Theory.md)
 > 
 > ![](../../../../../Assets/Pics/Pasted%20image%2020240909175821.png)
 > 

@@ -7,8 +7,24 @@
 ## Res
 📂 [Communication Networks/DNS | wikibooks](https://en.wikibooks.org/wiki/Communication_Networks/DNS)
 
-📄 [IEFT RFC 2535 - Domain Name System Security Extensions](https://www.ietf.org/rfc/rfc2535.txt)
 📄 [IEFT RFC 1035 - DOMAIN NAMES - IMPLEMENTATION AND SPECIFICATION](https://www.ietf.org/rfc/rfc1035.txt)
+
+| RFC                                                                            | 内容                 |
+| ------------------------------------------------------------------------------ | ------------------ |
+| [RFC 9499](https://www.rfc-editor.org/rfc/rfc9499.html?utm_source=chatgpt.com) | DNS Terminology    |
+| [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034.html?utm_source=chatgpt.com) | DNS 基础概念与解析算法      |
+| [RFC 1035](https://www.rfc-editor.org/rfc/rfc1035.html?utm_source=chatgpt.com) | DNS 数据和消息格式        |
+| [RFC 2181](https://www.rfc-editor.org/rfc/rfc2181.html?utm_source=chatgpt.com) | DNS 规范澄清、数据可信度     |
+| [RFC 2308](https://www.rfc-editor.org/rfc/rfc2308.html?utm_source=chatgpt.com) | Negative Caching   |
+| [RFC 4592](https://www.rfc-editor.org/rfc/rfc4592.html?utm_source=chatgpt.com) | Wildcard           |
+| [RFC 6672](https://www.rfc-editor.org/rfc/rfc6672.html?utm_source=chatgpt.com) | DNAME              |
+| [RFC 8020](https://www.rfc-editor.org/rfc/rfc8020.html?utm_source=chatgpt.com) | NXDOMAIN Cut       |
+| [RFC 9156](https://www.rfc-editor.org/rfc/rfc9156.html?utm_source=chatgpt.com) | QNAME Minimisation |
+| [RFC 9471](https://www.rfc-editor.org/rfc/rfc9471.html?utm_source=chatgpt.com) | Glue Requirements  |
+| [RFC 9520](https://www.rfc-editor.org/rfc/rfc9520.html?utm_source=chatgpt.com) | 解析失败的否定缓存          |
+| [RFC 4033](https://www.rfc-editor.org/rfc/rfc4033.html?utm_source=chatgpt.com) | DNSSEC 基础          |
+| [RFC 4034](https://www.rfc-editor.org/rfc/rfc4034.html?utm_source=chatgpt.com) | DNSSEC 资源记录        |
+| [RFC 4035](https://www.rfc-editor.org/rfc/rfc4035.html?utm_source=chatgpt.com) | DNSSEC 协议行为        |
 
 
 ### Related Topics
@@ -18,6 +34,8 @@
 ↗ [DNS & Domain Reconnaissance](../../../../../../../../CyberSecurity/⛈️%20Risk%20Management%20(In%20Cyberspace)/🐗%20Cybersecurity%20Threats%20&%20Attacks/🛰️%20Cyber%20Threat%20Intelligence%20(CTI)%20&%20Reconnaissance/Active%20Recon%20&%20Offensive%20OSINT/Network-Based/DNS%20&%20Domain%20Reconnaissance.md)
 ↗ [🌏 Global DNS Service Providers](../../../../../../../🤱🏻%20Computer%20Storage%20&%20Database%20Systems/Database%20Systems/Database%20System%20Implementation%20&%20Deployment%20&%20Maintenance/Database%20Applications%20(DBAP)%20&%20Services/Directory%20Services/DNS%20Server%20(DNS%20Distributed%20Database)/🌏%20Global%20DNS%20Service%20Providers.md)
 ↗ [Domain Name Providers](Domain%20Name%20Providers.md)
+
+↗ [DNS & FM](../../../../../../../../Academics%20🎓%20(In%20CS)/🗒️%20My%20Academic%20Projects%20Workspace/Exploring%20Neuro-Symbolic%20AI/DNS%20&%20FM/DNS%20&%20FM.md)
 
 
 ### Learning Resources
@@ -33,6 +51,7 @@
 Remembering IP addresses is difficult, as it contains all numbers. To remember IP addresses of more than one host becomes cumbersome. Therefore a **name** has been assigned to almost every IP address which makes it easier for humans to remember. **DNS provides mapping of IP address and Domain name.** 
 
 > A **domain name** identifies the area or domain that an Internet resource resides in. 
+
 
 ### How often is this mapping needed?
 Answer. Every time when a host needs to convert a domain name to the IP address, a DNS query is called.
@@ -219,6 +238,56 @@ The update/notify mechanism is design under [RFC 2136](https://tools.ietf.org/h
 The dynamic update facility allows authorized updaters to add or delete a RR from a zone where a name server is authoritative. With the help of NS record the authorized update message is sent to the primary node of that zone. If a name server receives any update message and if that name server is not a primary node of that zone then that message is forwarded upstream to its master server. If the server who receives it is also slave then it is again forwarded upstream. This process is called “update forwarding” and it continues till the update message is received to the primary node of that zone. 
 
 The primary master name server holds a writable copy of zone data. The slave nodes are notified when an update is performed either directly or indirectly.
+
+
+### DNS Communication Protocols
+传统 DNS 通常使用：
+- UDP Port 53
+- TCP Port 53
+UDP 在传统 DNS 查询中非常常见。DNS 也支持 TCP，例如在响应被截断时，可以通过 TCP 重新获取完整响应。
+
+此外，现代 DNS 还有其他传输方式：
+
+|协议|含义|
+|---|---|
+|DoT|DNS over TLS|
+|DoH|DNS over HTTPS|
+|DoQ|DNS over QUIC|
+
+
+
+## DNS Security
+> [!Links]
+> ↗ [Network (& Communication) Security](../../../../../../../../CyberSecurity/Network%20(&%20Communication)%20Security/Network%20(&%20Communication)%20Security.md)
+> ↗ [Application Layer Security Protocols](../../../../../../../../CyberSecurity/Network%20(&%20Communication)%20Security/Network%20Security%20Mechanisms/🏇%20Network%20Security%20Protocol%20Stacks/📱%20Application%20Layer%20Security%20Protocols/Application%20Layer%20Security%20Protocols.md)
+
+authenticity, availability, privacy
+
+
+### DNS Cache Poisoning
+
+
+### DNS Denial of Service (DoS)
+
+
+### DNSSEC (DNS Security Extensions)
+↗ [DNSSEC (Domain Name System Security Extensions)](../../../../../../../../CyberSecurity/Network%20(&%20Communication)%20Security/Network%20Security%20Mechanisms/🏇%20Network%20Security%20Protocol%20Stacks/📱%20Application%20Layer%20Security%20Protocols/Secure%20Communication/DNSSEC%20(Domain%20Name%20System%20Security%20Extensions)/DNSSEC%20(Domain%20Name%20System%20Security%20Extensions).md)
+
+它主要提供：
+1. 数据来源认证（Data Origin Authentication）。
+2. 数据完整性（Data Integrity）。
+3. 可验证的数据不存在性（Authenticated Denial of Existence）。
+
+DNSSEC 本身并不加密 DNS 查询，也不能保证服务一定可用。
+
+**DNSSEC 的核心记录**
+
+| 记录           | 功能               |
+| ------------ | ---------------- |
+| DNSKEY       | Zone 使用的公钥       |
+| RRSIG        | 对 RRset 的数字签名    |
+| DS           | 建立父区域和子区域之间的信任关系 |
+| NSEC / NSEC3 | 支持验证名字或记录不存在     |
 
 
 

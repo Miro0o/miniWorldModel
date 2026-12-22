@@ -87,17 +87,18 @@ Value = IP address (e.g. 216.109.112.135)
 
 Thus it can provide mapping of hostname to IP address.
 #### CNAME
+‘CNAME’ refers to canonical name. It is used to define alias hostname
+```json
+Name = Alias name (e.g. www.ibm.com)
+Value = Real name of that host (e.g. servereast.backup2.ibm.com)
+```
+#### DNAME
+
 #### NS
 ‘NS’ stands for Name Service
 ``` json
 Name = Domain name (e.g. yahoo.com)
 Value = Host name of Authoritative DNS server (e.g. dns.yahoo.com)
-
-#### Type = ‘CNAME’
-‘CNAME’ refers to canonical name. It is used to define alias hostname
-```json
-Name = Alias name (e.g. www.ibm.com)
-Value = Real name of that host (e.g. servereast.backup2.ibm.com)
 ```
 #### MX
 'MX’ stands for Mail Exchange.
@@ -106,15 +107,39 @@ Name = Domain name (e.g. yahoo.com)
 Value = Name of mail server associated with that name. (e.g. mx.mail.yahoo.com)
 ```
 #### TXT
+
 #### SOA
+
 #### SRV
+
 #### PTR
-#### DNSKEY
+
 #### SPF
+
 #### DMARC
+
 #### DKIM
+
 #### CERT
+
 #### CAA
+
+#### Wildcard
+
+#### DNSKEY
+>[!links]
+>↗ [DNSSEC (Domain Name System Security Extensions)](../../../../../../../../CyberSecurity/Network%20(&%20Communication)%20Security/Network%20Security%20Mechanisms/🏇%20Network%20Security%20Protocol%20Stacks/📱%20Application%20Layer%20Security%20Protocols/Secure%20Communication/DNSSEC%20(Domain%20Name%20System%20Security%20Extensions)/DNSSEC%20(Domain%20Name%20System%20Security%20Extensions).md)
+>↗ [Key Management](../../../../../../../../CyberSecurity/🚬%20Cryptology%20&%20Secure%20Communication/Key%20Management/Key%20Management.md)
+
+|   |   |   |
+|---|---|---|
+|DNSKEY|DNS Public Key|发布区域的公钥|
+|RRSIG|Resource Record Signature|保存 DNS 数据的数字签名|
+|DS|Delegation Signer|建立父区域与子区域的信任关系|
+|NSEC|Next Secure|证明域名或记录不存在|
+|NSEC3|Next Secure Version 3|基于哈希的不存在性证明|
+|NSEC3PARAM|NSEC3 Parameters|NSEC3 相关的参数|
+|CDS / CDNSKEY|Child DS / DNSKEY|辅助自动化维护委派信任关系|
 
 
 ### 3️⃣ RR Class

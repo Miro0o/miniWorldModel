@@ -6,7 +6,7 @@
 
 ## Res
 ### Related Topics
-↗ [Zeroth-Order Logic & Propositional Logic (PL) - (零阶) 命题逻辑](../../../Classical%20Logic%20(Standard%20Formal%20Logic)/Zeroth-Order%20Logic%20&%20Propositional%20Logic%20(PL)%20-%20(零阶)%20命题逻辑.md)
+↗ [Zeroth-Order Logic & Propositional Logic (PL) - (零阶) 命题逻辑](../../../../Classical%20Logic%20(Standard%20Formal%20Logic)/Zeroth-Order%20Logic%20&%20Propositional%20Logic%20(PL)%20-%20(零阶)%20命题逻辑.md)
 
 
 ### Other Resources
@@ -15,12 +15,12 @@
 
 ## Intro
 ### Syntax of CTL
-↗ [(Zeroth-Order Logic) Propositional Logic - (零阶) 命题逻辑 /Propositional Formula & Syntax](../../../Classical%20Logic%20(Standard%20Formal%20Logic)/Zeroth-Order%20Logic%20&%20Propositional%20Logic%20(PL)%20-%20(零阶)%20命题逻辑.md#Propositional%20Formula%20&%20Syntax)
+↗ [(Zeroth-Order Logic) Propositional Logic - (零阶) 命题逻辑 /Propositional Formula & Syntax](../../../../Classical%20Logic%20(Standard%20Formal%20Logic)/Zeroth-Order%20Logic%20&%20Propositional%20Logic%20(PL)%20-%20(零阶)%20命题逻辑.md#Propositional%20Formula%20&%20Syntax)
 ↗ [Computation-Tree Logic (CTL*) /Syntax & Notation of CLT*](Computation-Tree%20Logic%20(CTL*)%20Family.md#Syntax%20&%20Notation%20of%20CTL*)
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2018.53.45.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2018.53.45.png)
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2018.54.01.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2018.54.01.png)
 
 Hence, CTL syntax in BNF: 
 $$\begin{aligned} & \phi ::= true ∣ p ∣ \neg\phi ∣ \phi_1\lor\phi_2 ∣ \exists\psi ∣ \forall\psi \\
@@ -43,7 +43,7 @@ $$\begin{aligned} & \phi ::= true ∣ p ∣ \neg\phi ∣ \phi_1\lor\phi_2 ∣ \e
 Alternatively, we can get rid of the universal quantifier: $$\begin{aligned} &\phi ::= true ∣ p ∣ \neg\phi ∣ \phi_1\lor\phi_2 ∣ \exists\psi \\
 & \psi ::= \bigcirc\phi ∣ \Box\phi ∣ \phi_1\cup\phi_2\end{aligned}$$
 or, only state formulas: $$\phi ::= true ∣ p ∣ \neg\phi ∣ \phi_1\lor\phi_2 ∣ \exists\bigcirc\phi ∣ \exists\Box\phi ∣ \exists\phi_1\cup\phi_2$$
-![](../../../../../../../Assets/Pics/Screenshot%202025-10-13%20at%2022.28.42.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-10-13%20at%2022.28.42.png)
 #### Witnesses and Counterexamples for CTL
 A **witness** for a formula of the form $∃ψ$ is just a path satisfying $ψ$
 
@@ -52,14 +52,14 @@ We have the dual situation with formulas of the form $∀ψ$
 
 
 ### Semantics of CTL
-![](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.21.24.png)
-![](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.21.38.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.21.24.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.21.38.png)
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.54.04.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.54.04.png)
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.53.29.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.53.29.png)
 
-![](../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.54.20.png)
+![](../../../../../../../../Assets/Pics/Screenshot%202025-09-23%20at%2019.54.20.png)
 
 > Please see example 3 in [Computation-Tree Logic (CTL*) Family /Expressive Power of CTL, LTL, and CTL*](Computation-Tree%20Logic%20(CTL*)%20Family.md#Expressive%20Power%20of%20CTL,%20LTL,%20and%20CTL*)
 #### Semantic Equivalences & Equations of CTL Formula ⭐
@@ -74,16 +74,16 @@ A simple equivalence allows us to define “eventually” with “until”: $F\p
 
 Duality of "Next":
 - Another example of simple equivalence is: $X\phi \equiv \neg X\neg\phi$
-	- ![|300](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.42.26.png)
+	- ![|300](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.42.26.png)
 - Now in CTL: $EX\phi \equiv \neg AX\neg\phi$, $AX\phi \equiv \neg EX\neg\phi$
-	- ![|300](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.42.53.png)
+	- ![|300](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.42.53.png)
 
 Dualities for “eventually” and “always”
 - As in propositional logic, we could get rid of some operators: $G\phi \equiv \neg\ F\neg\phi$
 - In CTL we have: $EG\phi \equiv \neg AF\neg\phi$, $AG\phi \equiv \neg EF\neg\phi$
 	- Why is this not fine in CTL?: $G\phi \equiv \neg F\neg\phi$
 		- **Syntactically not allowed** (alternation with path quantifiers)
-- ![](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.33.17.png)
+- ![](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.33.17.png)
 
 
 **De Morgan's Laws**
@@ -133,8 +133,8 @@ Does this hold? $$∃◊(ϕ1 ∧ ϕ2) ≡ ( ∃◊ϕ1) ∧ ( ∃◊ϕ2)$$Let’s
 - Important for mandatory assignments
 - Equivalence/implication holds —> demonstrate formally
 - Equivalence/implication doesn’t hold —> show a counter-example
-- ![](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.37.28.png)
-- ![](../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.37.38.png)
+- ![](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.37.28.png)
+- ![](../../../../../../../../Assets/Pics/Screenshot%202025-10-25%20at%2022.37.38.png)
 
 **More Laws?**
 (Principles of Model Checking, Christel Baier and Joost-Pieter Katoen)
