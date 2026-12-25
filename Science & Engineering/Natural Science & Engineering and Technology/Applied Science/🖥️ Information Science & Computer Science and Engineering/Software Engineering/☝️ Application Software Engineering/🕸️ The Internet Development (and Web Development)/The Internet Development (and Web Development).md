@@ -40,7 +40,7 @@
 ↗ [Web Application Galleries](../../Galleries%20&%20Awesome%20SE/Web%20Application%20Galleries/Web%20Application%20Galleries.md)
 
 ↗ [Dev(Sec)Ops (Application Level Engineering)](../../☁️%20Cloud%20Computing%20&%20Cloud%20Native/Dev%28Sec%29Ops%20%28Application%20Level%20Engineering%29/Dev%28Sec%29Ops%20%28Application%20Level%20Engineering%29.md)
-↗ [MLOps](../../🤖%20AI4SE/MLOps/MLOps.md)
+↗ [MLOps (AIOps)](../../🤖%20AI4SE/MLOps%20%28AIOps%29/MLOps%20%28AIOps%29.md)
 
 
 ### Tools & Projects

@@ -16,11 +16,12 @@
 ↗ [Mechanized (Formal) Reasoning & Automated Reasoning (Inference)](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🤼‍♀️%20Mathematical%20Logic%20%28Foundations%20of%20Mathematics%29/Mechanized%20%28Formal%29%20Reasoning%20&%20Automated%20Reasoning%20%28Inference%29.md)
 ↗ [Formal Methods & Automated Reasoning](../../../../CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🙇‍♂️%20Formal%20Methods%20&%20Automated%20Reasoning/Formal%20Methods%20&%20Automated%20Reasoning.md)
 
-↗ [Symbolic Execution & Concolic Execution (SSE & DSE)](../../../../CyberSecurity/🏰%20Cybersecurity%20Basics%20&%20Information%20Security%20%28InfoSec%29/🍦%20Software%20Security/🪆%20Software%20%28Program%29%20Techniques%20&%20Binary%20Engineering/📌%20Program%20Analysis%20Basics/🎡%20Symbolic%20Execution%20&%20Concolic%20Execution%20%28SSE%20&%20DSE%29/Symbolic%20Execution%20&%20Concolic%20Execution%20%28SSE%20&%20DSE%29.md)
-
 ↗ [Formal Verifiers & Constraint Solvers & Checkers](../../../../CyberSecurity/☠️%20Kill%20Chain%20&%20Security%20Tool%20Box/♊️%20Formal%20Verifiers%20&%20Constraint%20Solvers%20&%20Checkers/Formal%20Verifiers%20&%20Constraint%20Solvers%20&%20Checkers.md)
 ↗ [Formal Verification & Analysis Programming Languages](../../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/Other%20Languages%20&%20Formats/Formal%20Verification%20&%20Analysis%20Programming%20Languages/Formal%20Verification%20&%20Analysis%20Programming%20Languages.md)
 - ↗ [LEAN](../../../../🔑%20CS%20Core/👩‍💻%20Computer%20Languages%20&%20Programming%20Methodology/Other%20Languages%20&%20Formats/Formal%20Verification%20&%20Analysis%20Programming%20Languages/LEAN.md)
+
+↗ [Cryptology & Secure Communication](../../../../CyberSecurity/🚬%20Cryptology%20&%20Secure%20Communication/Cryptology%20&%20Secure%20Communication.md)
+↗ [Quantum Cryptography & Post-Quantum Cryptography (PQ)](../../../../CyberSecurity/🚬%20Cryptology%20&%20Secure%20Communication/🤐%20Cryptography/Quantum%20Cryptography%20&%20Post-Quantum%20Cryptography%20%28PQ%29/Quantum%20Cryptography%20&%20Post-Quantum%20Cryptography%20%28PQ%29.md)
 
 ↗ [Mathematical Optimization (Programming)](../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧑‍🦯‍➡️%20Operations%20Research%20%28OR%29%20&%20Optimization%20&%20Rational%20Decision-Making/Mathematical%20Optimization%20%28Programming%29/Mathematical%20Optimization%20%28Programming%29.md)
 ↗ [Quantitative Finance & Financial Mathematics](../../../../../../../Social%20Science/💸%20Economics%20&%20Finance/🏦%20Finance%20&%20Financial%20Management/💸%20Quantitative%20Finance%20&%20Financial%20Mathematics/Quantitative%20Finance%20&%20Financial%20Mathematics.md)
@@ -84,6 +85,9 @@ Machine-checked Lean 4 formalizations published by Anthropic.
 | [`vp-vnp/`](https://github.com/anthropics/formal-math/blob/main/vp-vnp)                         | For every field, circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, need more than m^(c (log m)^(1/3)) gates for all large m, also for approximating circuits; so VP ≠ VNP and VNP is not contained in the closure of VP (Claude, [paper](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf) in the folder) | `leanprover/lean4:v4.33.1` / Mathlib `0df444a`         |
 | [`lattices/`](https://github.com/anthropics/formal-math/blob/main/lattices)                     | The main theorems of four papers on lattice problems and lattice-based cryptography, among them galactic quasi-polynomial quantum algorithms for integral and module lattices, stated for programs of a quantum word RAM (Claude, [papers](https://github.com/anthropics/formal-math/blob/main/lattices/papers) in the folder)                                             | `leanprover/lean4:v4.34.1` / Mathlib `d13f23b7`        |
 | [`isp-hilbert-spaces/`](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces) | There is a bounded operator on ℓ² whose only closed invariant subspaces are {0} and ℓ², so the invariant subspace problem on separable complex Hilbert space has a negative answer (Claude, [paper](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf) in the folder)                                                                       | `leanprover/lean4:v4.34.1` / Mathlib `v4.34.1`         |
+
+https://github.com/anthropics/crypto-notes
+This repo contains rough notes and working ideas related to cryptography research. Unless otherwise specified, these notes are presented “as is”, without warranty of any kind. By sharing these unpolished working ideas, we hope to advance discussion of cryptography. Pull requests and issues will not be accepted.
 
 
 

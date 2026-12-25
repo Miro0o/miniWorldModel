@@ -6,6 +6,8 @@
 
 ## Res
 ### Related Topics
+↗ [MLOps (AIOps)](../../../Software%20Engineering/🤖%20AI4SE/MLOps%20%28AIOps%29/MLOps%20%28AIOps%29.md)
+
 ↗ [Software Engineering](../../../Software%20Engineering/Software%20Engineering.md)
 - ↗ [The Internet Development (and Web Development)](../../../Software%20Engineering/☝️%20Application%20Software%20Engineering/🕸️%20The%20Internet%20Development%20%28and%20Web%20Development%29/The%20Internet%20Development%20%28and%20Web%20Development%29.md)
 - ↗ [Cloud Computing & Cloud Native](../../../Software%20Engineering/☁️%20Cloud%20Computing%20&%20Cloud%20Native/Cloud%20Computing%20&%20Cloud%20Native.md)

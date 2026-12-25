@@ -11,6 +11,9 @@
 
 ↗ [Regularizers & Dropouts](../Regularizers%20&%20Dropouts.md)
 
+↗ [Model Validation & Metrics](../../Model%20Validation%20&%20Metrics/Model%20Validation%20&%20Metrics.md)
+↗ [LLM Foundation Models List & Evaluation and Benchmarks & Leaderboard](../../../../../../Natural%20Language%20Processing%20%28NLP%29%20&%20Computational%20Linguistics/🦑%20LLM%20%28Large%20Language%20Model%29/🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard.md)
+
 
 ### Other Resources
 
