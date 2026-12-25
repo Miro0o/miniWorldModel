@@ -29,6 +29,10 @@ See also: [Outline of finance § Financial mathematics](https://en.wikipedia.o
 - Other
 	- https://en.wikipedia.org/wiki/Mathematical_finance#See_also
 
+https://www.worldquant.com/brain/
+https://worldquantbrain.com/iqc
+International Quant Championship
+
 
 
 ## Intro

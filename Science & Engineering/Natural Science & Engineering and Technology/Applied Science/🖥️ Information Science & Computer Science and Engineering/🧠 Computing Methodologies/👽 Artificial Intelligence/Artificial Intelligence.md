@@ -26,7 +26,7 @@
 
 ↗ [AI4SE](../../Software%20Engineering/🤖%20AI4SE/AI4SE.md)
 - ↗ [AI4X, AGI (Artificial General Intelligence) & AIGC](❌%20AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC/AI4X,%20AGI%20(Artificial%20General%20Intelligence)%20&%20AIGC.md)
-- ↗ [MLOps](../../Software%20Engineering/🤖%20AI4SE/MLOps/MLOps.md)
+- ↗ [MLOps (AIOps)](../../Software%20Engineering/🤖%20AI4SE/MLOps%20(AIOps)/MLOps%20(AIOps).md)
 
 ↗ [HuggingFace 🤗](../../Software%20Engineering/CASE%20(Computer-Aided%20Software%20Engineering)%20Tools/Upper%20CASE%20Tools/🐙%20VCM%20(Version%20Control%20Management)/Git/👩🏼‍🍳%20Git%20Services%20Providers/HuggingFace%20🤗.md)
 
@@ -106,6 +106,10 @@ The following [outline](https://en.wikipedia.org/wiki/Outline_\(list\) "Outline
 
 http://www.incompleteideas.net/IncIdeas/BitterLesson.html
 The bitter lesson | rich sutton
+
+https://www.lesswrong.com
+LessWrong is an online forum and community dedicated to improving human reasoning and decision-making. We seek to hold true beliefs and to be effective at accomplishing our goals. Each day, we aim to be less wrong about the world than the day before.
+_See also our_ [_New User's Guide_](https://www.lesswrong.com/posts/LbbrnRvc9QwjJeics/new-user-s-guide-to-lesswrong)_._
 
 
 

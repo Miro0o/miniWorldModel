@@ -6,7 +6,7 @@
 
 ## Res
 ### Related Topics
-↗ [MLOps](../../../../../../../Software%20Engineering/🤖%20AI4SE/MLOps/MLOps.md)
+↗ [MLOps (AIOps)](../../../../../../../Software%20Engineering/🤖%20AI4SE/MLOps%20(AIOps)/MLOps%20(AIOps).md)
 
 
 ### Other Resources

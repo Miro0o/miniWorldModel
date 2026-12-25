@@ -295,8 +295,13 @@ Pi / Claude Code / OpenCode / dcode
 ```
 
 
+### ReAct & Agentic Reasoning
+> [!Abstract]
+> https://arxiv.org/abs/2210.03629
+> ReAct: Synergizing Reasoning and Acting in Language Models
+> [Shunyu Yao](https://arxiv.org/search/cs?searchtype=author&query=Yao,+S), [Jeffrey Zhao](https://arxiv.org/search/cs?searchtype=author&query=Zhao,+J), [Dian Yu](https://arxiv.org/search/cs?searchtype=author&query=Yu,+D), [Nan Du](https://arxiv.org/search/cs?searchtype=author&query=Du,+N), [Izhak Shafran](https://arxiv.org/search/cs?searchtype=author&query=Shafran,+I), [Karthik Narasimhan](https://arxiv.org/search/cs?searchtype=author&query=Narasimhan,+K), [Yuan Cao](https://arxiv.org/search/cs?searchtype=author&query=Cao,+Y)
+> While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: [this https URL](https://react-lm.github.io/)
 
-## ReAct & Agentic Reasoning
 ↗ [Automated Planning and Scheduling (APS) & AI Planning](../../../../../Automated%20Planning%20and%20Scheduling%20(APS)%20&%20AI%20Planning/Automated%20Planning%20and%20Scheduling%20(APS)%20&%20AI%20Planning.md)
 
 ↗ [Reinforcement Learning (RL) & Sequential Decision Making](../../../../../🗝️%20AI%20Basics%20&%20Major%20Techniques/Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Reinforcement%20Learning%20(RL)%20&%20Sequential%20Decision%20Making/Reinforcement%20Learning%20(RL)%20&%20Sequential%20Decision%20Making.md)
@@ -602,19 +607,27 @@ Get real-time pricing calculations using [🚅 LiteLLM's pricing data](https://g
 
 ### LLM Agent Management & Augmentation
 https://github.com/OpenCoworkAI/open-cowork
+Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.
 
 https://github.com/junhoyeo/tokscale
 **Tokscale** helps you monitor and analyze your token consumption.
 
 https://herdr.dev/
 https://github.com/herdrdev/herdr
+the runtime your coding agents live on.
 
 https://usemagpie.ai/
 https://github.com/yetone/magpie
+Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+
+https://github.com/stablyai/orca
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 
 
 ## Agentic LLM Evaluation
+↗ [LLM Foundation Models List & Evaluation and Benchmarks & Leaderboard](../../../🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard.md)
+↗ [LLM Agent Evaluation & Benchmarks](../../../🪜%20LLM%20Foundation%20Models%20List%20&%20Evaluation%20and%20Benchmarks%20&%20Leaderboard/LLM%20Agent%20Evaluation%20&%20Benchmarks.md)
 
 
 

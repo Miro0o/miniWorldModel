@@ -14,12 +14,35 @@
 ↗ [AI4SE](../../../../../Software%20Engineering/🤖%20AI4SE/AI4SE.md)
 - ↗ [AI API Call & AI Gateway](../../../../../Software%20Engineering/🤖%20AI4SE/🦾%20AI%20Powered%20Dev%20&%20Vibe%20Coding/AI%20API%20Call%20&%20AI%20Gateway.md)
 
+↗ [Software Testing](../../../../../Software%20Engineering/🎭%20Software%20Quality%20Assurance%20(SQA)/🧪%20Software%20Testing/Software%20Testing.md)
+
+↗ [Training Objective & Representation (Feature) Learning](../../../🗝️%20AI%20Basics%20&%20Major%20Techniques/Statistical%20(Data-Driven)%20Learning%20&%20Machine%20Learning%20(ML)/Training%20Objective%20&%20Representation%20(Feature)%20Learning.md)
+↗ [Objective & Cost & Loss Functions](../../../🗝️%20AI%20Basics%20&%20Major%20Techniques/🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Tuning%20&%20Hyperparameter%20Optimization%20(HPO)/Optimizers%20&%20Model%20Optimization/Objective%20&%20Cost%20&%20Loss%20Functions.md)
+
+
+### Papers
+https://arxiv.org/abs/2211.09110
+Holistic Evaluation of Language Models (2022)
+- [Percy Liang](https://arxiv.org/search/cs?searchtype=author&query=Liang,+P), [Rishi Bommasani](https://arxiv.org/search/cs?searchtype=author&query=Bommasani,+R), [Tony Lee](https://arxiv.org/search/cs?searchtype=author&query=Lee,+T), [Dimitris Tsipras](https://arxiv.org/search/cs?searchtype=author&query=Tsipras,+D), [Dilara Soylu](https://arxiv.org/search/cs?searchtype=author&query=Soylu,+D), [Michihiro Yasunaga](https://arxiv.org/search/cs?searchtype=author&query=Yasunaga,+M), [Yian Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+Y), [Deepak Narayanan](https://arxiv.org/search/cs?searchtype=author&query=Narayanan,+D), [Yuhuai Wu](https://arxiv.org/search/cs?searchtype=author&query=Wu,+Y), [Ananya Kumar](https://arxiv.org/search/cs?searchtype=author&query=Kumar,+A), [Benjamin Newman](https://arxiv.org/search/cs?searchtype=author&query=Newman,+B), [Binhang Yuan](https://arxiv.org/search/cs?searchtype=author&query=Yuan,+B), [Bobby Yan](https://arxiv.org/search/cs?searchtype=author&query=Yan,+B), [Ce Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+C), [Christian Cosgrove](https://arxiv.org/search/cs?searchtype=author&query=Cosgrove,+C), [Christopher D. Manning](https://arxiv.org/search/cs?searchtype=author&query=Manning,+C+D), [Christopher Ré](https://arxiv.org/search/cs?searchtype=author&query=R%C3%A9,+C), [Diana Acosta-Navas](https://arxiv.org/search/cs?searchtype=author&query=Acosta-Navas,+D), [Drew A. Hudson](https://arxiv.org/search/cs?searchtype=author&query=Hudson,+D+A), [Eric Zelikman](https://arxiv.org/search/cs?searchtype=author&query=Zelikman,+E), [Esin Durmus](https://arxiv.org/search/cs?searchtype=author&query=Durmus,+E), [Faisal Ladhak](https://arxiv.org/search/cs?searchtype=author&query=Ladhak,+F), [Frieda Rong](https://arxiv.org/search/cs?searchtype=author&query=Rong,+F), [Hongyu Ren](https://arxiv.org/search/cs?searchtype=author&query=Ren,+H), [Huaxiu Yao](https://arxiv.org/search/cs?searchtype=author&query=Yao,+H), [Jue Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+J), [Keshav Santhanam](https://arxiv.org/search/cs?searchtype=author&query=Santhanam,+K), [Laurel Orr](https://arxiv.org/search/cs?searchtype=author&query=Orr,+L), [Lucia Zheng](https://arxiv.org/search/cs?searchtype=author&query=Zheng,+L), [Mert Yuksekgonul](https://arxiv.org/search/cs?searchtype=author&query=Yuksekgonul,+M), [Mirac Suzgun](https://arxiv.org/search/cs?searchtype=author&query=Suzgun,+M), [Nathan Kim](https://arxiv.org/search/cs?searchtype=author&query=Kim,+N), [Neel Guha](https://arxiv.org/search/cs?searchtype=author&query=Guha,+N), [Niladri Chatterji](https://arxiv.org/search/cs?searchtype=author&query=Chatterji,+N), [Omar Khattab](https://arxiv.org/search/cs?searchtype=author&query=Khattab,+O), [Peter Henderson](https://arxiv.org/search/cs?searchtype=author&query=Henderson,+P), [Qian Huang](https://arxiv.org/search/cs?searchtype=author&query=Huang,+Q), [Ryan Chi](https://arxiv.org/search/cs?searchtype=author&query=Chi,+R), [Sang Michael Xie](https://arxiv.org/search/cs?searchtype=author&query=Xie,+S+M), [Shibani Santurkar](https://arxiv.org/search/cs?searchtype=author&query=Santurkar,+S), [Surya Ganguli](https://arxiv.org/search/cs?searchtype=author&query=Ganguli,+S), [Tatsunori Hashimoto](https://arxiv.org/search/cs?searchtype=author&query=Hashimoto,+T), [Thomas Icard](https://arxiv.org/search/cs?searchtype=author&query=Icard,+T), [Tianyi Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+T), [Vishrav Chaudhary](https://arxiv.org/search/cs?searchtype=author&query=Chaudhary,+V), [William Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+W), [Xuechen Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+X), [Yifan Mai](https://arxiv.org/search/cs?searchtype=author&query=Mai,+Y), [Yuhui Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+Y), [Yuta Koreeda](https://arxiv.org/search/cs?searchtype=author&query=Koreeda,+Y)
+- Language models (LMs) are becoming the foundation for almost all major language technologies, but their capabilities, limitations, and risks are not well understood. We present Holistic Evaluation of Language Models (HELM) to improve the transparency of language models. First, we taxonomize the vast space of potential scenarios (i.e. use cases) and metrics (i.e. desiderata) that are of interest for LMs. Then we select a broad subset based on coverage and feasibility, noting what's missing or underrepresented (e.g. question answering for neglected English dialects, metrics for trustworthiness). Second, we adopt a multi-metric approach: We measure 7 metrics (accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency) for each of 16 core scenarios when possible (87.5% of the time). This ensures metrics beyond accuracy don't fall to the wayside, and that trade-offs are clearly exposed. We also perform 7 targeted evaluations, based on 26 targeted scenarios, to analyze specific aspects (e.g. reasoning, disinformation). Third, we conduct a large-scale evaluation of 30 prominent language models (spanning open, limited-access, and closed models) on all 42 scenarios, 21 of which were not previously used in mainstream LM evaluation. Prior to HELM, models on average were evaluated on just 17.9% of the core HELM scenarios, with some prominent models not sharing a single scenario in common. We improve this to 96.0%: now all 30 models have been densely benchmarked on the same core scenarios and metrics under standardized conditions. Our evaluation surfaces 25 top-level findings. For full transparency, we release all raw model prompts and completions publicly for further analysis, as well as a general modular toolkit. We intend for HELM to be a living benchmark for the community, continuously updated with new scenarios, metrics, and models.
+
+https://arxiv.org/abs/2306.05685
+Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+- [Lianmin Zheng](https://arxiv.org/search/cs?searchtype=author&query=Zheng,+L), [Wei-Lin Chiang](https://arxiv.org/search/cs?searchtype=author&query=Chiang,+W), [Ying Sheng](https://arxiv.org/search/cs?searchtype=author&query=Sheng,+Y), [Siyuan Zhuang](https://arxiv.org/search/cs?searchtype=author&query=Zhuang,+S), [Zhanghao Wu](https://arxiv.org/search/cs?searchtype=author&query=Wu,+Z), [Yonghao Zhuang](https://arxiv.org/search/cs?searchtype=author&query=Zhuang,+Y), [Zi Lin](https://arxiv.org/search/cs?searchtype=author&query=Lin,+Z), [Zhuohan Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+Z), [Dacheng Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+D), [Eric P. Xing](https://arxiv.org/search/cs?searchtype=author&query=Xing,+E+P), [Hao Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+H), [Joseph E. Gonzalez](https://arxiv.org/search/cs?searchtype=author&query=Gonzalez,+J+E), [Ion Stoica](https://arxiv.org/search/cs?searchtype=author&query=Stoica,+I)
+- Evaluating large language model (LLM) based chat assistants is challenging due to their broad capabilities and the inadequacy of existing benchmarks in measuring human preferences. To address this, we explore using strong LLMs as judges to evaluate these models on more open-ended questions. We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them. We then verify the agreement between LLM judges and human preferences by introducing two benchmarks: MT-bench, a multi-turn question set; and Chatbot Arena, a crowdsourced battle platform. Our results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans. Hence, LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain. Additionally, we show our benchmark and traditional benchmarks complement each other by evaluating several variants of LLaMA and Vicuna. The MT-bench questions, 3K expert votes, and 30K conversations with human preferences are publicly available at [this https URL](https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge).
+
+https://arxiv.org/abs/2406.12045
+τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+- [Shunyu Yao](https://arxiv.org/search/cs?searchtype=author&query=Yao,+S), [Noah Shinn](https://arxiv.org/search/cs?searchtype=author&query=Shinn,+N), [Pedram Razavi](https://arxiv.org/search/cs?searchtype=author&query=Razavi,+P), [Karthik Narasimhan](https://arxiv.org/search/cs?searchtype=author&query=Narasimhan,+K)
+- Existing benchmarks do not test language agents on their interaction with human users or ability to follow domain-specific rules, both of which are vital for deploying them in real world applications. We propose τ-bench, a benchmark emulating dynamic conversations between a user (simulated by language models) and a language agent provided with domain-specific API tools and policy guidelines. We employ an efficient and faithful evaluation process that compares the database state at the end of a conversation with the annotated goal state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art function calling agents (like gpt-4o) succeed on <50% of the tasks, and are quite inconsistent (pass^8 <25% in retail). Our findings point to the need for methods that can improve the ability of agents to act consistently and follow rules reliably.
+
 
 ### Other Resources
 
 
 
-## A List of Popular Large Language Models
+## Intro
+### A List of Popular Large Language Models
 > 🔗 https://github.com/Hannibal046/Awesome-LLM/tree/main (2024.06)
 
 - [Gemma](https://blog.google/technology/developers/gemma-open-models/) - Gemma is built for responsible AI development from the same research and technology used to create Gemini models.
@@ -103,9 +126,7 @@
 - [Skywork series](https://github.com/SkyworkAI/Skywork) - A series of large models developed by the Kunlun Group · Skywork team | 昆仑万维集团·天工团队开发的一系列大型模型.
 - [Command-R series](https://huggingface.co/CohereForAI) - Two multilingual large language models intended for retrieval augmented generation (RAG) and conversational use, at [35](https://huggingface.co/CohereForAI/c4ai-command-r-v01) and [104](https://huggingface.co/CohereForAI/c4ai-command-r-plus) billion parameters. 128k context support.
 - [Jamba](https://huggingface.co/ai21labs/Jamba-v0.1) - A Hybrid Transformer-Mamba MoE model, with 52B params, first production grade mamba based LLM, 256K context support.
-
-
-### Open LLM
+#### Open LLM
 > 🔗 https://github.com/Hannibal046/Awesome-LLM/tree/main?tab=readme-ov-file#open-llm (2025.09)
 
 DeepSeek
@@ -226,16 +247,15 @@ Moonshot AI
 - [Moonlight-A3B](https://huggingface.co/collections/moonshotai/moonlight-a3b-67f67b029cecfdce34f4dc23)
 - [Kimi-VL-A3B](https://huggingface.co/collections/moonshotai/kimi-vl-a3b-67f67b6ac91d3b03d382dd85)
 - [Kimi-K2](https://huggingface.co/collections/moonshotai/kimi-k2-6871243b990f2af5ba60617d)
-
-
-### Other Models
+#### Other Models
 mirothinker
 
 
-
-## A List of Evaluation & Benchmarks
+### A List of Evaluation & Benchmarks
 > [!links]
 > ↗ [MLLM Evaluation & Benchmarks](MLLM%20Evaluation%20&%20Benchmarks.md)
+> ↗ [LLM Agent Evaluation & Benchmarks](LLM%20Agent%20Evaluation%20&%20Benchmarks.md)
+> ↗ [Cyber Evaluation & Benchmarks](Cyber%20Evaluation%20&%20Benchmarks.md)
 
 
 https://agi.safe.ai/
@@ -248,9 +268,7 @@ Humanity's Last Exam
 | **Coding**            | **SWE-Bench**                             | The new standard. Tests a model's ability to fix real-world bugs in actual code repositories.                                      |
 | **Mathematics**       | **MATH** & **GPQA**                       | Tests solving competition-level and graduate-level math problems.                                                                  |
 | **"Live" Evaluation** | **LiveBench** & **Arena-Hard**            | Newer benchmarks that are _dynamically updated_ with new questions to prevent "data contamination" (models "memorizing" the test). |
-
-
-### Benchmarks & Leaderboards ⭐
+#### Benchmarks & Leaderboards ⭐
 https://lmarena.ai/ (old)
 https://arena.ai/ (new)
 Chatbot Arena LLM Leaderboard: Community-driven Evaluation for Best LLM and AI chatbots
@@ -332,9 +350,7 @@ https://nof1.ai/
 - [VisualWebArena](https://jykoh.com/vwa) - a benchmark designed to assess the performance of multimodal web agents on realistic visually grounded tasks.
 - [We-Math](https://we-math.github.io/#leaderboard) - a benchmark that evaluates large multimodal models (LMMs) on their ability to perform human-like mathematical reasoning.
 - [WHOOPS!](https://whoops-benchmark.github.io/) - a benchmark dataset testing AI's ability to reason about visual commonsense through images that defy normal expectations.
-
-
-### Evaluation Tools & Frameworks
+#### Evaluation Tools & Frameworks
 > 🔗 https://github.com/Hannibal046/Awesome-LLM/tree/main?tab=readme-ov-file#llm-evaluation (2025.01)
 
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - A framework for few-shot evaluation of language models.
@@ -346,6 +362,108 @@ https://nof1.ai/
 - [Giskard](https://github.com/Giskard-AI/giskard) - Testing & evaluation library for LLM applications, in particular RAGs
 - [LangSmith](https://www.langchain.com/langsmith) - a unified platform from LangChain framework for: evaluation, collaboration HITL (Human In The Loop), logging and monitoring LLM applications.
 - [Ragas](https://github.com/explodinggradients/ragas) - a framework that helps you evaluate your Retrieval Augmented Generation (RAG) pipelines.
+
+
+
+## Methodologies
+Evaluation: framework
+Benchmark: test cases
+
+
+RQ:
+- why level to evaluate?
+	- model
+	- agent
+	- product
+- what ability to evaluate? (under what scenario)
+	- basic agentic ability
+	- knowledge & reasoning
+	- instruction following
+	- user preference 
+	- interaction experience
+	- accuracy /success rate
+	- consistency
+	- coverage
+	- calibration /confidence
+	- robustness
+	- fairness /performance disparity
+	- bias
+	- predicability
+	- reliability & security?
+	- multi-turn /long-horizon
+	- efficiency
+	- toxicity
+	- etc.
+- How to evaluate? (task & evaluation mechanism)
+	- adaptation
+		- zero-shot /one-shot /few-shot /etc.
+		- CoT / fine-tuned /RAG /tool-use /...
+	- grading
+		- code-based grader
+		- llm-as-a-judge
+			- pairwise comparison (A/B test)
+			- single answer grading
+			- reference-guided grading
+		- human 
+	- result /procedural grading
+	- failure analysis
+		- wrong argument /wrong information
+		- wrong decision making
+		- partial resolution
+		- 
+	- stability analysis
+	- mastrix
+		- pass@k, pass\^k, 
+		- cohen's kappa
+		- statistical significance
+		- ...
+- Is the evaluation reliable?
+	- code-based grader
+	- llm-as-a-judge
+		- position bias
+		- verbosity bias
+		- self-enhancement bias
+		- limited reasoning ability
+	- human
+
+
+### Benchmark Design
+Construct validity
+Reliability
+Generalization
+Data contamination
+Data leakage
+Covergae
+Confounding variables
+Counterfactual evaluation
+Ablation study
+
+
+### Evaluation Matrix
+↗ [Probability Theory & Statistics](../../../../../../../../🧮%20Mathematics%20&%20Formal%20Science/🧐%20Mathematical%20Analysis%20(&%20Analytical%20Mathematics)/📐%20Measures%20(Measure%20Theory)/📊%20Probability%20Theory%20&%20Statistics/Probability%20Theory%20&%20Statistics.md)
+↗ [Model Validation & Metrics](../../../🗝️%20AI%20Basics%20&%20Major%20Techniques/🌌%20Knowledge%20Representation%20(Syntax%20Level)%20and%20Reasoning%20(KRR)/🌊%20Connectionist%20AI%20&%20Artificial%20Neural%20Networks%20(ANN)%20&%20Deep%20Learning/3️⃣%20Model%20Training%20(Classical%20ML%20&%20NN)/Model%20Validation%20&%20Metrics/Model%20Validation%20&%20Metrics.md)
+
+
+### Workflow
+1. online data collection
+2. data cleansing
+3. benchmark construction
+	1. human annotation?
+4. benchmarking
+	1. code-based grader
+	2. llm-as-a-judge
+	3. human
+5. analysis 
+	1. error analysis
+		1. agent failure
+		2. infra failure
+		3. eval failure
+		4. budge exhausted
+	2. evaluation of the benchmark itself
+6. 
+
+
+### Tool-Chain
 
 
 
@@ -367,3 +485,6 @@ https://nof1.ai/
 各位看官好，
 我是原华为推荐搜索实验室的一员，原主任是唐睿明（现在快手）。自证身份的细节，是经常对着明哥工位上的各种领导合影发呆，也经常夹在唐睿明和董振华（推搜实验室另一位大佬）之间难以做人。
 看到github还在有人讨论，明哥又把快手的领导坑了，其实我也想讲讲，明哥不但坑领导，还坑下属。
+
+[Demystifying evals for AI agents]: https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+[Quantifying infrastructure noise in agentic coding evals]: https://www.anthropic.com/research/infrastructure-noise
